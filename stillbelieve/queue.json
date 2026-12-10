@@ -11,7 +11,9 @@
   "trial": false,
   "approved_at": "2026-12-10T14:37:00+07:00",
   "permalink": "https://www.instagram.com/reel/DgwpOMrvDu9/",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r8-myth-school.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r8-myth-school.jpg",
+  "duration_s": 59.7,
+  "format": "Fact/Myth"
  },
  {
   "id": "r1-ladder-animals",
@@ -24,7 +26,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r1-ladder-animals.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r1-ladder-animals.jpg",
+  "duration_s": 50.1,
+  "format": "1% vs 99%"
  },
  {
   "id": "r9-wcf-quickfire",
@@ -37,7 +41,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r9-wcf-quickfire.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r9-wcf-quickfire.jpg",
+  "duration_s": 70.3,
+  "format": "Which Came First"
  },
  {
   "id": "r2-wcf-mammoth",
@@ -50,7 +56,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r2-wcf-mammoth.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r2-wcf-mammoth.jpg",
+  "duration_s": 38.8,
+  "format": "Which Came First"
  },
  {
   "id": "r10-real-fake",
@@ -63,7 +71,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r10-real-fake.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r10-real-fake.jpg",
+  "duration_s": 65.1,
+  "format": "Real/Fake"
  },
  {
   "id": "r3-mandela",
@@ -76,7 +86,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r3-mandela.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r3-mandela.jpg",
+  "duration_s": 46.4,
+  "format": "Mandela Effect"
  },
  {
   "id": "r13-tf-geo",
@@ -89,7 +101,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r13-tf-geo.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r13-tf-geo.jpg",
+  "duration_s": 64.5,
+  "format": "True/False"
  },
  {
   "id": "r4-lie-cinema",
@@ -102,7 +116,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r4-lie-cinema.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r4-lie-cinema.jpg",
+  "duration_s": 42.5,
+  "format": "Spot the Lie"
  },
  {
   "id": "r12-mandela-quotes",
@@ -115,7 +131,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r12-mandela-quotes.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r12-mandela-quotes.jpg",
+  "duration_s": 49.0,
+  "format": "Mandela Effect"
  },
  {
   "id": "r5-wcf-oxford",
@@ -128,7 +146,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r5-wcf-oxford.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r5-wcf-oxford.jpg",
+  "duration_s": 29.0,
+  "format": "Which Came First"
  },
  {
   "id": "r11-lie-nostalgia",
@@ -141,7 +161,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r11-lie-nostalgia.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r11-lie-nostalgia.jpg",
+  "duration_s": 50.7,
+  "format": "Spot the Lie"
  },
  {
   "id": "r6-ladder-geo",
@@ -154,7 +176,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r6-ladder-geo.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r6-ladder-geo.jpg",
+  "duration_s": 49.1,
+  "format": "1% vs 99%"
  },
  {
   "id": "r7-lie-history",
@@ -167,7 +191,9 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r7-lie-history.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r7-lie-history.jpg",
+  "duration_s": 43.9,
+  "format": "Spot the Lie"
  },
  {
   "id": "r14-week-exam",
@@ -180,6 +206,8 @@
   "posted_at": null,
   "trial": null,
   "approved_at": "2026-12-10T14:37:00+07:00",
-  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r14-week-exam.jpg"
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r14-week-exam.jpg",
+  "duration_s": 55.0,
+  "format": "Exam"
  }
 ]

@@ -1,0 +1,23 @@
+# Still Believe? — @stillbelieve.daily
+
+Faceless English trivia channel on Instagram. IG user id 17841456636079329, posted through Composio (toolkit `instagram`).
+The owner only approves each week's 14 reels in chat. Keep runs short: use the scripts, don't re-derive.
+
+## Rules
+- 100% Reels, 2 per day (12:00 and 19:00 WIB), weeks run Thu–Wed.
+- All English. No "SB?" logo in content; end card is only "STILL BELIEVE?".
+- Dark black / gold / silver metallic; red only as accent; no red flash effects.
+- Voice-over on every reel (Kokoro `am_michael`). Hook < 3 s, 4–5 s visual timer, occasional unanswered bonus question. Aim 30–45 s.
+- ≥ 50% of each reel shows real photos/footage matching the context: Wikimedia Commons PD / CC0 / CC BY only. No photos of real public figures, no copyrighted film stills or characters.
+- Safe zone on 1080x1920: top 260, bottom 1440, left 72, right 920. Check contact sheets for text collisions.
+- Captions: English, no hashtags, CC BY credit line, end with "STILL BELIEVE?". Loudness -14 LUFS.
+- Every reel has a designed cover JPEG in `covers/wN/`. AI label (`is_ai_generated: true`) always on.
+- Fact-check every claim; drop anything disputed.
+- Publish only queue items with status `approved`. Never set `approved` without the owner's yes in chat.
+
+## Layout
+- `stillbelieve/queue.json` — schedule (id, title, format, slot, duration_s, video_url, cover_url, caption, status).
+- `stillbelieve/bin/ig.py` — runs inside the Composio workbench (`MODE='post'` or `'insights'`), prints `RESULT {json}`.
+- `stillbelieve/bin/apply.py` — applies a RESULT to the repo (`post` → queue.json, `insights` → metrics.csv + format_ranking.json + summary).
+- `stillbelieve/AUTOPOST.md` — details and scoring. `pipeline/` — renderer, templates, covers (see pipeline/README.md).
+- Trial reels need more followers (refused at 0; assume 1000); ig.py switches automatically.
