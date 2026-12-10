@@ -1,0 +1,24 @@
+# Still Believe? — autopost runbook
+
+Account: @stillbelieve.daily (IG user id 17841456636079329), connected in Composio (toolkit `instagram`).
+Queue: `stillbelieve/queue.json` in this repo. Each item: `slot` (ISO time, Asia/Jakarta), `video_url` (raw GitHub URL), `caption`, `status` (`approved` | `posted` | `failed`), `media_id`, `posted_at`.
+Only items with status `approved` may be published. Items are approved by the owner in chat, week by week.
+
+## Posting run (2x per day)
+1. Read `stillbelieve/queue.json` (GitHub raw or GITHUB_GET_REPOSITORY_CONTENT).
+2. Pick the single item whose `slot` is the earliest one that is <= now + 20 min, `status == "approved"`. If none, stop and report "nothing due".
+3. Check `INSTAGRAM_GET_USER_INFO` (ig_user_id "me", fields followers_count). If followers_count >= 1000, create the container as a TRIAL reel:
+   proxy POST `/v23.0/17841456636079329/media` with body `{media_type: REELS, video_url, caption, trial_params: {graduation_strategy: "SS_PERFORMANCE"}}`.
+   Otherwise create a regular reel with `INSTAGRAM_POST_IG_USER_MEDIA` (ig_user_id, video_url, caption, media_type REELS, share_to_feed true).
+4. Publish with `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` (max_wait_seconds 240). Never publish the same creation_id twice. On container ERROR create one new container and retry once; then mark `failed`.
+5. Update the item in queue.json: status `posted`, `media_id`, `posted_at`, `trial` true/false. Commit with message `posted <id>`.
+6. Report: title, permalink, trial or regular.
+
+## Daily analysis run
+- `INSTAGRAM_GET_IG_USER_MEDIA` with fields `id,caption,timestamp,permalink,media_product_type,insights.metric(views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time)`.
+- Append a row per reel to `stillbelieve/metrics.csv` (date, media_id, format, views, reach, avg_watch_ms, saves, shares, comments).
+- Score = 0.4*avg_watch_ratio + 0.3*shares_per_reach + 0.2*saves_per_reach + 0.1*comments_per_reach. Rank formats (1% vs 99%, Which Came First, Spot the Lie, Mandela, Fact/Myth, Real/Fake, True/False, Exam).
+
+## Weekly
+- Write `stillbelieve/reports/week-N.md`: top 3 / bottom 3 reels, format ranking, best hook, best posting slot.
+- Next week's 14 reels: give more slots to the top formats, drop or rework the bottom one, keep at least 4 different formats.
