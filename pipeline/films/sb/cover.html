@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Cover reel 1080x1920. Isi penting di tengah (aman untuk crop grid 3:4 dan 1:1). -->
+<link rel="stylesheet" href="sb.css">
+<style>
+html, body { width: 1080px; height: 1920px; }
+#ph { position: absolute; inset: 0; background-size: cover; background-position: center; filter: saturate(.85) contrast(1.08) brightness(.62); }
+#tint { position: absolute; inset: 0; background: #3a2508; mix-blend-mode: soft-light; opacity: .6; }
+body.silver #tint { background: #1c2735; }
+#shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,4,3,.75) 0%, rgba(5,4,3,.15) 30%, rgba(5,4,3,.2) 62%, rgba(5,4,3,.9) 100%),
+  radial-gradient(ellipse at 50% 50%, transparent 35%, rgba(0,0,0,.6) 100%); }
+#box { position: absolute; left: 90px; right: 90px; top: 50%; transform: translateY(-50%); text-align: center; }
+#kick { display: inline-block; font-family: Mono; font-size: 34px; letter-spacing: .24em; color: var(--accent); border: 3px solid var(--accent); padding: 10px 20px; background: rgba(0,0,0,.45); }
+#title { font-family: Anton; font-size: 210px; line-height: .94; margin-top: 34px; filter: drop-shadow(0 14px 30px rgba(0,0,0,.85)); }
+#sub { font-family: Grotesk; font-weight: 700; font-size: 54px; color: #fff; margin-top: 30px; line-height: 1.15; text-shadow: 0 6px 20px rgba(0,0,0,.8); }
+#foot { position: absolute; left: 0; right: 0; bottom: 430px; text-align: center; font-family: Mono; font-size: 28px; letter-spacing: .3em; color: rgba(255,255,255,.75); }
+</style></head>
+<body><div id="ph"></div><div id="tint"></div><div id="shade"></div>
+<div id="box"><div id="kick"></div><div id="title" class="metal"></div><div id="sub"></div></div>
+<div id="foot">STILL BELIEVE?</div>
+<script>
+window.show = async d => {
+  document.body.classList.toggle('silver', d.theme === 'silver');
+  document.getElementById('ph').style.backgroundImage = `url(media/${d.img})`;
+  document.getElementById('kick').textContent = d.kick;
+  const t = document.getElementById('title'); t.innerHTML = d.title; t.style.fontSize = (d.size || 210) + 'px';
+  document.getElementById('sub').textContent = d.sub || '';
+  await new Promise(r => { const i = new Image(); i.onload = r; i.onerror = r; i.src = 'media/' + d.img; });
+  await document.fonts.ready; return true;
+};
+</script></body></html>

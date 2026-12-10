@@ -6,3 +6,4 @@
 - Media: films/sb/media (Wikimedia Commons PD/CC0/CC BY, see credits.json). CC BY credits go in the caption.
 - Week 1 specs and VO scripts: w1/. Captions: w1/posts.py.
 - Loudness: ffmpeg loudnorm I=-14 TP=-1.5 after render.
+- Covers: pipeline/films/sb/cover.html rendered by pipeline/w1/covers.py (title card 1080x1920, JPEG) -> covers/wN/<id>.jpg; set cover_url in queue items.
