@@ -1,0 +1,92 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r1-ladder-animals",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "big": "99%",
+   "l1": "OF PEOPLE FAIL",
+   "l2": "LEVEL 3",
+   "hold": 0.15,
+   "en": "Ninety-nine percent of people fail level three.",
+   "media": "octopus2.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "k1": "OCTOPUS",
+   "k2": "How many hearts?",
+   "en": "Level one. How many hearts does an octopus have?",
+   "media": "octopus2.jpg"
+  },
+  {
+   "gap": 5,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "big": "3",
+   "small": "HEARTS",
+   "size": 420,
+   "en": "Three. Two pump blood to the gills, and one pumps it to the rest of the body.",
+   "media": "octopus.jpg"
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "k1": "POLAR BEAR",
+   "k2": "What color is its skin?",
+   "en": "Level two. What color is a polar bear's skin?",
+   "media": "polarbear.jpg"
+  },
+  {
+   "gap": 5,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "big": "BLACK",
+   "small": "SKIN \u00b7 SEE-THROUGH FUR",
+   "size": 300,
+   "en": "Black. And the fur isn't really white. Each hair is see-through.",
+   "media": "polarbear.jpg"
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "k1": "FINGER PRINTS",
+   "k2": "Which animal has ours?",
+   "en": "Level three. Only one percent get this. Which animal has fingerprints almost identical to ours?",
+   "media": "fingerprint.jpg"
+  },
+  {
+   "gap": 5,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "big": "KOALA",
+   "small": "ALMOST IDENTICAL",
+   "size": 290,
+   "en": "The koala. Even under a microscope, experts struggle to tell them apart.",
+   "media": "koala.jpg"
+  }
+ ],
+ "end": {
+  "seg": 7,
+  "en": "Which level got you? Tell me in the comments. Still believe you're in the one percent? Follow for more."
+ }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Gaya: Collage B-roll (gbro: halftone paper-collage, assemble-from-empty) + OneTake (satu take tanpa potong, kamera mengejar dan telat sedikit). -->
+<style>
+@font-face { font-family: Anton; src: url(node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2); }
+@font-face { font-family: Mono; src: url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-800-normal.woff2); }
+@font-face { font-family: Black; src: url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2); }
+:root { --field: #3B0A0F; --cream: #F2ECDE; --ink: #141110; --gold: #E3B23C; --red: #C7142A; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--field); }
+#field { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #561219 0%, #3B0A0F 55%, #22060a 100%); }
+#grain { position: absolute; inset: 0; mix-blend-mode: overlay; opacity: .35; }
+#world { position: absolute; left: 0; top: 0; width: 7000px; height: 1920px; transform-origin: 0 0; }
+.p { position: absolute; filter: drop-shadow(0 14px 18px rgba(0,0,0,.45)); }
+.card { position: absolute; font-family: Anton; color: var(--ink); background: var(--cream); padding: 18px 30px 14px; line-height: .95; }
+.card.gold { background: linear-gradient(170deg, #F7D98A, #E3B23C 45%, #B98420); }
+.card.red { background: var(--red); color: var(--cream); }
+.card.ink { background: var(--ink); color: var(--cream); }
+.card small { display: block; font-family: Mono; font-size: 24px; letter-spacing: .14em; margin-bottom: 8px; }
+.ht { position: absolute; border: 9px solid var(--cream); }
+.tape { position: absolute; width: 140px; height: 42px; background: rgba(242,236,222,.7); }
+.ring { position: absolute; border-radius: 50%; border: 10px solid var(--red); color: var(--red); font-family: Black; display: flex; align-items: center; justify-content: center; text-align: center; mix-blend-mode: screen; }
+#logo { position: absolute; top: 112px; left: 0; right: 0; text-align: center; font-family: Anton; font-size: 54px; color: var(--cream); }
+#logo b { color: var(--gold); font-weight: 400; }
+</style>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+<div id="field"></div>
+<div id="world">
+  <!-- 1: tahun 2000, dua pendiri -->
+  <img class="ht p a1" src="assets/ht-lobby.png" style="left:180px; top:420px; width:520px; transform:rotate(-4deg)">
+  <div class="tape a1" style="left:150px; top:400px; transform:rotate(-30deg)"></div>
+  <img class="p a1" src="assets/cut-men.png" style="left:470px; top:760px; width:420px">
+  <div class="card a1" style="left:90px; top:1110px; font-size:150px; transform:rotate(-3deg)"><small>KISAH NYATA · BERKAS 01</small>TAHUN 2000</div>
+  <div class="card gold a1" style="left:470px; top:1290px; font-size:58px; transform:rotate(4deg)">2 PENDIRI KECIL</div>
+
+  <!-- 2: tawaran 50 juta dolar -->
+  <div class="card gold p a2" style="left:1250px; top:520px; font-size:260px; transform:rotate(3deg)"><small>TAWARAN</small>$50</div>
+  <div class="card ink a2" style="left:1300px; top:930px; font-size:120px; transform:rotate(-4deg)">JUTA DOLAR</div>
+  <img class="p a2" src="assets/cut-men.png" style="left:1810px; top:700px; width:210px; transform:scaleX(-1)">
+  <div class="card a2" style="left:1290px; top:1230px; font-size:54px; transform:rotate(2deg)">UNTUK SELURUH NETFLIX</div>
+
+  <!-- 3: ditolak -->
+  <img class="p a3" src="assets/cut-exec.png" style="left:2430px; top:330px; height:960px">
+  <div class="card red a3" style="left:2185px; top:640px; font-size:170px; transform:rotate(-10deg)">DITOLAK.</div>
+  <div class="card a3" style="left:2170px; top:1120px; font-size:64px; transform:rotate(3deg)"><small>KATA CEO BLOCKBUSTER</small>"BISNIS KECIL."</div>
+
+  <!-- 4: 2010 bangkrut -->
+  <img class="ht p a4" src="assets/ht-store.png" style="left:3320px; top:380px; width:520px; transform:rotate(5deg)">
+  <div class="tape a4" style="left:3700px; top:370px; transform:rotate(28deg)"></div>
+  <div class="card ink a4" style="left:3200px; top:1080px; font-size:200px; transform:rotate(-3deg)">2010</div>
+  <div class="ring a4" style="left:3560px; top:820px; width:400px; height:400px; font-size:72px; transform:rotate(-14deg)">BANG<br>KRUT</div>
+
+  <!-- 5: 200 juta -->
+  <div class="card a5" style="left:4290px; top:560px; font-size:110px; transform:rotate(-3deg)"><small>NETFLIX HARI INI</small>LEBIH DARI</div>
+  <div class="card gold a5" style="left:4230px; top:800px; font-size:190px; transform:rotate(2deg)">200 JUTA</div>
+  <div class="card ink a5" style="left:4400px; top:1130px; font-size:100px; transform:rotate(-2deg)">PELANGGAN</div>
+
+  <!-- penutup -->
+  <div class="card gold a6" style="left:5390px; top:560px; font-size:190px; transform:rotate(-3deg)">SEMOGA</div>
+  <div class="card a6" style="left:5420px; top:820px; font-size:190px; transform:rotate(2deg)">BERGUNA.</div>
+  <div class="card ink a6" style="left:5400px; top:1110px; font-size:58px; transform:rotate(-1deg)">KOMEN <span style="color:var(--gold)">BANGUN</span> UNTUK<br>20 PROMPT AI GRATIS.</div>
+  <div class="card a6" style="left:5600px; top:1320px; font-size:34px; font-family:Mono; transform:rotate(3deg)">@SEMOGABERGUNA.ID</div>
+</div>
+<canvas id="grain" width="540" height="960" style="width:1080px;height:1920px"></canvas>
+<div id="logo">SB<b>.</b></div>
+<script>
+const S = window.SPEC, B = S.beats; const SFX = []; window.SFX = SFX;
+const sfx = (t, type, gain) => SFX.push({ t, type, gain: gain ?? .4 });
+let seed = 3; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+// tepi kertas sobek: poligon bergerigi deterministik
+document.querySelectorAll(".card, .ht").forEach(el => {
+  const pts = []; const n = 18, j = 1.6;
+  for (let i = 0; i <= n; i++) pts.push(`${i / n * 100}% ${rnd() * j}%`);
+  for (let i = 0; i <= n; i++) pts.push(`${100 - rnd() * j * .6}% ${i / n * 100}%`);
+  for (let i = n; i >= 0; i--) pts.push(`${i / n * 100}% ${100 - rnd() * j}%`);
+  for (let i = n; i >= 0; i--) pts.push(`${rnd() * j * .6}% ${i / n * 100}%`);
+  el.style.clipPath = `polygon(${pts.join(",")})`;
+});
+document.querySelectorAll("[class*=' a'],[class^='a'],.a1,.a2,.a3,.a4,.a5,.a6").forEach(el => {
+  const tr = el.style.transform || ""; const m = tr.match(/rotate\((-?[\d.]+)deg\)/);
+  el.dataset.rot = m ? m[1] : 0; el.dataset.flip = /scaleX\(-1\)/.test(tr) ? -1 : 1; el.style.transform = "";
+  gsap.set(el, { rotation: +el.dataset.rot, scaleX: +el.dataset.flip });
+});
+const tl = gsap.timeline({ paused: true });
+// pusat tiap kelompok di dunia (x) — kamera mengejar ke sana
+const CX = [540, 1640, 2620, 3640, 4640, 5760];
+const cam = { x: CX[0] - 540, s: 1.0, r: 0 };
+const world = document.getElementById("world");
+function setCam() { world.style.transform = `translate(${-cam.x}px,0) rotate(${cam.r}deg) scale(${cam.s})`; world.style.transformOrigin = `${cam.x + 540}px 960px`; }
+const times = B.map(b => b.t0).concat([S.end_t0]);
+times.forEach((t0, i) => {
+  // OneTake: kamera berangkat sedikit sebelum ketukan, condong ke arah gerak, telat lalu mengendap
+  if (i > 0) {
+    tl.to(cam, { x: CX[i] - 540, duration: .75, ease: "power3.inOut", onUpdate: setCam }, t0 - .45);
+    tl.to(cam, { r: -1.2, duration: .35, ease: "sine.out", onUpdate: setCam }, t0 - .45).to(cam, { r: 0, duration: .6, ease: "back.out(2)", onUpdate: setCam }, t0 - .1);
+    sfx(t0 - .4, "whoosh", .3);
+  }
+  const dur = i < B.length ? B[i].dur : S.total - t0;
+  tl.fromTo(cam, { s: 1.0 }, { s: 1.06, duration: dur, ease: "sine.inOut", onUpdate: setCam }, t0);
+  // assemble-from-empty: potongan kertas terbang masuk berurutan, mendarat dengan pantulan kecil
+  const parts = document.querySelectorAll(".a" + (i + 1));
+  parts.forEach((el, k) => {
+    const at = (i > 0 ? t0 - .3 : t0 + .08) + k * .2;
+    const fromX = (k % 2 ? 1 : -1) * (500 + rnd() * 300), fromY = -200 + rnd() * 400, rot = (rnd() - .5) * 50;
+    const r0 = +el.dataset.rot, fx = +el.dataset.flip;
+    tl.fromTo(el, { x: fromX, y: fromY, rotation: r0 + rot, opacity: 0, scaleX: 1.25 * fx, scaleY: 1.25 },
+      { x: 0, y: 0, rotation: r0, opacity: 1, scaleX: fx, scaleY: 1, duration: .5, ease: "back.out(1.4)" }, at);
+    sfx(at + .35, "paper", .35);
+  });
+});
+tl.fromTo("#logo", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: .5, ease: "power3.out" }, .1);
+tl.set({}, {}, S.total);
+const g = document.getElementById("grain").getContext("2d");
+function grain(f) {
+  const im = g.createImageData(540, 960); let s = 77 + Math.floor(f / 2) * 131;
+  for (let i = 0; i < im.data.length; i += 4) { s = (s * 16807) % 2147483647; const v = (s % 255); im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+  g.putImageData(im, 0, 0);
+}
+window.__seek = (t) => { tl.seek(t, false); setCam(); grain(Math.round(t * 30)); return true; };
+document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.decode()))).then(() => { setCam(); window.__ready = true; });
+</script>
+</body></html>

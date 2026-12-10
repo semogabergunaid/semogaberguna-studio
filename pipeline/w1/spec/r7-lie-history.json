@@ -1,0 +1,78 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r7-lie-history",
+ "n_segs": 9,
+ "theme": "gold",
+ "meta": {
+  "case": "WEIRD HISTORY",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 2,
+  "was": "“UNUSUALLY SHORT”",
+  "big": "1.69 M",
+  "sm": "Average, or even a little tall, for his era."
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "en": "One of these history facts is a lie. Most people pick wrong.",
+   "media": "ottoman.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "s",
+   "s": "The shortest war in history lasted less than an hour.",
+   "en": "One. The shortest war in history lasted less than an hour.",
+   "img": "zanzibar.jpg"
+  },
+  {
+   "seg": 2,
+   "kind": "s",
+   "s": "Nintendo was founded while the Ottoman Empire still existed.",
+   "en": "Two. Nintendo was founded while the Ottoman Empire still existed.",
+   "img": "hanafuda.jpg"
+  },
+  {
+   "seg": 3,
+   "kind": "s",
+   "s": "Napoleon was unusually short for his time.",
+   "en": "Three. Napoleon was unusually short for his time.",
+   "img": "bicorne.jpg"
+  },
+  {
+   "seg": 4,
+   "kind": "ask",
+   "hold": 0.1,
+   "en": "Which one is the lie? Five seconds."
+  },
+  {
+   "gap": 5,
+   "kind": "timer"
+  },
+  {
+   "seg": 5,
+   "kind": "reveal",
+   "hold": 0.5,
+   "en": "Number three is the lie."
+  },
+  {
+   "seg": 6,
+   "kind": "fix",
+   "hold": 0.5,
+   "en": "Napoleon was about one metre sixty-nine. That's average, or even a little tall, for a Frenchman of his era.",
+   "media": "bicorne.jpg"
+  },
+  {
+   "seg": 7,
+   "kind": "true",
+   "hold": 0.6,
+   "en": "The war lasted about thirty-eight minutes, and Nintendo started in 1889, more than thirty years before the Ottoman Empire ended.",
+   "media": "zanzibar.jpg"
+  }
+ ],
+ "end": {
+  "seg": 8,
+  "en": "Did you catch it? Comment your answer, and follow Still Believe for more."
+ }
+}

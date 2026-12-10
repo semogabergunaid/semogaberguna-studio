@@ -1,0 +1,126 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r9-wcf-quickfire",
+ "n_segs": 10,
+ "theme": "gold",
+ "meta": {
+  "series": "WHICH CAME FIRST?",
+  "hookA": "4 ROUNDS",
+  "hookB": "WHICH CAME FIRST?",
+  "hookImg": "titanic.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "titanic.jpg",
+   "en": "Four rounds of which came first. Keep score."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "civilwar.jpg",
+   "claim": "Which came first?",
+   "opts": [
+    "FAX MACHINE",
+    "CIVIL WAR"
+   ],
+   "ans": 0,
+   "verdict": "1843",
+   "img": "civilwar.jpg",
+   "en": "Round one. The fax machine, or the American Civil War?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "The fax machine. It was patented in 1843. The war began in 1861."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "shark.jpg",
+   "claim": "Which came first?",
+   "opts": [
+    "SHARKS",
+    "TREES"
+   ],
+   "ans": 0,
+   "verdict": "450M YRS",
+   "img": "shark.jpg",
+   "en": "Round two. Sharks, or trees?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Sharks. Their oldest fossils are about four hundred and fifty million years old. Trees came about sixty-five million years later."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "titanic.jpg",
+   "claim": "Which came first?",
+   "opts": [
+    "OREO",
+    "TITANIC SINKING"
+   ],
+   "ans": 0,
+   "verdict": "MARCH 1912",
+   "img": "titanic.jpg",
+   "en": "Round three. Oreo cookies, or the sinking of the Titanic?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Oreos. They went on sale in March 1912. Titanic sank that April."
+  },
+  {
+   "seg": 7,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "match.jpg",
+   "claim": "Which came first?",
+   "opts": [
+    "LIGHTER",
+    "MATCH"
+   ],
+   "ans": 0,
+   "verdict": "1823",
+   "img": "match.jpg",
+   "en": "Round four. The lighter, or the match?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 8,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "The lighter. An early one was invented in 1823, a few years before the friction match."
+  }
+ ],
+ "end": {
+  "seg": 9,
+  "en": "What's your score out of four? Comment it, and follow Still Believe."
+ },
+ "speed": 1.0
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Format quick-fire (Fact/Myth, Real/Fake, True/False, A vs B, Exam) — gaya "Evidence Board": foto berbingkai, klaim, dua tombol, timer. -->
+<link rel="stylesheet" href="sb.css">
+<style>
+#bg { position: absolute; inset: 0; z-index: 0; background: radial-gradient(ellipse at 46% 30%, #1c1610 0%, #080706 60%, #030303 100%); }
+body.silver #bg { background: radial-gradient(ellipse at 46% 30%, #161a20 0%, #07080a 60%, #030303 100%); }
+#sb-media img { filter: saturate(.7) contrast(1.05) brightness(.32) blur(2px) !important; }
+.safe { position: absolute; left: 72px; top: 260px; width: 848px; height: 1180px; }
+#hdr { position: absolute; top: 0; left: 0; width: 848px; display: flex; justify-content: space-between; align-items: center; font-family: Mono; font-size: 24px; letter-spacing: .18em; color: var(--cream); }
+#hdr .s { color: var(--accent); border: 2px solid var(--accent); padding: 6px 12px; }
+#dots { display: flex; gap: 10px; }
+#dots i { width: 34px; height: 8px; background: rgba(255,255,255,.18); display: block; }
+#dots i.on { background: linear-gradient(90deg, var(--m1), var(--m3)); }
+#photo { position: absolute; top: 62px; left: 0; width: 848px; height: 500px; overflow: hidden; border: 3px solid var(--accent); box-shadow: 0 24px 50px rgba(0,0,0,.7); background: #000; }
+#photo .im { position: absolute; inset: -30px; background-size: cover; background-position: center; filter: saturate(.92) contrast(1.06) brightness(.92); }
+#photo .im.b { opacity: 0; }
+#photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(0,0,0,.6)); box-shadow: inset 0 0 90px 10px rgba(0,0,0,.5); }
+#rlabel { position: absolute; left: 22px; bottom: 16px; z-index: 2; font-family: Anton; font-size: 64px; line-height: 1; }
+#hook { position: absolute; top: 140px; left: 0; width: 848px; text-align: center; z-index: 3; }
+#hook .a { font-family: Anton; font-size: 150px; line-height: .95; filter: drop-shadow(0 10px 26px rgba(0,0,0,.85)); }
+#hook .b { display: inline-block; margin-top: 26px; font-family: Anton; font-size: 64px; color: #0a0806; padding: 8px 30px 2px; }
+#claim { position: absolute; top: 588px; left: 0; width: 848px; text-align: center; font-family: Grotesk; font-weight: 700; font-size: 52px; line-height: 1.12; color: #fff; }
+#opts { position: absolute; top: 768px; left: 0; width: 848px; display: flex; gap: 28px; }
+.op { flex: 1; height: 96px; border: 4px solid var(--accent); display: flex; align-items: center; justify-content: center; font-family: Anton; font-size: 58px; letter-spacing: .04em; color: #fff; background: rgba(0,0,0,.45); position: relative; overflow: hidden; }
+.op.long { font-size: 40px; padding: 0 16px; text-align: center; line-height: 1; }
+.op.win { color: #0a0806; background-image: linear-gradient(175deg, var(--m1), var(--m2) 40%, var(--m3) 70%, var(--m4)); border-color: var(--m1); }
+.op.lose { border-color: rgba(199,20,42,.8); color: rgba(255,255,255,.35); text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 6px; }
+#ansbig { position: absolute; top: 760px; left: 0; width: 848px; text-align: center; font-family: Anton; font-size: 120px; line-height: 1; white-space: nowrap; filter: drop-shadow(0 10px 24px rgba(0,0,0,.8)); }
+#verdict { position: absolute; top: 470px; right: 24px; z-index: 4; font-family: Inter; font-weight: 900; font-size: 64px; padding: 0 20px; border: 8px solid; border-radius: 12px; transform: rotate(-8deg); background: rgba(0,0,0,.35); }
+</style></head>
+<body>
+<div id="bg"></div>
+<div class="safe">
+  <div id="hdr"><span class="s" id="series"></span><span id="dots"></span></div>
+  <div id="photo"><div class="im a"></div><div class="im b"></div><div id="rlabel" class="metal"></div></div>
+  <div id="hook"><div class="a metal"></div><div class="b metal-bg"></div></div>
+  <div id="claim"></div>
+  <div id="opts"><div class="op" id="o0"></div><div class="op" id="o1"></div></div>
+  <div id="ansbig" class="metal"></div>
+  <div id="verdict"></div>
+</div>
+<script type="module">
+import { fit, S, B, END, sfx, seg, eo, back, lerp, $, kinds, by, win, timer, timerSfx, endSfx, boot } from './sb.js';
+const M = S.meta;
+const hook = by('hook'), qs = kinds('q'), as = kinds('a'), gaps = kinds('timer');
+$('#series').textContent = M.series; $('#hook .a').innerHTML = M.hookA; $('#hook .b').textContent = M.hookB;
+qs.forEach(() => $('#dots').insertAdjacentHTML('beforeend', '<i></i>'));
+const D = [...document.querySelectorAll('#dots i')];
+const imA = $('#photo .im.a'), imB = $('#photo .im.b');
+// pra-muat foto
+const pre = [...new Set([M.hookImg, ...qs.map(q => q.img)].filter(Boolean))].map(s => { const i = new Image(); i.src = 'media/' + s; return i.decode().catch(() => {}); });
+await Promise.all(pre);
+sfx(.02, 'low', .45); sfx(.08, 'riser', .2);
+qs.forEach(q => sfx(q.t0, 'whoosh', .25)); gaps.forEach(timerSfx);
+as.forEach((a, i) => { sfx(a.t0 + .05, 'ding', .3); if (qs[i].opts) sfx(a.t0 + .35, 'stamp', .3); });
+endSfx();
+let fitted = -1;
+function frame(t) {
+  // indeks ronde
+  let qi = -1; qs.forEach((q, i) => { if (t >= q.t0) qi = i; });
+  const roundEnd = i => (qs[i + 1] ? qs[i + 1].t0 : END);
+  D.forEach((d, i) => d.classList.toggle('on', i <= qi));
+  $('#hdr').style.opacity = seg(t, hook.t0 + hook.dur - .4, hook.t0 + hook.dur);
+  // foto: hook memakai hookImg; tiap ronde fotonya sendiri, crossfade
+  const cur = qi < 0 ? M.hookImg : qs[qi].img, prev = qi <= 0 ? M.hookImg : qs[qi - 1].img;
+  const ts = qi < 0 ? 0 : qs[qi].t0;
+  const k = qi < 0 ? 1 : seg(t, ts, ts + .45);
+  imA.style.backgroundImage = `url(media/${prev})`; imB.style.backgroundImage = `url(media/${cur})`;
+  imB.style.opacity = qi < 0 ? 1 : k; imA.style.opacity = qi < 0 ? 0 : 1 - k;
+  const kb = clampK((t - ts) / 9);
+  imB.style.transform = `scale(${1.04 + .07 * kb}) translate(${-12 * kb}px, ${-8 * kb}px)`;
+  $('#photo').style.opacity = END - t > 0 ? 1 - seg(t, END - .3, END) : 0;
+  $('#rlabel').textContent = qi >= 0 ? (M.labels ? M.labels[qi] : `0${qi + 1}`) : '';
+  // hook
+  $('#hook').style.opacity = win(t, hook, .05, .3);
+  $('#hook .a').style.transform = `scale(${lerp(1.2, 1, eo(seg(t, 0, .5)))})`;
+  $('#hook .b').style.transform = `scaleX(${eo(seg(t, .45, .85))})`;
+  // klaim + opsi
+  ['#claim', '#opts', '#ansbig', '#verdict'].forEach(s => $(s).style.opacity = 0);
+  if (qi >= 0 && t < END) {
+    const q = qs[qi], a = as[qi], out = 1 - seg(t, roundEnd(qi) - .2, roundEnd(qi));
+    $('#claim').textContent = q.claim; $('#claim').style.fontSize = (q.claim.length > 56 ? 44 : 52) + 'px';
+    $('#claim').style.opacity = seg(t, q.t0 + .1, q.t0 + .4) * out;
+    $('#claim').style.transform = `translateY(${(1 - eo(seg(t, q.t0 + .1, q.t0 + .5))) * 30}px)`;
+    const rev = t >= a.t0;
+    if (q.opts) {
+      $('#opts').style.opacity = seg(t, q.t0 + .35, q.t0 + .7) * out;
+      [0, 1].forEach(j => {
+        const o = $('#o' + j); o.textContent = q.opts[j]; o.classList.toggle('long', q.opts[j].length > 8);
+        o.classList.toggle('win', rev && j === q.ans); o.classList.toggle('lose', rev && j !== q.ans && t >= a.t0 + .3);
+        o.style.transform = `scale(${rev && j === q.ans ? lerp(1.12, 1, eo(seg(t, a.t0, a.t0 + .35))) : 1})`;
+      });
+      if (rev && q.verdict) {
+        const v = $('#verdict'); v.textContent = q.verdict; const good = q.vgood !== false;
+        v.style.color = good ? 'var(--m1)' : '#ff4a57'; v.style.borderColor = good ? 'var(--m2)' : 'var(--red)';
+        const p = seg(t, a.t0 + .3, a.t0 + .5); v.style.opacity = p * out; v.style.transform = `rotate(-8deg) scale(${lerp(2, 1, eo(p))})`;
+      }
+    } else if (rev) {
+      if (fitted !== qi) { $('#ansbig').textContent = a.big; fit($('#ansbig'), 120, 840); fitted = qi; }
+      $('#ansbig').style.opacity = seg(t, a.t0, a.t0 + .25) * out;
+      $('#ansbig').style.transform = `scale(${lerp(.7, 1, back(seg(t, a.t0, a.t0 + .45)))})`;
+    }
+  }
+  const g = gaps.find(g => t >= g.t0 && t < g.t0 + g.dur);
+  timer(t, g, 260 + 62 + 250, M.timerLabel || 'COMMENT YOUR ANSWER');
+}
+const clampK = x => Math.min(1, Math.max(0, x));
+boot(frame);
+</script></body></html>

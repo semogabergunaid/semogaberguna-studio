@@ -1,0 +1,64 @@
+{
+ "vo": "/home/claude/sb/films/deco/t01-oxford-aztec.mp3",
+ "vo_speed": 1.0,
+ "bed_gain": 0.5,
+ "weights": [
+  17,
+  41,
+  22,
+  7,
+  51,
+  71,
+  41,
+  58
+ ],
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "en": "Which came first?",
+   "hold": 0.25
+  },
+  {
+   "seg": 1,
+   "kind": "versus",
+   "en": "Oxford University\u2026 or the Aztec Empire?"
+  },
+  {
+   "seg": 2,
+   "kind": "rule",
+   "en": "You have five seconds.",
+   "hold": 0.1
+  },
+  {
+   "gap": 5.2,
+   "kind": "timer"
+  },
+  {
+   "seg": 3,
+   "kind": "answer",
+   "en": "Oxford.",
+   "hold": 0.6
+  },
+  {
+   "seg": 4,
+   "kind": "fact1",
+   "en": "Teaching there had already begun by 1096."
+  },
+  {
+   "seg": 5,
+   "kind": "fact2",
+   "en": "The Aztecs founded their capital, Tenochtitlan, in 1325."
+  },
+  {
+   "seg": 6,
+   "kind": "gap",
+   "en": "That's more than 200 years later.",
+   "hold": 0.5
+  },
+  {
+   "seg": 7,
+   "en": "Comment your score, and follow for a new battle every day."
+  }
+ ]
+}

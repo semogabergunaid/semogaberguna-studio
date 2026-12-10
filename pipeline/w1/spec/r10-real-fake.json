@@ -1,0 +1,127 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r10-real-fake",
+ "n_segs": 10,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "3 REAL<br>1 FAKE",
+  "hookB": "SPOT IT",
+  "hookImg": "venus.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "venus.jpg",
+   "en": "Three of these are real. One is fake. Can you spot it?"
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "wombat.jpg",
+   "claim": "Wombats poop cubes.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "img": "wombat.jpg",
+   "en": "Round one. Wombats poop cubes. Real, or fake?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Real. Their intestines shape it into cubes."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "venus.jpg",
+   "claim": "A day on Venus is longer than its year.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "img": "venus.jpg",
+   "en": "Round two. A day on Venus is longer than its year."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Real. One spin takes about two hundred and forty-three Earth days. One orbit takes about two hundred and twenty-five."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "pluto.jpg",
+   "claim": "Russia is bigger than Pluto.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "img": "pluto.jpg",
+   "en": "Round three. Russia is bigger than Pluto."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Fake. Pluto's surface is slightly bigger than all of Russia."
+  },
+  {
+   "seg": 7,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "cleopatra.jpg",
+   "claim": "Cleopatra lived closer to the Moon landing than to the Great Pyramid.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "img": "cleopatra.jpg",
+   "en": "Round four. Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 8,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Real. About two thousand years to the Moon landing, but about two and a half thousand back to the pyramid."
+  }
+ ],
+ "end": {
+  "seg": 9,
+  "en": "Which one fooled you? Comment below, and follow Still Believe."
+ },
+ "speed": 1.0
+}

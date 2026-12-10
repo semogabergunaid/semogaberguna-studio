@@ -1,0 +1,92 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r12-mandela-quotes",
+ "n_segs": 8,
+ "theme": "gold",
+ "speed": 1.0,
+ "meta": {},
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "a": "YOU QUOTED|THESE WRONG",
+   "b": "> 3 ROUNDS. BE HONEST.",
+   "hold": 0.2,
+   "media": "brain.jpg",
+   "en": "You've quoted these wrong your whole life. Let's test it."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "q": "DARTH VADER SAYS...",
+   "opts": [
+    "\"LUKE, I AM...\"",
+    "\"NO, I AM...\""
+   ],
+   "ans": 1,
+   "note": "!! NO \"LUKE\" IN THE LINE",
+   "media": "moon.jpg",
+   "en": "Round one. Darth Vader says... Luke, I am your father... or, No, I am your father?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "No, I am your father. Luke's name isn't in the line."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "q": "CASABLANCA (1942)...",
+   "opts": [
+    "\"PLAY IT AGAIN, SAM\"",
+    "\"PLAY IT, SAM\""
+   ],
+   "ans": 1,
+   "note": "!! \"AGAIN\" NEVER SAID",
+   "media": "filmreel.jpg",
+   "en": "Round two. In Casablanca... Play it again, Sam... or, Play it, Sam?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "Play it, Sam. The word again is never said."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "q": "APOLLO 13 (1970)...",
+   "opts": [
+    "\"WE HAVE A PROBLEM\"",
+    "\"WE'VE HAD A PROBLEM\""
+   ],
+   "ans": 1,
+   "note": "!! THE FILM CHANGED IT",
+   "media": "apollo13.jpg",
+   "en": "Round three. Apollo 13. Houston, we have a problem... or, Houston, we've had a problem?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "We've had a problem. The 1995 film changed it."
+  }
+ ],
+ "end": {
+  "seg": 7,
+  "en": "How many did you get right? Comment your score, and follow Still Believe."
+ }
+}

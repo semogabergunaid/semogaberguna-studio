@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Format "1% vs 99%" — gaya Dark Tech Keynote / game show: tangga level, angka metalik raksasa, sapuan cahaya. -->
+<link rel="stylesheet" href="sb.css">
+<style>
+#bg { position: absolute; inset: 0; z-index: 0; background: radial-gradient(ellipse at 46% 34%, #1a1611 0%, #080706 58%, #030303 100%); }
+body.silver #bg { background: radial-gradient(ellipse at 46% 34%, #15181d 0%, #07080a 58%, #030303 100%); }
+#grid { position: absolute; inset: 0; opacity: .16;
+  background-image: linear-gradient(rgba(255,255,255,.35) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.35) 1px, transparent 1px);
+  background-size: 90px 90px; -webkit-mask-image: radial-gradient(ellipse at 46% 45%, #000 0%, transparent 70%); }
+#sweep { position: absolute; z-index: 2; left: -400px; top: 0; width: 300px; height: 1920px; transform: skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(255,240,200,.07), transparent); }
+#glow { position: absolute; left: 96px; top: 330px; width: 800px; height: 800px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 22%, transparent) 0%, transparent 65%); }
+.safe { position: absolute; left: 72px; top: 260px; width: 848px; height: 1180px; }
+#pills { position: absolute; top: 20px; left: 0; width: 848px; display: flex; justify-content: center; gap: 18px; }
+.pill { width: 250px; height: 92px; border-radius: 14px; border: 2px solid rgba(255,255,255,.16); background: rgba(255,255,255,.03);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.pill .a { font-family: Mono; font-size: 20px; letter-spacing: .2em; color: rgba(255,255,255,.55); }
+.pill .b { font-family: Anton; font-size: 40px; color: rgba(255,255,255,.4); line-height: 1.05; }
+.pill.on { border-color: var(--accent); box-shadow: 0 0 34px color-mix(in srgb, var(--accent) 40%, transparent); }
+.pill.on .b, .pill.done .b { color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-image: linear-gradient(175deg, var(--m1), var(--m2) 40%, var(--m3) 65%, var(--m4)); }
+.pill.on .a { color: var(--accent); }
+.pill.done { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+.pill .chk { position: absolute; right: 12px; top: 8px; font-family: Inter; font-weight: 900; font-size: 26px; color: var(--accent); opacity: 0; }
+.pill.done .chk { opacity: 1; }
+.layer { position: absolute; left: 0; width: 848px; text-align: center; opacity: 0; }
+#hook { top: 150px; }
+#hook .big { font-family: Anton; font-size: 400px; line-height: .95; }
+#hook .l1 { font-family: Grotesk; font-weight: 700; font-size: 62px; color: #fff; letter-spacing: .06em; margin-top: 18px; }
+#hook .l2 { display: inline-block; margin-top: 18px; padding: 8px 34px 4px; font-family: Anton; font-size: 110px; color: #0a0806; }
+#q { top: 170px; }
+#q .kick { font-family: Mono; font-size: 26px; letter-spacing: .22em; color: var(--accent); }
+#q .k1 { white-space: nowrap; font-family: Anton; font-size: 190px; line-height: .98; margin-top: 18px; }
+#q .k2 { font-family: Grotesk; font-weight: 700; font-size: 78px; color: #fff; line-height: 1.05; margin-top: 8px; }
+#a { top: 180px; }
+#a .kick { font-family: Mono; font-size: 26px; letter-spacing: .22em; color: var(--accent); }
+#a .big { white-space: nowrap; font-family: Anton; font-size: 330px; line-height: .95; margin-top: 10px; filter: drop-shadow(0 16px 30px rgba(0,0,0,.7)); }
+#a .small { font-family: Grotesk; font-weight: 700; font-size: 64px; letter-spacing: .1em; color: #fff; }
+#bignum { position: absolute; right: -40px; top: 360px; font-family: Anton; font-size: 900px; line-height: 1; color: transparent;
+  -webkit-text-stroke: 3px rgba(255,255,255,.07); }
+</style></head>
+<body>
+<div id="bg"></div><div id="grid"></div><div id="glow"></div><div id="sweep"></div>
+<div class="safe">
+  <div id="bignum"></div>
+  <div id="pills"></div>
+  <div class="layer" id="hook"><div class="big metal"></div><div class="l1"></div><div class="l2 metal-bg"></div></div>
+  <div class="layer" id="q"><div class="kick"></div><div class="k1 metal"></div><div class="k2"></div></div>
+  <div class="layer" id="a"><div class="kick">ANSWER</div><div class="big metal"></div><div class="small"></div></div>
+</div>
+<script type="module">
+import { fit, S, B, END, sfx, seg, eo, back, lerp, $, kinds, by, win, timer, timerSfx, endSfx, boot } from './sb.js';
+const M = S.meta;
+const pills = $('#pills');
+M.levels.forEach((p, i) => pills.insertAdjacentHTML('beforeend', `<div class="pill"><div class="a">LEVEL ${i + 1}</div><div class="b">${p}</div><div class="chk">✓</div></div>`));
+const P = [...document.querySelectorAll('.pill')];
+const hook = by('hook'), qs = kinds('q'), as = kinds('a'), gaps = kinds('timer');
+$('#hook .big').textContent = hook.big; $('#hook .l1').textContent = hook.l1; $('#hook .l2').textContent = hook.l2;
+
+sfx(.02, 'low', .45); sfx(.1, 'riser', .2);
+qs.forEach(q => { sfx(q.t0, 'whoosh', .25); });
+as.forEach(a => sfx(a.t0 + .05, 'ding', .35));
+gaps.forEach(timerSfx); endSfx();
+
+function frame(t) {
+  $('#sweep').style.left = (-400 + ((t * 260) % 1900)) + 'px';
+  $('#glow').style.transform = `scale(${1 + .05 * Math.sin(t * 1.3)})`;
+  // hook
+  const kh = win(t, hook, .05, .3);
+  $('#hook').style.opacity = kh;
+  $('#hook .big').style.transform = `scale(${lerp(1.35, 1, eo(seg(t, 0, .5)))})`;
+  $('#hook .l1').style.opacity = seg(t, .35, .7);
+  $('#hook .l2').style.transform = `scaleX(${eo(seg(t, .6, 1.0))})`;
+  // level aktif
+  let lv = -1; qs.forEach((q, i) => { if (t >= q.t0) lv = i; });
+  $('#pills').style.opacity = seg(t, hook.t0 + hook.dur - .3, hook.t0 + hook.dur);
+  P.forEach((p, i) => {
+    const doneT = as[i] ? as[i].t0 + .3 : Infinity;
+    p.classList.toggle('on', i === lv && t < (qs[i + 1] ? qs[i + 1].t0 : END));
+    p.classList.toggle('done', t >= doneT && i !== lv || (t >= doneT && i === lv && false));
+    if (i === lv && t >= doneT) p.classList.add('done');
+  });
+  // pertanyaan (tetap tampil selama timer, naik sedikit)
+  let qi = -1; qs.forEach((q, i) => { if (t >= q.t0 && t < as[i].t0) qi = i; });
+  if (qi >= 0) {
+    const q = qs[qi];
+    $('#q .kick').textContent = `LEVEL ${qi + 1} · ${M.levels[qi]} KNOW THIS`;
+    if ($('#q .k1').textContent !== q.k1) { $('#q .k1').textContent = q.k1; fit($('#q .k1'), 190, 840); } $('#q .k2').textContent = q.k2;
+    $('#q').style.opacity = seg(t, q.t0, q.t0 + .3) * (1 - seg(t, as[qi].t0 - .2, as[qi].t0));
+    $('#q').style.transform = `translateY(${(1 - eo(seg(t, q.t0, q.t0 + .45))) * 60 }px)`;
+    $('#bignum').textContent = qi + 1;
+  } else $('#q').style.opacity = 0;
+  timer(t, gaps.find(g => t >= g.t0 && t < g.t0 + g.dur), 1000);
+  // jawaban
+  const ai = as.findIndex(a => t >= a.t0 && t < a.t0 + a.dur);
+  if (ai >= 0) {
+    const a = as[ai];
+    if ($('#a .big').textContent !== a.big) { $('#a .big').textContent = a.big; fit($('#a .big'), a.size || 330, 840); } $('#a .small').textContent = a.small || '';
+    $('#a').style.opacity = win(t, a, .15, .25);
+    $('#a .big').style.transform = `scale(${lerp(.6, 1, back(seg(t, a.t0, a.t0 + .45)))})`;
+    $('#a .small').style.opacity = seg(t, a.t0 + .3, a.t0 + .6);
+  } else $('#a').style.opacity = 0;
+  $('#bignum').style.opacity = qi >= 0 || ai >= 0 ? 1 : 0;
+}
+boot(frame);
+</script></body></html>

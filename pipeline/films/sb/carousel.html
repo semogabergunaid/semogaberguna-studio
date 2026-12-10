@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Carousel Still Believe? 1080x1350 — satu template, beberapa tema (gold keynote, silver, dossier, crt, engrave). -->
+<link rel="stylesheet" href="sb.css">
+<style>
+html, body { width: 1080px; height: 1350px; }
+#s { position: absolute; inset: 0; overflow: hidden; }
+.bgk { position: absolute; inset: 0; }
+body.t-gold .bgk { background: radial-gradient(ellipse at 40% 30%, #1d1710 0%, #080706 60%, #030303 100%); }
+body.t-silver .bgk { background: radial-gradient(ellipse at 40% 30%, #161a20 0%, #07080a 60%, #030303 100%); }
+body.t-paper .bgk { background: radial-gradient(ellipse at 50% 40%, #2a221a 0%, #14110e 55%, #080706 100%); }
+body.t-crt .bgk { background: radial-gradient(ellipse at 50% 42%, #1c140a 0%, #0a0704 62%, #020201 100%); }
+body.t-engrave .bgk { background: radial-gradient(ellipse at 50% 38%, #241b10 0%, #0d0a06 60%, #040302 100%); }
+.grid { position: absolute; inset: 0; opacity: .13; background-image: linear-gradient(rgba(255,255,255,.35) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.35) 1px, transparent 1px);
+  background-size: 90px 90px; -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 0%, transparent 70%); }
+.dots { position: absolute; inset: 0; opacity: .22; background-image: radial-gradient(circle, rgba(240,190,60,.55) 1.6px, transparent 2px); background-size: 16px 16px;
+  -webkit-mask-image: radial-gradient(ellipse at 80% 15%, #000 0%, transparent 50%); }
+.scan { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0,0,0,.28) 0 2px, transparent 2px 5px); }
+.vig { position: absolute; inset: 0; box-shadow: inset 0 0 240px 50px rgba(0,0,0,.85); }
+.frame { position: absolute; inset: 40px; border: 2px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+body.t-engrave .frame { border: 3px solid var(--accent); outline: 2px solid rgba(240,190,60,.4); outline-offset: -14px; }
+.top { position: absolute; top: 70px; left: 90px; right: 90px; display: flex; justify-content: space-between; align-items: center; }
+.top .lg { font-family: Anton; font-size: 52px; }
+.top .pg { font-family: Mono; font-size: 24px; letter-spacing: .14em; color: rgba(255,255,255,.6); }
+.top .ser { font-family: Mono; font-size: 22px; letter-spacing: .2em; color: var(--accent); border: 2px solid var(--accent); padding: 6px 12px; }
+.body { position: absolute; left: 90px; right: 90px; top: 190px; bottom: 150px; display: flex; flex-direction: column; justify-content: center; }
+.foot { position: absolute; bottom: 72px; left: 90px; right: 90px; display: flex; justify-content: space-between; font-family: Mono; font-size: 22px; letter-spacing: .18em; color: rgba(255,255,255,.55); }
+.foot b { color: var(--accent); font-weight: 400; }
+.kick { font-family: Mono; font-size: 28px; letter-spacing: .24em; color: var(--accent); }
+.h1 { font-family: Anton; font-size: 150px; line-height: .96; margin-top: 22px; }
+.h2 { font-family: Anton; font-size: 96px; line-height: 1; }
+.en { font-family: Inter; font-weight: 900; font-size: 52px; line-height: 1.14; color: #fff; }
+.idt { font-family: Inter; font-weight: 500; font-style: italic; font-size: 34px; line-height: 1.3; color: var(--accent); margin-top: 22px; }
+.num { font-family: Anton; font-size: 230px; line-height: .85; }
+.lbl { display: inline-block; font-family: Mono; font-size: 26px; letter-spacing: .2em; padding: 8px 16px; margin-bottom: 18px; }
+.lbl.myth { color: #ff5a66; border: 3px solid var(--red); }
+.lbl.truth { color: #0b0907; }
+.strike { font-family: Inter; font-weight: 900; font-size: 46px; line-height: 1.15; color: rgba(255,255,255,.55); text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 6px; }
+.rule { height: 3px; width: 260px; margin: 40px 0; }
+.vs { display: flex; flex-direction: column; gap: 26px; }
+.opt { border: 3px solid var(--accent); padding: 28px 34px; font-family: Anton; font-size: 82px; line-height: 1; color: #fff; display: flex; gap: 30px; align-items: center; background: rgba(0,0,0,.35); }
+.opt small { font-family: Mono; font-size: 30px; color: var(--accent); }
+.vsm { align-self: center; font-family: Playfair; font-weight: 900; font-style: italic; font-size: 64px; color: var(--accent); margin: -8px 0; }
+.big { font-family: Anton; font-size: 170px; line-height: .95; }
+.card { background: #EFE6D2; color: #15120F; padding: 44px 50px; box-shadow: 0 24px 50px rgba(0,0,0,.6); transform: rotate(-1.2deg); position: relative; }
+.card .n { font-family: Slab; font-size: 120px; line-height: .9; }
+.card .t { font-family: Inter; font-weight: 900; font-size: 54px; line-height: 1.14; margin-top: 18px; }
+.card .i { font-family: Inter; font-weight: 500; font-style: italic; font-size: 32px; line-height: 1.3; color: #6b5214; margin-top: 18px; }
+.card .tape { position: absolute; width: 170px; height: 46px; background: rgba(240,190,60,.75); top: -20px; left: 60px; transform: rotate(-5deg); }
+.stamp { position: absolute; right: 40px; bottom: 40px; font-family: Inter; font-weight: 900; font-size: 80px; padding: 0 22px; border: 9px solid; border-radius: 12px; transform: rotate(-10deg); mix-blend-mode: multiply; }
+.stamp.lie { color: var(--red); border-color: var(--red); } .stamp.true { color: #8a6414; border-color: #8a6414; }
+body.t-crt .body, body.t-crt .top .pg { font-family: VT; }
+body.t-crt .en { font-family: VT; font-weight: 400; font-size: 72px; line-height: 1; color: #F4C04A; text-shadow: 0 0 12px rgba(244,192,74,.7); }
+body.t-crt .strike { font-family: VT; font-size: 64px; color: rgba(244,192,74,.5); }
+body.t-crt .h1 { font-family: VT; font-size: 150px; line-height: .88; color: #F4C04A; text-shadow: 0 0 14px rgba(244,192,74,.8); background: none; -webkit-background-clip: initial; }
+.qlist { display: flex; flex-direction: column; gap: 30px; }
+.qlist div { font-family: Inter; font-weight: 900; font-size: 40px; color: #fff; line-height: 1.15; display: flex; gap: 22px; }
+.qlist div span { font-family: Anton; font-weight: 400; color: var(--accent); font-size: 50px; min-width: 50px; }
+.qlist div i { display: block; font-family: Inter; font-weight: 500; font-size: 28px; color: var(--accent); margin-top: 6px; }
+.swipe { margin-top: 56px; font-family: Mono; font-size: 30px; letter-spacing: .24em; color: #fff; }
+.swipe b { color: var(--accent); font-weight: 400; }
+.endlogo { font-family: Anton; font-size: 300px; line-height: 1; text-align: center; }
+.endname { font-family: Anton; font-size: 90px; letter-spacing: .08em; text-align: center; margin-top: 10px; }
+.center { text-align: center; }
+
+.ph { position: relative; width: 900px; height: 500px; background-size: cover; background-position: center; border: 3px solid var(--accent);
+  box-shadow: 0 24px 50px rgba(0,0,0,.6); flex: none; }
+.ph::after { content: ''; position: absolute; inset: 0; box-shadow: inset 0 0 120px 20px rgba(0,0,0,.55); background: linear-gradient(180deg, transparent 55%, rgba(0,0,0,.55)); }
+.ph .badge { position: absolute; left: 28px; bottom: 14px; font-family: Anton; font-size: 120px; line-height: 1; z-index: 2; filter: drop-shadow(0 6px 14px rgba(0,0,0,.8)); }
+.ph.crt { filter: grayscale(1) sepia(1) saturate(2.4) hue-rotate(-10deg) brightness(.6) contrast(1.2); }
+.ph.eng { filter: grayscale(1) sepia(.7) saturate(1.3) contrast(1.1) brightness(.85); }
+.ph.real { filter: saturate(.9) contrast(1.05) brightness(.9); }
+.coverbg { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: .38; filter: saturate(.8) brightness(.8); }
+.coverbg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,4,3,.85), rgba(5,4,3,.35) 40%, rgba(5,4,3,.9)); }
+.withph .en { font-size: 44px; } .withph .strike { font-size: 38px; } .withph .rule { margin: 26px 0; }
+.endname2 { font-family: Anton; font-size: 190px; line-height: 1; text-align: center; }
+</style></head>
+<body><div id="s"></div>
+<script>
+const D = window.DATA;
+document.body.classList.add('t-' + D.theme); if (D.theme === 'silver') document.body.classList.add('silver');
+const deco = { gold: '<div class="grid"></div>', silver: '<div class="grid"></div>', paper: '<div class="dots"></div>', crt: '<div class="scan"></div>', engrave: '' };
+const grade = { crt: 'crt', engrave: 'eng' };
+const ph = (s, badge) => s.img ? `<div class="ph ${grade[D.theme] || 'real'}" style="background-image:url(media/${s.img})">${badge ? `<div class="badge metal">${badge}</div>` : ''}</div>` : '';
+function slide(i) {
+  const s = D.slides[i], n = D.slides.length, P = !!s.img && s.type !== 'cover';
+  let h = `<div class="bgk"></div>${s.type === 'cover' && s.img ? `<div class="coverbg" style="background-image:url(media/${s.img})"></div>` : ''}${deco[D.theme]}<div class="vig"></div><div class="frame"></div>
+   <div class="top"><span class="ser">${D.series}</span><span class="pg">${String(i + 1).padStart(2, '0')}/${String(n).padStart(2, '0')}</span></div>
+   <div class="body ${P ? 'withph' : ''}" ${P ? 'style="justify-content:flex-start;top:170px"' : ''}>`;
+  const num = n0 => P ? '' : `<div class="num metal">${n0}</div>`;
+  if (s.type === 'cover') h += `<div class="kick">${s.kick}</div><div class="h1 metal">${s.title}</div><div class="swipe">SWIPE <b>→</b></div>`;
+  if (s.type === 'myth') h += `${ph(s, s.n)}${num(s.n)}<div style="margin-top:${P ? 34 : 40}px"><span class="lbl myth">MYTH</span></div><div class="strike">${s.myth}</div>
+     <div class="rule metal-bg"></div><div><span class="lbl truth metal-bg">TRUTH</span></div><div class="en">${s.en}</div>`;
+  if (s.type === 'fact') h += `${ph(s, s.n)}${num(s.n)}<div class="en" style="margin-top:${P ? 40 : 46}px;font-size:${P ? 52 : 60}px">${s.en}</div><div class="rule metal-bg"></div><div class="en" style="font-size:36px;font-weight:700;color:rgba(255,255,255,.85)">${s.more}</div>`;
+  if (s.type === 'quote') h += `${ph(s, s.n)}${num(s.n)}<div style="margin-top:${P ? 30 : 36}px"><span class="lbl myth">EVERYONE QUOTES</span></div><div class="strike">${s.myth}</div>
+     <div class="rule metal-bg"></div><div><span class="lbl truth metal-bg">${s.lab || 'THE REAL LINE'}</span></div><div class="en">${s.en}</div>`;
+  if (s.type === 'vs') h += `${ph(s)}<div class="kick" style="margin-top:${P ? 34 : 0}px">ROUND ${s.r} · WHICH CAME FIRST?</div><div class="vs" style="margin-top:${P ? 24 : 40}px"><div class="opt" ${P ? 'style="font-size:66px;padding:20px 30px"' : ''}><small>A</small>${s.a}</div><div class="vsm">or</div><div class="opt" ${P ? 'style="font-size:66px;padding:20px 30px"' : ''}><small>B</small>${s.b}</div></div>${P ? '' : '<div class="swipe">ANSWER NEXT <b>→</b></div>'}`;
+  if (s.type === 'ans') h += `${ph(s)}<div class="kick" style="margin-top:${P ? 34 : 0}px">ROUND ${s.r} · ANSWER</div><div class="big metal" style="margin-top:14px;font-size:${P ? 120 : 170}px">${s.big}</div><div class="rule metal-bg"></div><div class="en" style="font-size:42px">${s.en}</div>`;
+  if (s.type === 'card') h += `${P ? ph(s) : ''}<div class="card" style="${P ? 'margin-top:40px;padding:30px 44px' : ''}"><div class="tape"></div><div class="n" ${P ? 'style="font-size:90px"' : ''}>0${s.n}</div><div class="t" ${P ? 'style="font-size:46px"' : ''}>${s.en}</div>${s.stamp ? `<div class="stamp ${s.stamp}">${s.stamp.toUpperCase()}</div>` : ''}</div>${s.foot ? `<div class="swipe">${s.foot}</div>` : ''}`;
+  if (s.type === 'reveal') h += `${ph(s)}<div class="kick" style="margin-top:${P ? 34 : 0}px">THE LIE WAS</div><div class="h2 metal" style="margin-top:18px">${s.big}</div><div class="rule metal-bg"></div><div class="en" style="font-size:44px">${s.en}</div>`;
+  if (s.type === 'quiz') h += `<div class="kick">${s.kick}</div><div class="qlist" style="margin-top:44px">${s.qs.map((q, k) => `<div><span>${k + 1}</span><p style="margin:0">${q}</p></div>`).join('')}</div><div class="swipe">ANSWERS ON THE NEXT SLIDE <b>→</b></div>`;
+  if (s.type === 'answers') h += `<div class="kick">ANSWERS</div><div class="qlist" style="margin-top:44px">${s.qs.map((q, k) => `<div><span>${k + 1}</span><p style="margin:0">${q}</p></div>`).join('')}</div>`;
+  if (s.type === 'end') h += `<div class="endname2 metal">STILL<br>BELIEVE?</div><div class="rule metal-bg" style="margin:44px auto"></div><div class="en center" style="font-size:46px">${s.en}</div>`;
+  h += `</div><div class="foot"><span>STILL BELIEVE?</span><b>${i < n - 1 ? 'SWIPE →' : 'FOLLOW'}</b></div>`;
+  document.getElementById('s').innerHTML = h;
+}
+window.show = async i => { slide(i); await Promise.all([...document.querySelectorAll('.ph,.coverbg')].map(el => new Promise(r => { const m = el.style.backgroundImage.match(/url\("?(.*?)"?\)/); if (!m) return r(); const im = new Image(); im.onload = r; im.onerror = r; im.src = m[1]; }))); return true; };
+document.fonts.ready.then(async () => { for (const f of ['52px Anton', '900 40px Inter', '500 italic 30px Inter', '26px Mono', '40px VT', '40px Slab', '900 italic 40px Playfair']) await document.fonts.load(f); window.__ready = true; });
+</script>
+</body></html>

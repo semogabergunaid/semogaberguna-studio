@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Seri "Which Came First?" — gaya Art Deco (Lemo-Opuscar, engine MIT). Canvas2D, deterministik di t. -->
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}canvas{display:block}</style>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import * as D from './engine/deco.js';
+import * as T from './engine/type.js';
+import * as BL from './engine/bulbs.js';
+const { clamp, lerp, seg, ss, eo, eio, back } = D;
+const g = document.getElementById('c').getContext('2d');
+const W = 1080, H = 1920, AX = 500;           // sumbu tengah di dalam safe zone (72..920)
+const S = window.SPEC, B = S.beats;
+const SFX = []; window.SFX = SFX; const sfx = (t, type, gain) => SFX.push({ t, type, gain: gain ?? .35 });
+const by = k => B.find(b => b.kind === k);
+const tHook = by('hook'), tVs = by('versus'), tRule = by('rule'), tTimer = by('timer'), tAns = by('answer'), tF1 = by('fact1'), tF2 = by('fact2'), tGap = by('gap');
+const END = S.end_t0;
+await document.fonts.load('80px Limelight'); await document.fonts.load('80px Poiret'); await document.fonts.load('600 40px Josefin'); await document.fonts.load('80px Italiana');
+const sign = BL.buildSign('OXFORD', { size: 190, spacing: 17 });
+const loadImg = src => new Promise(r => { const im = new Image(); im.onload = () => r(im); im.src = src; });
+const IMG = { ox: await loadImg('../sb/media/oxford.jpg'), te: await loadImg('../sb/media/tenochtitlan.jpg') };
+function photo(im, a, t0) {   // foto full-bleed, dimonokromkan emas, ken burns pelan
+  if (a <= 0) return;
+  const s = Math.max(W / im.width, H / im.height) * (1.08 + .05 * clamp((performance_t - t0) / 8));
+  const w = im.width * s, h = im.height * s;
+  g.save(); g.globalAlpha = a * .3; g.drawImage(im, (W - w) / 2 - 60 * clamp((performance_t - t0) / 8), (H - h) / 2, w, h);
+  g.globalCompositeOperation = 'color'; g.globalAlpha = a * .6; g.fillStyle = '#8a6420'; g.fillRect(0, 0, W, H); g.restore();
+}
+let performance_t = 0;
+
+// SFX terjadwal (deterministik)
+sfx(tHook.t0 + .05, 'riser', .25);
+for (let k = 0; k < 5; k++) sfx(tTimer.t0 + .1 + k, 'tick', .55);
+'OXFORD'.split('').forEach((_, i) => sfx(tAns.t0 + .1 + i * .12, 'pop', .2));
+sfx(tF1.t0 + .2, 'stamp', .3); sfx(tF2.t0 + .2, 'stamp', .3);
+B.forEach(b => b.en && sfx(b.t0, 'whoosh', .12));
+
+function wrap(text, size, font, maxW, weight = '') {
+  const words = text.split(' '), lines = []; let cur = '';
+  for (const w of words) { const tr = cur ? cur + ' ' + w : w; if (T.measure(g, tr, size, font, 0, weight) > maxW && cur) { lines.push(cur); cur = w; } else cur = tr; }
+  if (cur) lines.push(cur); return lines;
+}
+// Subtitle dua bahasa: bar lacquer berujung bertingkat + double keyline emas, membuka dari tengah
+function dualSub(b, t) {
+  if (!b || !b.en) return;
+  const p = seg(t, b.t0 + .05, b.t0 + .4), out = seg(t, b.t0 + b.dur - .18, b.t0 + b.dur);
+  const k = eio(p) * (1 - out); if (k <= 0) return;
+  const en = wrap(b.en, 46, 'Josefin', 720, 600), id = [];
+  const h = en.length * 56 + 44, cy = 1350 - h / 2, w = 820 * k;
+  g.save();
+  const step = 14;
+  const pts = [[AX - w / 2, cy - h / 2], [AX + w / 2, cy - h / 2], [AX + w / 2, cy - h / 2 + step], [AX + w / 2 + step, cy - h / 2 + step], [AX + w / 2 + step, cy + h / 2 - step], [AX + w / 2, cy + h / 2 - step], [AX + w / 2, cy + h / 2], [AX - w / 2, cy + h / 2], [AX - w / 2, cy + h / 2 - step], [AX - w / 2 - step, cy + h / 2 - step], [AX - w / 2 - step, cy - h / 2 + step], [AX - w / 2, cy - h / 2 + step], [AX - w / 2, cy - h / 2]];
+  g.fillStyle = 'rgba(8,6,4,.9)'; g.fill(D.toPath(pts, true));
+  D.gline(g, pts, { w: 2.2, closed: true, double: true });
+  const ta = ss(seg(p, .5, 1)) * (1 - out);
+  g.globalAlpha = ta; g.textAlign = 'center';
+  let y = cy - h / 2 + 64;
+  g.font = '600 46px Josefin'; g.fillStyle = '#F3EAD3';
+  en.forEach(l => { g.fillText(l, AX, y); y += 56; });
+  g.font = 'italic 400 32px Josefin'; g.fillStyle = '#D9B460';
+  y += 2; id.forEach(l => { g.fillText(l, AX, y); y += 42; });
+  g.restore();
+}
+function panel(label, sub, cy, t, t0, winner) {
+  const p = seg(t, t0, t0 + .9);
+  if (p <= 0) return;
+  D.archFrame(g, AX, cy + 120, 680, 300, { rings: 2, gap: 12, part: eo(p), burst: true, fill: 'rgba(10,8,5,.85)' });
+  const a = ss(seg(p, .45, 1));
+  if (winner > 0) D.glow(g, AX, cy + 40, 420, '#2f9e75', .28 * winner);
+  T.goldText(g, label, AX, cy + 40, { size: 74, font: 'Limelight', alpha: a, sheen: lerp(-.2, 1.2, seg(t, t0 + .4, t0 + 1.4)), track: 2,
+    fill: winner > .5 ? null : null });
+  T.goldText(g, sub, AX, cy + 95, { size: 30, font: 'Josefin', weight: 600, alpha: a * .9, track: 8, shadow: false });
+}
+
+function frame(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  D.ground(g, W, H, { top: '#120d08', bot: '#050403', vig: .6 });
+  performance_t = t;
+  photo(IMG.ox, seg(t, tVs.t0, tVs.t0 + .6) * (1 - seg(t, tF2.t0 - .2, tF2.t0 + .3)), tVs.t0);
+  photo(IMG.te, seg(t, tF2.t0 - .2, tF2.t0 + .4) * (1 - seg(t, END - .5, END)), tF2.t0);
+  // latar: sunburst wedge berputar pelan (layer ambient), membuka saat hook
+  const open = eo(seg(t, 0, .9));
+  D.sunburst(g, AX, 900, { rays: 64, r1: 1900 * open, mode: 'wedges', rot: t * .02 });
+  D.vignette(g, W, H, .55);
+  // kamera: dorong pelan sepanjang film, sedikit naik saat jawaban (mekanis)
+  const z = 1 + .04 * ss(t / S.total);
+  g.save(); g.translate(AX, 900); g.scale(z, z); g.translate(-AX, -900);
+
+  // HOOK: title bar membuka dari tengah
+  if (t < tVs.t0 + .3) {
+    const p = seg(t, .05, 1.0), out = seg(t, tVs.t0 - .1, tVs.t0 + .3);
+    T.titleBar(g, 'WHICH CAME FIRST?', AX, 860, { p, out, size: 64, sub: 'TRIVIA BATTLE  ·  No. 01' });
+  }
+  // VERSUS: dua lengkung bertumpuk di sumbu, medali VS di tengah
+  const vsEnd = tAns.t0;
+  if (t >= tVs.t0 && t < END) {
+    const win = ss(seg(t, tAns.t0, tAns.t0 + .5));
+    const fade = 1 - ss(seg(t, tAns.t0 + .2, tAns.t0 + .7));
+    g.save(); g.globalAlpha = fade;
+    panel('OXFORD', 'UNIVERSITY', 480, t, tVs.t0 + .05, win);
+    g.globalAlpha = fade * (1 - .55 * win);
+    panel('AZTEC', 'EMPIRE', 990, t, tVs.t0 + .7, 0);
+    g.restore();
+    // medali VS
+    const pv = seg(t, tVs.t0 + 1.2, tVs.t0 + 1.8);
+    if (pv > 0 && t < tAns.t0 + .4) {
+      const k = back(pv) * (1 - seg(t, tAns.t0, tAns.t0 + .4));
+      T.floorMedallion(g, 'VS', AX, 790, 70 * k, { sheen: lerp(-.2, 1.2, seg(t, tVs.t0 + 1.4, tVs.t0 + 2.4)) });
+    }
+  }
+  // TIMER: angka deco besar + garis emas yang memendek (visual timer bar)
+  if (t >= tTimer.t0 && t < tTimer.t0 + tTimer.dur) {
+    const lt = t - tTimer.t0, n = Math.max(1, 5 - Math.floor(lt));
+    const frac = clamp(1 - lt / 5);
+    const pulse = 1 + .12 * Math.exp(-((lt % 1) * 8));
+    g.save(); g.translate(AX, 790); g.scale(pulse, pulse);
+    T.floorMedallion(g, String(n), 0, 0, 90, { lit: 1 - (lt % 1) });
+    g.restore();
+    const L = 640 * frac;
+    D.gline(g, [[AX - L / 2, 1330], [AX + L / 2, 1330]], { w: 7, glow: .8, sheen: lerp(-.2, 1.2, (lt % 1)) });
+    D.chevrons(g, AX - 320, AX + 320, 1290, { n: 10, h: 14, rows: 1 });
+    T.goldText(g, 'PAUSE & COMMENT YOUR ANSWER', AX, 1410, { size: 26, font: 'Josefin', weight: 600, track: 6, shadow: false, alpha: .85 });
+  }
+  // JAWABAN: tanda bola lampu "OXFORD" menyala huruf demi huruf
+  if (t >= tAns.t0 && t < tF2.t0 + .2) {
+    const out = seg(t, tF1.t0 - .1, tF1.t0 + .35);
+    const times = [0, 1, 2, 3, 4, 5].map(i => tAns.t0 + .1 + i * .12);
+    g.save(); g.globalAlpha = 1 - out;
+    const sw = 6 * 190 * .62;
+    BL.drawSign(g, sign, AX - sign.w / 2 * .82, 700, .82, { lit: BL.litSequence(t, times, { chaseFrom: tAns.t0 + 1.2 }), color: '#E9C46A' });
+    g.restore();
+  }
+  // FAKTA: lencana tahun
+  if (t >= tF1.t0) {
+    const p = seg(t, tF1.t0 + .1, tF1.t0 + .9);
+    T.yearBadge(g, '1096', AX - 170, 640, 120, { p, sheen: lerp(-.2, 1.2, seg(t, tF1.t0 + .5, tF1.t0 + 1.5)) });
+    T.goldText(g, 'TEACHING BEGINS', AX - 170, 800, { size: 26, font: 'Josefin', weight: 600, track: 5, shadow: false, alpha: ss(seg(p, .6, 1)) });
+  }
+  if (t >= tF2.t0) {
+    const p = seg(t, tF2.t0 + .1, tF2.t0 + .9);
+    T.yearBadge(g, '1325', AX + 170, 1000, 120, { p, sheen: lerp(-.2, 1.2, seg(t, tF2.t0 + .5, tF2.t0 + 1.5)) });
+    T.goldText(g, 'AZTEC CAPITAL FOUNDED', AX + 170, 1160, { size: 26, font: 'Josefin', weight: 600, track: 5, shadow: false, alpha: ss(seg(p, .6, 1)) });
+  }
+  // SELISIH: garis emas menggambar diri dari 1096 ke 1325 + "229 YEARS"
+  if (t >= tGap.t0) {
+    const p = seg(t, tGap.t0 + .05, tGap.t0 + 1.1);
+    D.gline(g, [[AX - 170, 830], [AX - 170, 860], [AX + 170, 860], [AX + 170, 880]], { w: 3.2, part: ss(p), glow: .6 });
+    const a = ss(seg(t, tGap.t0 + .7, tGap.t0 + 1.2));
+    if (a > 0) { D.sunburst(g, AX - 170, 1010, { rays: 36, r0: 70, r1: 70 + 140 * a, mode: 'lines', alpha: .7 * a }); T.decoDigits(g, '229', AX - 170, 1040, 100, { alpha: a }); T.goldText(g, 'YEARS LATER', AX - 170, 1100, { size: 30, font: 'Josefin', weight: 600, track: 10, shadow: false, alpha: a }); }
+  }
+  g.restore();
+
+
+  // subtitle dua bahasa untuk beat aktif
+  const cur = B.find(b => t >= b.t0 && t < b.t0 + b.dur);
+  dualSub(cur, t);
+
+  // PENUTUP: pintu menutup dari dua sisi, lalu kartu akhir
+  if (t >= END - .45) {
+    const k = eio(seg(t, END - .45, END));
+    g.fillStyle = '#080604'; g.fillRect(0, 0, W / 2 * k, H); g.fillRect(W - W / 2 * k, 0, W / 2 * k, H);
+    D.gline(g, [[W / 2 * k, 0], [W / 2 * k, H]], { w: 2.4 }); D.gline(g, [[W - W / 2 * k, 0], [W - W / 2 * k, H]], { w: 2.4 });
+  }
+  if (t >= END) {
+    const lt = t - END;
+    D.ground(g, W, H, { top: '#120d08', bot: '#050403', vig: .6 });
+    D.sunburst(g, AX, 760, { rays: 48, r1: 1500 * eo(seg(lt, 0, 1)), mode: 'lines', alpha: .6 });
+    T.titleBar(g, 'STILL BELIEVE?', AX, 700, { p: seg(lt, .1, 1.1), size: 76, sub: 'A NEW TRIVIA BATTLE EVERY DAY', wings: false });
+    dualSub({ t0: END, dur: S.total - END + 1, en: S.end.en, id: S.end.id }, t);
+    T.goldText(g, 'FOLLOW FOR MORE', AX, 880, { size: 30, font: 'Josefin', weight: 600, track: 10, shadow: false, alpha: ss(seg(lt, .9, 1.4)) });
+  }
+}
+window.__seek = (t) => { frame(t); return true; };
+window.__ready = true;
+</script></body></html>

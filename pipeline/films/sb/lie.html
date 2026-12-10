@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Format "Spot the Lie" — gaya Halftone Dossier versi malam: berkas bukti kertas, selotip, stempel merah/emas. -->
+<link rel="stylesheet" href="sb.css">
+<style>
+#bg { position: absolute; inset: -40px; z-index: 0; background: radial-gradient(ellipse at 46% 40%, #2a221a 0%, #14110e 55%, #080706 100%); }
+#dots { position: absolute; inset: 0; opacity: .22; background-image: radial-gradient(circle, rgba(240,190,60,.55) 1.6px, transparent 2px);
+  background-size: 16px 16px; -webkit-mask-image: radial-gradient(ellipse at 70% 20%, #000 0%, transparent 55%); }
+#dots2 { position: absolute; inset: 0; opacity: .18; background-image: radial-gradient(circle, rgba(255,255,255,.5) 1.4px, transparent 1.8px);
+  background-size: 14px 14px; -webkit-mask-image: radial-gradient(ellipse at 15% 85%, #000 0%, transparent 45%); }
+.safe { position: absolute; left: 72px; top: 260px; width: 848px; height: 1180px; }
+#head { position: absolute; top: 0; left: 0; width: 848px; display: flex; justify-content: center; gap: 14px; }
+.chip { font-family: Mono; font-size: 22px; letter-spacing: .14em; padding: 9px 16px; border: 3px solid var(--cream); color: var(--cream); }
+.chip.g { border-color: var(--accent); color: var(--accent); }
+#title { position: absolute; top: 62px; left: 0; width: 848px; text-align: center; font-family: Slab; font-size: 96px; line-height: 1; color: var(--cream);
+  text-shadow: 7px 7px 0 var(--m4); }
+#hook { position: absolute; left: 0; width: 848px; top: 230px; text-align: center; }
+#hook .l1 { font-family: Slab; font-size: 168px; line-height: .95; color: var(--cream); text-shadow: 10px 10px 0 var(--m4); }
+#hook .row { display: flex; justify-content: center; gap: 24px; margin-top: 46px; }
+#hook .tag { font-family: Anton; font-size: 92px; padding: 10px 30px 4px; }
+#hook .tag.t { color: #0b0907; }
+#hook .tag.l { color: var(--cream); background: var(--red); }
+.ev { position: absolute; left: 18px; width: 812px; height: 188px; background: #EFE6D2; color: #15120F; display: flex; align-items: center;
+  box-shadow: 0 18px 36px rgba(0,0,0,.6); }
+.ev::after { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(0,0,0,.06) 1px, transparent 1.4px); background-size: 6px 6px; }
+.ev .no { width: 150px; text-align: center; font-family: Slab; font-size: 96px; color: #15120F; }
+.ev .tx { flex: 1; padding-right: 200px; font-family: Inter; font-weight: 900; font-size: 34px; line-height: 1.15; }
+.ev .tape { position: absolute; width: 130px; height: 38px; background: rgba(240,190,60,.72); top: -16px; }
+.ev .ph { position: absolute; right: 22px; top: 14px; width: 160px; height: 160px; background-size: cover; background-position: center;
+  border: 5px solid #15120F; filter: grayscale(.35) sepia(.35) contrast(1.08); transform: rotate(3deg); box-shadow: 0 6px 14px rgba(0,0,0,.35); }
+.stamp { position: absolute; right: 22px; z-index: 3; top: 50%; font-family: Inter; font-weight: 900; font-size: 54px; padding: 0 16px; letter-spacing: .04em;
+  border: 8px solid; border-radius: 12px; opacity: 0; mix-blend-mode: multiply; }
+.stamp.lie { color: var(--red); border-color: var(--red); }
+.stamp.true { color: #8a6414; border-color: #8a6414; }
+#dim { position: absolute; inset: 0; background: rgba(5,4,3,.78); opacity: 0; z-index: 30; }
+#fix { position: absolute; left: 0; width: 848px; top: 190px; text-align: center; opacity: 0; }
+#fix .k { font-family: Mono; font-size: 28px; letter-spacing: .22em; color: var(--red); }
+#fix .was { font-family: Inter; font-weight: 900; font-size: 46px; color: var(--cream); margin-top: 26px; text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 7px; opacity: .8; }
+#fix .big { font-family: Slab; font-size: 230px; line-height: 1; margin-top: 30px; white-space: nowrap; filter: drop-shadow(10px 10px 0 rgba(0,0,0,.55)); }
+#fix .sm { font-family: Grotesk; font-weight: 700; font-size: 46px; color: var(--cream); margin-top: 30px; line-height: 1.2; }
+</style></head>
+<body>
+<div id="bg"></div><div id="dots"></div><div id="dots2"></div>
+<div class="safe">
+  <div id="head"><span class="chip">CASE FILE</span><span class="chip g" id="case"></span></div>
+  <div id="title">SPOT THE LIE</div>
+  <div id="hook"><div class="l1"></div><div class="row"><div class="tag t metal-bg">2 TRUE</div><div class="tag l">1 LIE</div></div></div>
+  <div id="cards"></div>
+  <div id="fix"><div class="k">THE TRUTH</div><div class="was"></div><div class="big metal"></div><div class="sm"></div></div>
+</div>
+<div id="dim"></div>
+<script type="module">
+import { fit, S, B, END, sfx, seg, eo, back, lerp, $, kinds, by, win, timer, timerSfx, endSfx, boot } from './sb.js';
+const M = S.meta;
+$('#case').textContent = M.case; $('#hook .l1').innerHTML = M.hook;
+const st = kinds('s'), hook = by('hook'), gap = by('timer'), rev = by('reveal'), fix = by('fix'), tru = by('true'), ask = by('ask');
+const Y = [196, 404, 612], ROT = [-1.6, 1.2, -.8];
+st.forEach((s, i) => $('#cards').insertAdjacentHTML('beforeend',
+  `<div class="ev" style="top:${Y[i]}px"><div class="tape" style="left:${i % 2 ? 620 : 60}px;transform:rotate(${i % 2 ? 8 : -6}deg)"></div>
+   ${s.img ? `<div class="ph" style="background-image:url(media/${s.img})"></div>` : ''}<div class="no">0${i + 1}</div><div class="tx">${s.s}</div>
+   <div class="stamp ${i === M.lie ? 'lie' : 'true'}">${i === M.lie ? 'LIE' : 'TRUE'}</div></div>`));
+const cards = [...document.querySelectorAll(".ev")], stamps = [...document.querySelectorAll('.stamp')];
+$('#fix .was').textContent = M.was; $('#fix .big').textContent = M.big; $('#fix .sm').textContent = M.sm;
+let fitted = false;
+
+sfx(.02, 'low', .45); sfx(.05, 'stamp', .35);
+st.forEach(s => { sfx(s.t0 + .02, 'paper', .5); sfx(s.t0 + .1, 'whoosh', .15); });
+timerSfx(gap); endSfx();
+sfx(rev.t0 + .25, 'stamp', .5); sfx(rev.t0 + .3, 'buzz', .3);
+sfx(fix.t0 + .1, 'whoosh', .2); sfx(fix.t0 + .5, 'ding', .3);
+if (tru) { sfx(tru.t0 + .2, 'stamp', .35); sfx(tru.t0 + .35, 'stamp', .3); }
+
+function frame(t) {
+  if (!fitted) { fit($('#fix .big'), 230, 840); fitted = true; }
+  const kh = win(t, hook, .05, .25);
+  $('#hook').style.opacity = kh;
+  $('#hook .l1').style.transform = `scale(${lerp(1.25, 1, eo(seg(t, 0, .45)))})`;
+  $('#hook .row').style.opacity = seg(t, .4, .7);
+  $('#hook .row').style.transform = `translateY(${(1 - eo(seg(t, .4, .8))) * 40}px)`;
+  $('#title').style.opacity = seg(t, hook.t0 + hook.dur - .3, hook.t0 + hook.dur);
+  $('#head').style.opacity = 1;
+  const inFix = fix && t >= fix.t0 && t < fix.t0 + fix.dur;
+  cards.forEach((c, i) => {
+    const s = st[i]; const p = seg(t, s.t0, s.t0 + .4);
+    const out = fix ? seg(t, fix.t0 - .1, fix.t0 + .2) * (1 - seg(t, fix.t0 + fix.dur - .2, fix.t0 + fix.dur + .1)) : 0;
+    const active = t >= s.t0 && t < s.t0 + s.dur;
+    const dimmed = (t >= rev.t0 + .25 && i !== M.lie && !(tru && t >= tru.t0)) ? .45 : 1;
+    c.style.opacity = p * (1 - out) * dimmed;
+    c.style.transform = `translateX(${(1 - eo(p)) * (i % 2 ? 900 : -900)}px) rotate(${ROT[i] + (1 - eo(p)) * 8}deg) scale(${active ? 1.03 : 1})`;
+    c.style.zIndex = active ? 5 : 1;
+    const sp = i === M.lie ? seg(t, rev.t0 + .22, rev.t0 + .42) : (tru ? seg(t, tru.t0 + .18 + i * .15, tru.t0 + .38 + i * .15) : 0);
+    stamps[i].style.opacity = sp * .92;
+    stamps[i].style.transform = `translateY(-50%) rotate(${i === M.lie ? -12 : 9}deg) scale(${lerp(2.2, 1, eo(sp))})`;
+  });
+  // fakta pembetulan
+  $('#fix').style.opacity = fix ? win(t, fix, .25, .25) : 0;
+  if (fix) $('#fix .big').style.transform = `scale(${lerp(.7, 1, back(seg(t, fix.t0 + .3, fix.t0 + .8)))})`;
+  if (fix) $('#fix .sm').style.opacity = seg(t, fix.t0 + .6, fix.t0 + 1.0);
+  // timer: berkas diredupkan
+  const tg = t >= gap.t0 && t < gap.t0 + gap.dur;
+  $('#dim').style.opacity = tg ? seg(t, gap.t0, gap.t0 + .25) * (1 - seg(t, gap.t0 + gap.dur - .2, gap.t0 + gap.dur)) * .93 : 0;
+  timer(t, tg ? gap : null, 830, 'WHICH ONE IS THE LIE?');
+  document.getElementById('sb-timer').style.zIndex = 45;
+}
+boot(frame);
+</script></body></html>

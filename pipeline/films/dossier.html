@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Gaya: Halftone Dossier (Lemo-Opuscar) versi malam untuk Semoga Berguna. Render: timeline GSAP di-seek (prinsip HyperFrames). -->
+<style>
+@font-face { font-family: Slab; src: url(node_modules/@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2); }
+@font-face { font-family: Mono; src: url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-800-normal.woff2); }
+@font-face { font-family: Black; src: url(node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2); }
+@font-face { font-family: Anton; src: url(node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2); }
+:root { --ink: #15120F; --paper: #EFE6D2; --gold: #E3B23C; --gold-d: #8A6414; --red: #C7142A; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--ink); }
+#cam { position: absolute; inset: 0; transform-origin: 50% 45%; }
+canvas { position: absolute; inset: 0; }
+#dots { mix-blend-mode: screen; opacity: .55; }
+#tex { mix-blend-mode: overlay; opacity: .22; }
+#ground { position: absolute; inset: -60px; background: radial-gradient(ellipse at 50% 42%, #2a221a 0%, #15120F 55%, #0b0908 100%); }
+#specks { mix-blend-mode: screen; }
+.safe { position: absolute; top: 260px; left: 72px; width: 848px; height: 1180px; }
+.hud { position: absolute; top: 0; font-family: Mono; font-size: 22px; letter-spacing: .08em; color: var(--paper); }
+.chip { display: inline-block; padding: 8px 14px; border: 3px solid var(--paper); margin-right: 10px; }
+.chip.g { border-color: var(--gold); color: var(--gold); }
+#rec { right: 0; left: auto; text-align: right; }
+#rec b { color: var(--red); }
+.scene { position: absolute; inset: 0; opacity: 0; }
+.hl { position: absolute; left: 0; top: 90px; font-family: Slab; font-size: 150px; line-height: .98; color: var(--paper);
+      text-shadow: 9px 9px 0 var(--gold-d); white-space: nowrap; }
+.hl .c { display: inline-block; }
+.exhibit { position: absolute; box-shadow: 0 18px 40px rgba(0,0,0,.6); border: 10px solid var(--paper); }
+.tape { position: absolute; width: 150px; height: 44px; background: rgba(227,178,60,.75); }
+.cut { position: absolute; filter: drop-shadow(0 16px 24px rgba(0,0,0,.65)); }
+.cap { position: absolute; left: 0; right: 0; bottom: 0; }
+.pill { display: inline-block; background: var(--paper); color: var(--ink); font-family: Black; font-size: 40px; line-height: 1.22;
+        padding: 20px 28px; border-radius: 26px; box-shadow: 9px 9px 0 var(--gold-d); }
+.pill i { font-style: normal; background: var(--gold); padding: 0 8px; border-radius: 8px; }
+.stamp { position: absolute; font-family: Black; color: var(--red); border: 10px solid var(--red); outline: 4px solid var(--red); outline-offset: 8px;
+         padding: 8px 28px; letter-spacing: .04em; border-radius: 14px; opacity: .93; mix-blend-mode: screen; }
+.num { position: absolute; font-family: Slab; color: transparent; -webkit-background-clip: text; background-clip: text;
+       background-image: radial-gradient(circle, rgba(90,60,8,.95) 34%, transparent 37%), linear-gradient(180deg, #FFE7A1, #E3B23C 55%, #B98420);
+       background-size: 22px 22px, 100% 100%; filter: drop-shadow(10px 10px 0 rgba(0,0,0,.55)); line-height: .9; }
+.lbl { position: absolute; font-family: Anton; color: var(--paper); letter-spacing: .02em; }
+.mono { font-family: Mono; color: var(--paper); }
+#wipe { position: absolute; inset: 0; pointer-events: none; }
+#end .hl { top: 330px; color: var(--gold); text-shadow: 9px 9px 0 #3a2a08; font-size: 140px; }
+</style>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+</head>
+<body>
+<div id="cam">
+  <div id="ground"></div>
+  <canvas id="dots" width="1080" height="1920"></canvas>
+  <div class="safe" id="stage">
+    <div class="hud"><span class="chip">BERKAS 0001</span><span class="chip g">KISAH NYATA</span></div>
+    <div class="hud" id="rec"><b>●</b> REC <span id="yr">2000</span></div>
+
+    <div class="scene" id="s1">
+      <div class="hl" id="h1">TAHUN 2000.</div>
+      <img class="exhibit" id="e1" src="assets/ht-lobby.png" style="left:170px; top:330px; width:540px">
+      <div class="tape" style="left:110px; top:315px; transform:rotate(-24deg)"></div>
+      <div class="tape" style="left:660px; top:315px; transform:rotate(22deg)"></div>
+      <img class="cut" id="c1" src="assets/cut-men.png" style="left:420px; top:560px; width:420px">
+      <div class="cap"><span class="pill">Dua pendiri startup kecil menemui <i>raksasa</i> penyewaan film.</span></div>
+    </div>
+
+    <div class="scene" id="s2">
+      <div class="hl" id="h2">TAWARANNYA:</div>
+      <div class="num" id="n2" style="left:-10px; top:300px; font-size:430px">$50</div>
+      <div class="lbl" id="l2" style="left:20px; top:720px; font-size:120px; color: var(--gold)">JUTA DOLAR</div>
+      <div class="mono" id="m2" style="position:absolute; left:24px; top:880px; font-size:30px; letter-spacing:.1em">UNTUK SELURUH PERUSAHAAN NETFLIX</div>
+      <div class="cap"><span class="pill">Mereka menawarkan perusahaannya seharga <i>50 juta dolar</i>.</span></div>
+    </div>
+
+    <div class="scene" id="s3">
+      <div class="hl" id="h3">JAWABANNYA:</div>
+      <img class="cut" id="c3" src="assets/cut-exec.png" style="left:470px; top:250px; height:820px">
+      <div class="stamp" id="st3" style="left:40px; top:520px; font-size:120px; transform: rotate(-9deg)">DITOLAK</div>
+      <div class="cap"><span class="pill">CEO Blockbuster menolak. Netflix dianggap <i>bisnis kecil</i>.</span></div>
+    </div>
+
+    <div class="scene" id="s4">
+      <div class="hl" id="h4">2010.</div>
+      <img class="exhibit" id="e4" src="assets/ht-store.png" style="left:140px; top:300px; width:540px; transform: rotate(-3deg)">
+      <div class="stamp" id="st4" style="left:60px; top:620px; font-size:136px; transform: rotate(7deg)">BANGKRUT</div>
+      <div class="cap"><span class="pill">Sepuluh tahun kemudian, Blockbuster <i>bangkrut</i>.</span></div>
+    </div>
+
+    <div class="scene" id="s5">
+      <div class="hl" id="h5">NETFLIX?</div>
+      <div class="num" id="n5" style="left:0; top:330px; font-size:250px">0</div>
+      <div class="lbl" id="l5" style="left:6px; top:600px; font-size:110px">PELANGGAN</div>
+      <div class="cap"><span class="pill">Lebih dari <i>200 juta</i> pelanggan.</span></div>
+    </div>
+
+    <div class="scene" id="end">
+      <div class="hl" id="he">SEMOGA<br>BERGUNA.</div>
+      <div class="stamp" id="ste" style="left:330px; top:640px; font-size:64px; transform: rotate(-6deg)">BERKAS DITUTUP</div>
+      <div class="cap" style="bottom:120px"><span class="pill">Komen <i>BANGUN</i> untuk 20 prompt AI gratis.</span></div>
+      <div class="mono" style="position:absolute; bottom:20px; left:0; right:0; text-align:left; font-size:26px; letter-spacing:.16em; color:#b8ad96">@SEMOGABERGUNA.ID</div>
+    </div>
+  </div>
+  <canvas id="tex" width="1080" height="1920"></canvas>
+  <canvas id="specks" width="1080" height="1920"></canvas>
+</div>
+<canvas id="wipe" width="1080" height="1920"></canvas>
+<script>
+const S = window.SPEC, B = S.beats;
+const SFX = []; window.SFX = SFX;
+const sfx = (t, type, gain) => SFX.push({ t, type, gain: gain ?? .4 });
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+/* kertas: belang, vignette, lipatan tengah (dibuat sekali) */
+(() => {
+  const c = document.getElementById("tex").getContext("2d");
+  const t = document.createElement("canvas"); t.width = 108; t.height = 192; const tc = t.getContext("2d");
+  for (let y = 0; y < 192; y++) for (let x = 0; x < 108; x++) { const v = 205 + rnd() * 50; tc.fillStyle = `rgb(${v},${v - 6},${v - 16})`; tc.fillRect(x, y, 1, 1); }
+  c.imageSmoothingEnabled = true; c.drawImage(t, 0, 0, 1080, 1920);
+  const g = c.createRadialGradient(540, 900, 300, 540, 900, 1250); g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(1, "rgba(40,30,20,.85)");
+  c.fillStyle = g; c.fillRect(0, 0, 1080, 1920);
+  c.fillStyle = "rgba(60,45,30,.25)"; c.fillRect(538, 0, 4, 1920);
+})();
+/* debu cetak: diacak ulang tiap 2 frame */
+function specks(frame) {
+  const c = document.getElementById("specks").getContext("2d"); c.clearRect(0, 0, 1080, 1920);
+  let s = 1000 + Math.floor(frame / 2) * 97; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 260; i++) { c.fillStyle = i % 5 ? "rgba(239,230,210,.35)" : "rgba(227,178,60,.5)"; c.fillRect(r() * 1080, r() * 1920, 1 + r() * 2.5, 1 + r() * 2.5); }
+}
+/* medan titik halftone emas: kepadatan radial dari pojok, sudut 15° */
+function dots(cx, cy) {
+  const c = document.getElementById("dots").getContext("2d"); c.clearRect(0, 0, 1080, 1920);
+  c.save(); c.translate(540, 960); c.rotate(15 * Math.PI / 180); c.translate(-540, -960); c.fillStyle = "#E3B23C"; c.beginPath();
+  const st = 24;
+  for (let y = -600; y < 2520; y += st) for (let x = -600; x < 1680; x += st) {
+    const d = Math.hypot(x - cx, y - cy) / 1500; const den = Math.max(0, .62 - d);
+    const r = den * st * .7; if (r > .6) { c.moveTo(x + r, y); c.arc(x, y, r, 0, 6.283); }
+  }
+  c.fill(); c.restore();
+}
+/* transisi wipe titik: lingkaran tumbuh menutup lalu menyusut, delay diagonal */
+const wipe = document.getElementById("wipe").getContext("2d");
+const wipes = [];
+function drawWipe(t) {
+  wipe.clearRect(0, 0, 1080, 1920);
+  for (const w of wipes) {
+    const u = (t - w.t) / .44; if (u < 0 || u > 1.25) continue;
+    wipe.fillStyle = w.col; wipe.beginPath(); const st = 120;
+    for (let y = 0; y <= 1920 + st; y += st) for (let x = 0; x <= 1080 + st; x += st) {
+      const delay = (x / 1080 + y / 1920) * .25; let v = (u - delay) / .75; v = Math.max(0, Math.min(1, v));
+      const r = Math.sin(v * Math.PI) * st * .78; if (r > .5) { wipe.moveTo(x + r, y); wipe.arc(x, y, r, 0, 6.283); }
+    }
+    wipe.fill();
+  }
+}
+
+const tl = gsap.timeline({ paused: true });
+const back = "back.out(1.7)";
+function fit(el, maxw) {
+  let fs = parseFloat(getComputedStyle(el).fontSize);
+  while (el.scrollWidth > maxw && fs > 40) { fs -= 4; el.style.fontSize = fs + "px"; }
+}
+function popChars(sel, at) {
+  const el = document.querySelector(sel); const txt = el.innerHTML.split("<br>");
+  el.innerHTML = txt.map(l => [...l].map(ch => `<span class="c">${ch === " " ? "&nbsp;" : ch}</span>`).join("")).join("<br>");
+  fit(el, 840);
+  const cs = el.querySelectorAll(".c");
+  tl.fromTo(cs, { y: -80, scaleY: 1.25, opacity: 0 }, { y: 0, scaleY: 1, opacity: 1, duration: .38, ease: back, stagger: .055 }, at);
+  for (let i = 0; i < cs.length; i += 2) sfx(at + i * .055, "pop", .12);
+}
+function slam(sel, at, big) {
+  tl.fromTo(sel, { scale: 2.6, opacity: 0 }, { scale: 1, opacity: .93, duration: .09, ease: "power2.in" }, at)
+    .to(sel, { scale: 1.06, duration: .08, ease: "sine.out", yoyo: true, repeat: 1 }, at + .09);
+  // guncang kamera, peluruhan kuadratik (tanpa kilat putih)
+  const amp = big ? 24 : 14;
+  for (let k = 0; k < 8; k++) { const a = amp * Math.pow(1 - k / 8, 2); tl.to("#cam", { x: (k % 2 ? -1 : 1) * a, y: (k % 3 - 1) * a * .6, duration: .035, ease: "none" }, at + .09 + k * .035); }
+  tl.to("#cam", { x: 0, y: 0, duration: .05 }, at + .09 + 8 * .035);
+  sfx(at + .08, "stamp", big ? .75 : .6);
+}
+function cap(scene, at, dur) {
+  const p = document.querySelector(scene + " .pill");
+  tl.fromTo(p, { y: 60, scale: .9, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: .32, ease: back }, at);
+}
+function scene(id, b, i) {
+  const t0 = b.t0;
+  tl.set(id, { opacity: 1 }, t0).set(id, { opacity: 0 }, t0 + b.dur);
+  tl.fromTo("#cam", { scale: 1 }, { scale: 1.05, duration: b.dur, ease: "sine.inOut" }, t0);   // dorong pelan: menyelidik
+  if (i > 0) { wipes.push({ t: t0 - .22, col: i % 2 ? "#E3B23C" : "#EFE6D2" }); sfx(t0 - .24, "whoosh", .35); }
+  return t0;
+}
+
+function build() {
+  // HUD
+  tl.fromTo(".hud", { y: -30, opacity: 0 }, { y: 0, opacity: 1, duration: .35, ease: back, stagger: .1 }, .05);
+  for (let k = 0; k < S.total * 2; k++) tl.set("#rec b", { opacity: k % 2 ? .15 : 1 }, k * .5);
+  // 1
+  let t = scene("#s1", B[0], 0);
+  popChars("#h1", t + .1);
+  tl.fromTo("#e1", { y: 500, rotation: 8 }, { y: 0, rotation: 3, duration: .45, ease: back }, t + .55); sfx(t + .55, "paper", .4);
+  tl.fromTo("#s1 .tape", { scale: 0 }, { scale: 1, duration: .25, ease: back, stagger: .08 }, t + .9);
+  tl.fromTo("#c1", { y: 700, scaleX: 1.1, scaleY: .85 }, { y: 0, scaleX: 1, scaleY: 1, duration: .5, ease: back }, t + 1.15); sfx(t + 1.15, "paper", .35);
+  cap("#s1", t + .35);
+  tl.to("#e1", { y: -14, duration: B[0].dur, ease: "sine.inOut" }, t + 1);
+  // 2
+  t = scene("#s2", B[1], 1);
+  popChars("#h2", t + .1);
+  tl.fromTo("#n2", { scale: 0, transformOrigin: "20% 60%" }, { scale: 1, duration: .45, ease: back }, t + .55); sfx(t + .55, "pop", .5);
+  tl.fromTo("#l2", { y: 160, opacity: 0 }, { y: 0, opacity: 1, duration: .4, ease: back }, t + .85);
+  tl.fromTo("#m2", { opacity: 0 }, { opacity: 1, duration: .2 }, t + 1.15);
+  cap("#s2", t + .35);
+  // 3
+  t = scene("#s3", B[2], 2);
+  popChars("#h3", t + .1);
+  tl.fromTo("#c3", { x: 400 }, { x: 0, duration: .5, ease: back }, t + .45); sfx(t + .45, "paper", .35);
+  slam("#st3", t + Math.min(1.4, B[2].vo * .45), false);
+  cap("#s3", t + .35);
+  // 4
+  t = scene("#s4", B[3], 3);
+  popChars("#h4", t + .1); tl.set("#yr", { textContent: "2010" }, t);
+  tl.fromTo("#e4", { y: 600, rotation: -10 }, { y: 0, rotation: -3, duration: .45, ease: back }, t + .4); sfx(t + .4, "paper", .4);
+  slam("#st4", t + Math.min(1.5, B[3].vo * .55), true);
+  cap("#s4", t + .3);
+  // 5: penghitung naik ke 200 juta
+  t = scene("#s5", B[4], 4);
+  popChars("#h5", t + .1);
+  const n5 = document.getElementById("n5"); const cnt = { v: 0 };
+  tl.fromTo(n5, { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, duration: .35, ease: back }, t + .45);
+  n5.textContent = "200.000.000"; n5.style.whiteSpace = "nowrap"; fit(n5, 840); n5.textContent = "0";
+  tl.to(cnt, { v: 200000000, duration: 1.2, ease: "expo.out", onUpdate: () => { n5.textContent = Math.round(cnt.v).toLocaleString("id-ID"); } }, t + .5);
+  for (let k = 0; k < 10; k++) sfx(t + .5 + k * .09, "tick", .25);
+  tl.fromTo("#l5", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: .4, ease: back }, t + 1.1);
+  cap("#s5", t + .35);
+  // penutup
+  const te = S.end_t0;
+  wipes.push({ t: te - .22, col: "#E3B23C" }); sfx(te - .24, "whoosh", .35);
+  tl.set("#end", { opacity: 1 }, te);
+  tl.set("#cam", { scale: 1 }, te);
+  popChars("#he", te + .15);
+  slam("#ste", te + 1.0, false);
+  tl.fromTo("#end .pill", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: .35, ease: back }, te + 1.4);
+  tl.set({}, {}, S.total);
+}
+
+window.__seek = (t) => {
+  tl.seek(t, false);
+  const f = Math.round(t * 30);
+  specks(f); drawWipe(t);
+  const bi = B.findIndex(b => t >= b.t0 && t < b.t0 + b.dur);
+  const key = bi < 0 ? 99 : bi; if (window.__dk !== key) { window.__dk = key; const p = [[900, 300], [100, 1700], [950, 1600], [150, 250], [540, 1900], [540, 300]][key % 6] || [540, 300]; dots(p[0], p[1]); }
+  return true;
+};
+document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.decode()))).then(() => { build(); window.__ready = true; });
+</script>
+</body></html>

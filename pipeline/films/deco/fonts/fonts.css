@@ -1,0 +1,6 @@
+@font-face{font-family:'Limelight';src:url('../../node_modules/@fontsource/limelight/files/limelight-latin-400-normal.woff2')}
+@font-face{font-family:'Poiret';src:url('../../node_modules/@fontsource/poiret-one/files/poiret-one-latin-400-normal.woff2')}
+@font-face{font-family:'Josefin';src:url('../../node_modules/@fontsource/josefin-sans/files/josefin-sans-latin-600-normal.woff2');font-weight:600}
+@font-face{font-family:'Josefin';src:url('../../node_modules/@fontsource/josefin-sans/files/josefin-sans-latin-400-normal.woff2');font-weight:400}
+@font-face{font-family:'Josefin';src:url('../../node_modules/@fontsource/josefin-sans/files/josefin-sans-latin-400-italic.woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'Italiana';src:url('../../node_modules/@fontsource/italiana/files/italiana-latin-400-normal.woff2')}

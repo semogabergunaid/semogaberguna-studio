@@ -1,0 +1,130 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r8-myth-school",
+ "n_segs": 10,
+ "theme": "gold",
+ "meta": {
+  "series": "FACT OR MYTH?",
+  "hookA": "SCHOOL<br>LIED",
+  "hookB": "FACT OR MYTH?",
+  "hookImg": "greatwall.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "greatwall.jpg",
+   "en": "School taught you all four of these. Let's see how many you still believe."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "greatwall.jpg",
+   "claim": "The Great Wall of China is visible from space.",
+   "opts": [
+    "FACT",
+    "MYTH"
+   ],
+   "ans": 1,
+   "verdict": "MYTH",
+   "vgood": false,
+   "img": "greatwall.jpg",
+   "en": "Round one. The Great Wall of China is visible from space. Fact, or myth?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Myth. It's far too narrow to see with the naked eye."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "brain.jpg",
+   "claim": "We only use 10% of our brain.",
+   "opts": [
+    "FACT",
+    "MYTH"
+   ],
+   "ans": 1,
+   "verdict": "MYTH",
+   "vgood": false,
+   "img": "brain.jpg",
+   "en": "Round two. We only use ten percent of our brain."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Myth. Brain scans show we use virtually all of it."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "bull.jpg",
+   "claim": "Bulls charge because the cape is red.",
+   "opts": [
+    "FACT",
+    "MYTH"
+   ],
+   "ans": 1,
+   "verdict": "MYTH",
+   "vgood": false,
+   "img": "bull.jpg",
+   "en": "Round three. Bulls charge because the cape is red."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Myth. Bulls can't see red the way we do. It's the movement that sets them off."
+  },
+  {
+   "seg": 7,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "vikinghelmet.jpg",
+   "claim": "Vikings wore horned helmets.",
+   "opts": [
+    "FACT",
+    "MYTH"
+   ],
+   "ans": 1,
+   "verdict": "MYTH",
+   "vgood": false,
+   "img": "vikinghelmet.jpg",
+   "en": "Round four. Vikings wore horned helmets."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 8,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Myth. That look came from opera costumes in the eighteen seventies."
+  }
+ ],
+ "end": {
+  "seg": 9,
+  "en": "How many did you still believe? Comment your number, and follow Still Believe for more."
+ },
+ "speed": 1.0
+}

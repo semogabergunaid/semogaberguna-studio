@@ -1,0 +1,132 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r14-week-exam",
+ "n_segs": 12,
+ "theme": "gold",
+ "meta": {
+  "series": "WEEK 1 EXAM",
+  "hookA": "FINAL<br>EXAM",
+  "hookB": "5 QUESTIONS \u00b7 NO GOOGLING",
+  "hookImg": "koala.jpg",
+  "timerLabel": "ANSWER IN THE COMMENTS"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "koala.jpg",
+   "en": "Week one final exam. Five questions. No googling."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "koala.jpg",
+   "claim": "Which animal has fingerprints almost identical to ours?",
+   "big": "KOALA",
+   "img": "koala.jpg",
+   "en": "One. Which animal has fingerprints almost identical to ours?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "KOALA",
+   "en": "The koala."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "timezones.jpg",
+   "claim": "Which country has the most time zones?",
+   "big": "FRANCE \u00b7 12",
+   "img": "timezones.jpg",
+   "en": "Two. Which country has the most time zones?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "FRANCE \u00b7 12",
+   "en": "France, with twelve."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "shark.jpg",
+   "claim": "What was the mechanical shark in Jaws nicknamed?",
+   "big": "BRUCE",
+   "img": "shark.jpg",
+   "en": "Three. What was the mechanical shark in Jaws nicknamed?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "BRUCE",
+   "en": "Bruce."
+  },
+  {
+   "seg": 7,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "mammoth.jpg",
+   "claim": "Were mammoths alive when the Great Pyramid was built?",
+   "big": "YES",
+   "img": "mammoth.jpg",
+   "en": "Four. Were mammoths still alive when the Great Pyramid was built?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 8,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "YES",
+   "en": "Yes. The last ones died about four thousand years ago."
+  },
+  {
+   "seg": 9,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "bicorne.jpg",
+   "claim": "About how tall was Napoleon?",
+   "big": "~1.69 M",
+   "img": "bicorne.jpg",
+   "en": "Five. About how tall was Napoleon?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 10,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "~1.69 M",
+   "en": "About one metre sixty-nine. Average for his time."
+  }
+ ],
+ "end": {
+  "seg": 11,
+  "en": "Comment your score out of five. Week two starts tomorrow. Follow Still Believe."
+ },
+ "speed": 1.0
+}

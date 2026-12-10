@@ -1,6 +1,6 @@
 # Still Believe? — autopost runbook
 
-Account: @stillbelieve.daily (IG user id 17841456636079329), connected in Composio (toolkit `instagram`).
+Account: @stillbelieve.daily (handle changed from @semogaberguna.id) (IG user id 17841456636079329), connected in Composio (toolkit `instagram`).
 Queue: `stillbelieve/queue.json` in this repo. Each item: `slot` (ISO time, Asia/Jakarta), `video_url` (raw GitHub URL), `caption`, `status` (`approved` | `posted` | `failed`), `media_id`, `posted_at`.
 Only items with status `approved` may be published. Items are approved by the owner in chat, week by week.
 

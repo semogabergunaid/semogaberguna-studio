@@ -1,0 +1,90 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r2-wcf-mammoth",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "hookA": "This breaks<br>your timeline",
+  "hookB": "WHICH CAME FIRST?",
+  "A": "THE GREAT<br>PYRAMID",
+  "As": "of Giza",
+  "B": "THE LAST<br>MAMMOTH",
+  "Bs": "woolly mammoth extinction",
+  "first": "A",
+  "answer": "THE PYRAMID",
+  "tl": [
+   3000,
+   1500
+  ],
+  "m1": {
+   "y": 2560,
+   "label": "c. 2560 BC",
+   "d": "GREAT PYRAMID FINISHED"
+  },
+  "m2": {
+   "y": 2000,
+   "label": "c. 2000 BC",
+   "d": "LAST MAMMOTHS · WRANGEL ISLAND"
+  },
+  "gap": "MAMMOTHS STILL ALIVE<br>CENTURIES AFTER THE PYRAMID",
+  "imgA": "pyramid.jpg",
+  "imgB": "mammoth.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.15,
+   "en": "This one breaks everyone's timeline.",
+   "media": "pyramid.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "versus",
+   "hold": 0.3,
+   "en": "Which came first? The Great Pyramid of Giza... or the extinction of the woolly mammoth?",
+   "media": null
+  },
+  {
+   "seg": 2,
+   "kind": "rule",
+   "hold": 0.05,
+   "en": "Five seconds. Lock it in."
+  },
+  {
+   "gap": 5,
+   "kind": "timer"
+  },
+  {
+   "seg": 3,
+   "kind": "answer",
+   "hold": 0.6,
+   "en": "The pyramid."
+  },
+  {
+   "seg": 4,
+   "kind": "fact1",
+   "hold": 0.3,
+   "en": "It was finished around 2560 BC.",
+   "media": "pyramid.jpg"
+  },
+  {
+   "seg": 5,
+   "kind": "fact2",
+   "hold": 0.3,
+   "en": "But the last mammoths survived on Wrangel Island, in the Arctic, until about four thousand years ago.",
+   "media": "wrangel.jpg"
+  },
+  {
+   "seg": 6,
+   "kind": "gap2",
+   "hold": 0.8,
+   "en": "So when the pyramid was brand new, mammoths were still walking the Earth.",
+   "media": "mammoth2.jpg"
+  }
+ ],
+ "end": {
+  "seg": 7,
+  "en": "Bonus question. Did Cleopatra live closer in time to the Moon landing, or to the building of this pyramid? Answer in the comments, and follow Still Believe."
+ }
+}

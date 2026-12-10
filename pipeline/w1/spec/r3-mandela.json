@@ -1,0 +1,91 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r3-mandela",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "a": "YOUR MEMORY|IS LYING",
+   "b": "> 3 ROUNDS. BE HONEST.",
+   "hold": 0.2,
+   "en": "Your memory is lying to you. Let's prove it.",
+   "media": "brain.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "q": "DOES THE MONOPOLY MAN WEAR A MONOCLE?",
+   "opts": [
+    "NO MONOCLE",
+    "A MONOCLE"
+   ],
+   "ans": 0,
+   "note": "!! NEVER HAD ONE",
+   "en": "Round one. Does the Monopoly man wear a monocle?",
+   "media": "monocle.jpg"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "No. He never has. Millions of people remember one anyway."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "q": "SNOW WHITE (1937). THE QUEEN SAYS...",
+   "opts": [
+    "\"MIRROR, MIRROR...\"",
+    "\"MAGIC MIRROR...\""
+   ],
+   "ans": 1,
+   "note": "!! MEMORY MISMATCH",
+   "en": "Round two. In Snow White, does the queen say, mirror, mirror on the wall... or, magic mirror on the wall?",
+   "media": "brain.jpg"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "Magic mirror. Go back and watch it."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "q": "THE BEAR FAMILY BOOKS ARE SPELLED...",
+   "opts": [
+    "BERENSTAIN",
+    "BERENSTEIN"
+   ],
+   "ans": 0,
+   "note": "!! ALWAYS \"-STAIN\"",
+   "en": "Round three. The Berenstain Bears. Is it spelled E, I, N... or A, I, N?",
+   "media": "oldbooks.jpg"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "A, I, N. It has always been Berenstain."
+  }
+ ],
+ "end": {
+  "seg": 7,
+  "en": "How many did you get right? Comment your score. Still believe your memory? Follow for more."
+ }
+}

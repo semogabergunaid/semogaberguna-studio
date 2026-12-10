@@ -1,0 +1,58 @@
+/* Still Believe? — elemen bersama: logo, subtitle EN/ID, timer, kartu penutup */
+@font-face { font-family: Anton; src: url(../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 900; src: url(../node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 700; src: url(../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 500; src: url(../node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2); }
+@font-face { font-family: Inter; font-weight: 500; font-style: italic; src: url(../node_modules/@fontsource/inter/files/inter-latin-500-italic.woff2); }
+@font-face { font-family: Mono; src: url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-800-normal.woff2); }
+@font-face { font-family: VT; src: url(../node_modules/@fontsource/vt323/files/vt323-latin-400-normal.woff2); }
+@font-face { font-family: Slab; src: url(../node_modules/@fontsource/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2); }
+@font-face { font-family: Cinzel; font-weight: 900; src: url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2); }
+@font-face { font-family: Cinzel; font-weight: 600; src: url(../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2); }
+@font-face { font-family: Playfair; font-weight: 900; src: url(../node_modules/@fontsource/playfair-display/files/playfair-display-latin-900-normal.woff2); }
+@font-face { font-family: Playfair; font-weight: 900; font-style: italic; src: url(../node_modules/@fontsource/playfair-display/files/playfair-display-latin-900-italic.woff2); }
+@font-face { font-family: Grotesk; font-weight: 700; src: url(../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2); }
+@font-face { font-family: Grotesk; font-weight: 500; src: url(../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2); }
+
+:root {
+  --m1: #FCE496; --m2: #F0BE3C; --m3: #C48C1A; --m4: #96640E;      /* emas metalik */
+  --accent: #F0BE3C; --red: #C7142A; --ink: #070605; --cream: #F3EAD3;
+}
+body.silver { --m1: #FFFFFF; --m2: #D9DDE3; --m3: #9AA1AB; --m4: #5E646D; --accent: #D9DDE3; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--ink); }
+* { box-sizing: border-box; }
+.metal { color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-image: linear-gradient(175deg, var(--m1) 0%, var(--m2) 38%, var(--m3) 62%, var(--m4) 100%); }
+.metal-bg { background-image: linear-gradient(175deg, var(--m1) 0%, var(--m2) 38%, var(--m3) 62%, var(--m4) 100%); }
+
+/* lapisan media: foto / footage full-bleed di belakang konten */
+#sb-media { position: absolute; inset: 0; z-index: 1; overflow: hidden; }
+#sb-media img { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; opacity: 0;
+  filter: saturate(.85) contrast(1.06) brightness(.72); will-change: transform, opacity; }
+#sb-media .shade { position: absolute; inset: 0; background:
+  linear-gradient(180deg, rgba(7,6,5,.88) 0%, rgba(7,6,5,.35) 26%, rgba(7,6,5,.30) 52%, rgba(7,6,5,.86) 78%, rgba(7,6,5,.97) 100%),
+  radial-gradient(ellipse at 46% 45%, transparent 30%, rgba(0,0,0,.55) 100%); }
+#sb-media .tint { position: absolute; inset: 0; background: #3a2508; mix-blend-mode: soft-light; opacity: .55; }
+body.silver #sb-media .tint { background: #1c2735; }
+
+/* subtitle dua bahasa: tepi bawah menempel 1410 (safe bottom 1440) */
+#sb-sub { position: absolute; left: 92px; width: 808px; bottom: calc(1920px - 1410px); z-index: 60; text-align: center; }
+#sb-sub .card { display: inline-block; max-width: 808px; padding: 22px 30px 20px; background: rgba(6,5,4,.86);
+  border-top: 3px solid var(--accent); border-radius: 6px; box-shadow: 0 14px 40px rgba(0,0,0,.55); }
+#sb-sub .en { font-family: Inter; font-weight: 900; font-size: 42px; line-height: 1.22; color: #fff; }
+
+/* timer: cincin + angka + bar */
+#sb-timer { position: absolute; left: 72px; width: 848px; top: 0; height: 0; z-index: 40; }
+#sb-timer .ring { position: absolute; left: 304px; width: 240px; height: 240px; }
+#sb-timer .n { position: absolute; left: 304px; width: 240px; height: 240px; display: flex; align-items: center; justify-content: center;
+  font-family: Anton; font-size: 150px; }
+#sb-timer .lbl { position: absolute; left: 0; width: 848px; text-align: center; font-family: Mono; font-size: 26px; letter-spacing: .16em; color: var(--cream); }
+
+/* kartu penutup */
+#sb-end { position: absolute; inset: 0; z-index: 55; opacity: 0; background: radial-gradient(ellipse at 46% 36%, #1d1710 0%, #070605 62%); }
+body.silver #sb-end { background: radial-gradient(ellipse at 46% 36%, #171a1f 0%, #060708 62%); }
+#sb-end .name { position: absolute; left: 72px; width: 848px; top: 560px; text-align: center; font-family: Anton; font-size: 150px; line-height: 1.02; letter-spacing: .04em; filter: drop-shadow(6px 14px 18px rgba(0,0,0,.8)); }
+#sb-end .rule { position: absolute; left: 296px; width: 400px; top: 900px; height: 3px; }
+#sb-end .tag { position: absolute; left: 72px; width: 848px; top: 930px; text-align: center; font-family: Mono; font-size: 26px; letter-spacing: .24em; color: var(--cream); }
+
+.safe { z-index: 5; }

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Format "Mandela Effect" — gaya CRT Terminal fosfor amber/emas: scanline, ketikan, glitch ringan (tanpa kilat). -->
+<link rel="stylesheet" href="sb.css">
+<style>
+:root { --ph: #F4C04A; --phd: rgba(244,192,74,.35); }
+#bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 46% 42%, #1c140a 0%, #0a0704 62%, #020201 100%); }
+#scan { position: absolute; inset: 0; z-index: 20; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,.28) 0 2px, transparent 2px 5px); }
+#vig { position: absolute; inset: 0; z-index: 21; pointer-events: none; box-shadow: inset 0 0 260px 60px rgba(0,0,0,.9); }
+#roll { position: absolute; left: 0; width: 1080px; height: 220px; z-index: 19; background: linear-gradient(180deg, transparent, rgba(244,192,74,.05), transparent); }
+.safe { position: absolute; left: 72px; top: 260px; width: 848px; height: 1180px; font-family: VT; color: var(--ph);
+  text-shadow: 0 0 10px rgba(244,192,74,.75), 0 0 28px rgba(244,192,74,.35); }
+#hdr { position: absolute; top: 0; left: 0; width: 848px; font-size: 40px; display: flex; justify-content: space-between; }
+#hdr .r { opacity: .7; }
+#score { position: absolute; top: 70px; left: 0; width: 848px; display: flex; gap: 14px; justify-content: center; }
+#score div { width: 250px; height: 62px; border: 3px solid var(--phd); font-size: 40px; display: flex; align-items: center; justify-content: center; }
+#score div.on { border-color: var(--ph); background: rgba(244,192,74,.12); }
+#hook { position: absolute; top: 230px; left: 0; width: 848px; text-align: center; }
+#hook .a { font-size: 168px; line-height: .86; letter-spacing: .02em; }
+#hook .b { font-size: 52px; margin-top: 40px; opacity: .85; }
+#round { position: absolute; top: 190px; left: 0; font-size: 46px; opacity: .8; }
+#q { position: absolute; top: 240px; left: 0; width: 848px; font-size: 80px; line-height: .98; min-height: 0; }
+.opt { position: absolute; left: 0; width: 848px; height: 132px; border: 4px solid var(--ph); display: flex; align-items: center; padding: 0 26px; font-size: 64px; line-height: .95; }
+.opt .k { width: 90px; flex: none; font-size: 80px; }
+.opt.win { background: var(--ph); color: #120c04; text-shadow: none; }
+.opt.lose { border-color: rgba(199,20,42,.85); color: rgba(244,192,74,.45); text-decoration: line-through; text-decoration-color: #C7142A; text-decoration-thickness: 5px; }
+#o0 { top: 440px; } #o1 { top: 590px; }
+#note { position: absolute; top: 745px; left: 0; width: 848px; text-align: center; font-size: 54px; color: #ff4a57; text-shadow: 0 0 12px rgba(255,40,60,.7); }
+.cur { display: inline-block; width: .5em; height: .9em; background: var(--ph); vertical-align: -.1em; margin-left: 4px; }
+#sb-media img { filter: grayscale(1) sepia(1) saturate(2.4) hue-rotate(-10deg) brightness(.40) contrast(1.25) !important; }
+#sb-media .tint { display: none; }
+#sb-timer .lbl { font-family: VT; font-size: 40px; color: var(--ph); }
+</style></head>
+<body>
+<div id="bg"></div><div id="roll"></div>
+<div class="safe">
+  <div id="hdr"><span id="cmd"></span><span class="r">MEM_TEST v1.0</span></div>
+  <div id="score"></div>
+  <div id="hook"><div class="a"></div><div class="b"></div></div>
+  <div id="round"></div><div id="q"></div>
+  <div class="opt" id="o0"><span class="k">A</span><span class="v"></span></div>
+  <div class="opt" id="o1"><span class="k">B</span><span class="v"></span></div>
+  <div id="note"></div>
+</div>
+<div id="scan"></div><div id="vig"></div>
+<script type="module">
+import { S, B, END, sfx, seg, eo, lerp, $, kinds, by, win, timer, timerSfx, endSfx, boot, typed } from './sb.js';
+const hook = by('hook'), qs = kinds('q'), as = kinds('a'), gaps = kinds('timer');
+qs.forEach((_, i) => $('#score').insertAdjacentHTML('beforeend', `<div>ROUND ${i + 1}</div>`));
+const SC = [...document.querySelectorAll('#score div')];
+const CMD = '> RUN MEMORY_TEST.EXE';
+sfx(.02, 'low', .4); sfx(.1, 'glitch', .35);
+for (let i = 0; i < CMD.length; i += 2) sfx(.05 + i / 30, 'type', .25);
+qs.forEach(q => { sfx(q.t0, 'glitch', .25); for (let i = 0; i < q.q.length; i += 3) sfx(q.t0 + .15 + i / 34, 'type', .18); });
+as.forEach(a => { sfx(a.t0 + .05, 'ding', .3); sfx(a.t0 + .45, 'buzz', .18); });
+gaps.forEach(timerSfx); endSfx();
+
+function frame(t) {
+  $('#roll').style.top = (((t * 340) % 2300) - 220) + 'px';
+  const jit = (Math.sin(t * 91) * Math.sin(t * 13) > .92) ? 4 : 0;
+  $('.safe').style.transform = `translateX(${jit}px)`;
+  $('#cmd').innerHTML = typed(CMD, t, .05, 30) + (Math.floor(t * 2.5) % 2 ? '<span class="cur"></span>' : '');
+  // hook
+  const kh = win(t, hook, .05, .25);
+  $('#hook').style.opacity = kh;
+  $('#hook .a').innerHTML = typed(hook.a, t, .1, 40).replace(/\|/g, '<br>');
+  $('#hook .b').textContent = typed(hook.b, t, .9, 40);
+  const g = seg(t, .55, .7) * (1 - seg(t, .7, .85));
+  $('#hook .a').style.textShadow = g ? `${6 * g}px 0 0 rgba(199,20,42,.8), ${-6 * g}px 0 0 rgba(244,192,74,.8)` : '';
+  $('#score').style.opacity = seg(t, hook.t0 + hook.dur - .3, hook.t0 + hook.dur);
+  // ronde
+  let qi = -1; qs.forEach((q, i) => { if (t >= q.t0) qi = i; });
+  const inRound = qi >= 0 && t < (qs[qi + 1] ? qs[qi + 1].t0 : END);
+  SC.forEach((d, i) => d.classList.toggle('on', i <= qi && qi >= 0));
+  ['#round', '#q', '#o0', '#o1', '#note'].forEach(s => $(s).style.opacity = 0);
+  if (inRound) {
+    const q = qs[qi], a = as[qi];
+    const fadeOut = qs[qi + 1] ? 1 - seg(t, qs[qi + 1].t0 - .2, qs[qi + 1].t0) : 1 - seg(t, END - .3, END);
+    $('#round').style.opacity = fadeOut; $('#round').textContent = `ROUND ${qi + 1}/${qs.length}`;
+    $('#q').style.opacity = fadeOut;
+    $('#q').innerHTML = typed(q.q, t, q.t0 + .15, 34) + (t < a.t0 && Math.floor(t * 2.5) % 2 ? '<span class="cur"></span>' : '');
+    [0, 1].forEach(k => {
+      const o = $('#o' + k), p = seg(t, q.t0 + .6 + k * .25, q.t0 + .9 + k * .25);
+      o.style.opacity = p * fadeOut;
+      o.style.transform = `translateX(${(1 - eo(p)) * -40}px)`;
+      o.querySelector('.v').textContent = q.opts[k];
+      const rev = t >= a.t0 + .05;
+      o.classList.toggle('win', rev && k === q.ans);
+      o.classList.toggle('lose', rev && t >= a.t0 + .4 && k !== q.ans);
+    });
+    if (t >= a.t0 + .4) { $('#note').style.opacity = fadeOut * seg(t, a.t0 + .4, a.t0 + .6); $('#note').textContent = q.note; }
+  }
+  timer(t, gaps.find(g => t >= g.t0 && t < g.t0 + g.dur), 1160, 'PAUSE & COMMENT A OR B');
+}
+boot(frame);
+</script></body></html>

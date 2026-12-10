@@ -1,0 +1,127 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1/vo",
+ "prefix": "r13-tf-geo",
+ "n_segs": 10,
+ "theme": "silver",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "YOUR MAP<br>IS WRONG",
+  "hookB": "TRUE OR FALSE?",
+  "hookImg": "africa.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "africa.jpg",
+   "en": "Your mental map is wrong. True, or false?"
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "reno.jpg",
+   "claim": "Reno, Nevada is further west than Los Angeles.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "img": "reno.jpg",
+   "en": "Round one. Reno, Nevada is further west than Los Angeles."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "True. California's coast curves east as it heads south."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "aleutian.jpg",
+   "claim": "Alaska is the westernmost AND easternmost US state.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "img": "aleutian.jpg",
+   "en": "Round two. Alaska is both the westernmost and the easternmost US state."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "True. Its Aleutian Islands cross the one hundred and eighty degree line."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "maunakea.jpg",
+   "claim": "Base to peak, Everest is the tallest mountain on Earth.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "img": "maunakea.jpg",
+   "en": "Round three. Measured from base to peak, Mount Everest is the tallest mountain on Earth."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "False. That's Mauna Kea, about ten thousand metres from the ocean floor."
+  },
+  {
+   "seg": 7,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "africa.jpg",
+   "claim": "Africa is bigger than the USA, China and India combined.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "img": "africa.jpg",
+   "en": "Round four. Africa is bigger than the USA, China and India combined."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 8,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "True. About thirty million square kilometres, against about twenty-three."
+  }
+ ],
+ "end": {
+  "seg": 9,
+  "en": "How many did you get? Comment your score, and follow Still Believe."
+ },
+ "speed": 1.0
+}
