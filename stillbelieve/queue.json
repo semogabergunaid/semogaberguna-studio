@@ -21,14 +21,16 @@
   "slot": "2026-12-10T19:00:00+07:00",
   "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w1/r1-ladder-animals.mp4",
   "caption": "99% of people fail level three. Level one is easy. Level three is where everyone falls.\n\nPause on the timer and comment your answer before the reveal.\n\nImages & footage via Wikimedia Commons: Jovonni Pharr (CC BY 3.0); Jerome Paillet et al. (CC BY 4.0); Christopher Michel (CC BY 2.0); Till Niermann (CC BY 3.0). Others public domain.\n\nVoice: ElevenLabs\n\nSTILL BELIEVE?",
-  "status": "approved",
-  "media_id": null,
-  "posted_at": null,
-  "trial": null,
+  "status": "posted",
+  "media_id": "18032286350864423",
+  "posted_at": "2026-12-10T18:45:24+07:00",
+  "trial": false,
   "approved_at": "2026-12-10T14:37:00+07:00",
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r1-ladder-animals.jpg",
   "duration_s": 50.1,
-  "format": "1% vs 99%"
+  "format": "1% vs 99%",
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DgxE1-1w-ow/"
  },
  {
   "id": "r9-wcf-quickfire",
