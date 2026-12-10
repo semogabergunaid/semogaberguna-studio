@@ -8,10 +8,11 @@ Only items with status `approved` may be published. Items are approved by the ow
 1. Read `stillbelieve/queue.json` (GitHub raw or GITHUB_GET_REPOSITORY_CONTENT).
 2. Pick the single item whose `slot` is the earliest one that is <= now + 20 min, `status == "approved"`. If none, stop and report "nothing due".
 3. Check `INSTAGRAM_GET_USER_INFO` (ig_user_id "me", fields followers_count). If followers_count >= 1000, create the container as a TRIAL reel:
-   proxy POST `/v23.0/17841456636079329/media` with body `{media_type: REELS, video_url, caption, trial_params: {graduation_strategy: "SS_PERFORMANCE"}}`.
-   Otherwise create a regular reel with `INSTAGRAM_POST_IG_USER_MEDIA` (ig_user_id, video_url, caption, media_type REELS, share_to_feed true).
+   proxy POST `/v23.0/17841456636079329/media` with body `{media_type: REELS, video_url, caption, trial_params: {graduation_strategy: "SS_PERFORMANCE"}, cover_url, is_ai_generated: true}`.
+   Otherwise create a regular reel via the same proxy endpoint with body `{media_type: REELS, video_url, caption, cover_url, share_to_feed: true, is_ai_generated: true}`.
+   Always include `cover_url` (the item's designed cover, JPEG) and `is_ai_generated: true` (owner wants the AI label on; narration is AI voice). Fallback if the proxy is unavailable: `INSTAGRAM_POST_IG_USER_MEDIA` with cover_url + share_to_feed.
 4. Publish with `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` (max_wait_seconds 240). Never publish the same creation_id twice. On container ERROR create one new container and retry once; then mark `failed`.
-5. Update the item in queue.json: status `posted`, `media_id`, `posted_at`, `trial` true/false. Commit with message `posted <id>`.
+5. Verify with proxy GET `/v23.0/<media_id>?fields=is_ai_generated,permalink` and store `ai_label` and `permalink`. Update the item in queue.json: status `posted`, `media_id`, `posted_at`, `trial` true/false. Commit with message `posted <id>`.
 6. Report: title, permalink, trial or regular.
 
 ## Daily analysis run
