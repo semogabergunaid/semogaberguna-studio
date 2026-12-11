@@ -4,10 +4,10 @@ Faceless English trivia channel on Instagram @stillbelieve.daily, TikTok @stillb
 The owner only approves each week's 14 reels in chat. Keep runs short: use the scripts, don't re-derive.
 
 ## Rules
-- 100% Reels, 2 per day (12:00 and 19:00 WIB), weeks run Thu–Wed.
+- 100% Reels. Week 1: 2 per day (12:00, 19:00 WIB). From week 2: 3 per day (07:00, 12:00, 19:00 WIB) on all three platforms. Weeks run Thu–Wed. Goal: 10k followers total by ~10 Jan 2027.
 - All English. No "SB?" logo in content; end card is only "STILL BELIEVE?".
 - Dark black / gold / silver metallic; red only as accent; no red flash effects.
-- Voice-over on every reel (Kokoro `am_michael`). Hook < 3 s, 4–5 s visual timer, occasional unanswered bonus question. Aim 30–45 s.
+- Voice-over on every reel (Kokoro `am_michael`). Hook < 3 s, 4–5 s visual timer, occasional unanswered bonus question. Aim 20–35 s, ending loops into the opening line.
 - ≥ 50% of each reel shows real photos/footage matching the context: Wikimedia Commons PD / CC0 / CC BY only. No photos of real public figures, no copyrighted film stills or characters.
 - Safe zone on 1080x1920: top 260, bottom 1440, left 72, right 920. Check contact sheets for text collisions.
 - Captions: English, no hashtags, no source/credit lines and no voice credit (owner rule), end with "STILL BELIEVE?". Prefer public-domain/CC0 media so no attribution is needed; store any CC BY credit in the queue item's `credits` field, never in the caption. Loudness -14 LUFS.
