@@ -10,7 +10,7 @@ The owner only approves each week's 14 reels in chat. Keep runs short: use the s
 - Voice-over on every reel (Kokoro `am_michael`). Hook < 3 s, 4–5 s visual timer, occasional unanswered bonus question. Aim 30–45 s.
 - ≥ 50% of each reel shows real photos/footage matching the context: Wikimedia Commons PD / CC0 / CC BY only. No photos of real public figures, no copyrighted film stills or characters.
 - Safe zone on 1080x1920: top 260, bottom 1440, left 72, right 920. Check contact sheets for text collisions.
-- Captions: English, no hashtags, CC BY credit line, end with "STILL BELIEVE?". Loudness -14 LUFS.
+- Captions: English, no hashtags, no source/credit lines and no voice credit (owner rule), end with "STILL BELIEVE?". Prefer public-domain/CC0 media so no attribution is needed; store any CC BY credit in the queue item's `credits` field, never in the caption. Loudness -14 LUFS.
 - Every reel has a designed cover JPEG in `covers/wN/`. AI label (`is_ai_generated: true`) always on.
 - Fact-check every claim; drop anything disputed.
 - Publish only queue items with status `approved`. Never set `approved` without the owner's yes in chat.
