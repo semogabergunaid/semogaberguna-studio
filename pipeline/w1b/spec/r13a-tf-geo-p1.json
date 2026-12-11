@@ -1,0 +1,76 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r13a-tf-geo-p1",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "YOUR MAP<br>IS WRONG",
+  "hookB": "TRUE OR FALSE? · PART 1/2",
+  "hookImg": "reno.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "reno.jpg",
+   "en": "Your mental map is wrong. Part one."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "reno.jpg",
+   "claim": "Reno, Nevada is further west than Los Angeles.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "img": "reno.jpg",
+   "en": "Reno, Nevada is further west than Los Angeles."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "True. California's coast curves east as it heads south."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "aleutian.jpg",
+   "claim": "Alaska is the westernmost AND easternmost US state.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "img": "aleutian.jpg",
+   "en": "Alaska is both the westernmost and the easternmost US state."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "True. Its Aleutian Islands cross the 180 degree line."
+  }
+ ],
+ "end": {
+  "seg": 5,
+  "en": "Part two tomorrow morning: the biggest map lie of all. Follow so you don't miss it."
+ },
+ "speed": 1.0
+}

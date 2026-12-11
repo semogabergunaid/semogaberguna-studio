@@ -1,0 +1,46 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r12b-quotes-p2",
+ "n_segs": 4,
+ "theme": "gold",
+ "speed": 1.0,
+ "meta": {},
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "a": "YOU QUOTED|THESE WRONG",
+   "b": "> PART 2/2. BE HONEST.",
+   "hold": 0.2,
+   "media": "apollo13.jpg",
+   "en": "Part two. Space's most famous line."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "q": "APOLLO 13 (1970)...",
+   "opts": [
+    "\"WE HAVE A PROBLEM\"",
+    "\"WE'VE HAD A PROBLEM\""
+   ],
+   "ans": 1,
+   "note": "!! THE FILM CHANGED IT",
+   "media": "apollo13.jpg",
+   "en": "Apollo 13. Houston, we have a problem... or, Houston, we've had a problem?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "We've had a problem. The 1995 film changed it."
+  }
+ ],
+ "end": {
+  "seg": 3,
+  "en": "Did you get it right? Comment below."
+ }
+}

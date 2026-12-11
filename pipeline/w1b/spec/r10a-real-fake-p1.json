@@ -1,0 +1,76 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r10a-real-fake-p1",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "PART 1/2",
+  "hookImg": "venus.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "venus.jpg",
+   "en": "Real or fake? Part one."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "wombat.jpg",
+   "claim": "Wombats poop cubes.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "img": "wombat.jpg",
+   "en": "Wombats poop cubes. Real, or fake?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Real. Their intestines shape it into cubes."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "venus.jpg",
+   "claim": "A day on Venus is longer than its year.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "img": "venus.jpg",
+   "en": "A day on Venus is longer than its year."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Real. One spin takes 243 Earth days. One orbit, just 225."
+  }
+ ],
+ "end": {
+  "seg": 5,
+  "en": "Part two drops tomorrow morning, and it's harder. Follow so you don't miss it."
+ },
+ "speed": 1.0
+}

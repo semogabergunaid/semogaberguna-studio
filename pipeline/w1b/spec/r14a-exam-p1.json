@@ -1,0 +1,90 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r14a-exam-p1",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "series": "WEEK 1 EXAM",
+  "hookA": "FINAL<br>EXAM",
+  "hookB": "PART 1/2 · NO GOOGLING",
+  "hookImg": "koala.jpg",
+  "timerLabel": "ANSWER IN THE COMMENTS"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "koala.jpg",
+   "en": "Week one final exam. Part one. No googling."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "koala.jpg",
+   "claim": "Which animal has fingerprints almost identical to ours?",
+   "big": "KOALA",
+   "img": "koala.jpg",
+   "en": "One. Which animal has fingerprints almost identical to ours?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "KOALA",
+   "en": "The koala."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "timezones.jpg",
+   "claim": "Which country has the most time zones?",
+   "big": "FRANCE · 12",
+   "img": "timezones.jpg",
+   "en": "Two. Which country has the most time zones?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "FRANCE · 12",
+   "en": "France, with twelve."
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "shark.jpg",
+   "claim": "What was the mechanical shark in Jaws nicknamed?",
+   "big": "BRUCE",
+   "img": "shark.jpg",
+   "en": "Three. What was the mechanical shark in Jaws nicknamed?"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "hold": 0.5,
+   "big": "BRUCE",
+   "en": "Bruce."
+  }
+ ],
+ "end": {
+  "seg": 7,
+  "en": "Part two tonight. Follow so you don't miss it."
+ },
+ "speed": 1.0
+}

@@ -78,7 +78,17 @@ const NFR = (window.SPEC.clips || {});
 function mediaSrc(s, t) { if (!s.m.startsWith('c_')) return 'media/' + s.m; const n = NFR[s.m] || 240; const i = Math.min(n, 1 + Math.floor((t - s.t0) * 30) % n); return `media/${s.m}/f${String(i).padStart(4, '0')}.jpg`; }
 let mediaOpacity = 1;
 export function setMediaOpacity(o) { mediaOpacity = o; }
+// beat punch: short zoom kick at every beat start (and every second of a timer) = a visual beat every 1-3 s
+const BT = B.map(b => b.t0).sort((a, b) => a - b);
+function punch(t) {
+  let last = -99; for (const x of BT) { if (x <= t) last = x; else break; }
+  let k = .07 * Math.exp(-(t - last) * 7);
+  const g = B.find(b => b.kind === 'timer' && t >= b.t0 && t < b.t0 + (b.dur || 0));
+  if (g) k = Math.max(k, .035 * Math.exp(-((t - g.t0) % 1) * 7));
+  return 1 + k;
+}
 async function media(t) {
+  const pk = punch(t);
   const act = MSEG.map((s, i) => ({ s, i })).filter(({ s }) => t >= s.t0 - .01 && t < s.t1 + .45);
   const waits = [];
   mImgs.forEach(im => im.style.opacity = 0);
@@ -88,7 +98,7 @@ async function media(t) {
     const k = seg(t, s.t0, s.t0 + .45) * (1 - seg(t, s.t1, s.t1 + .45));
     im.style.opacity = k * (s.o ?? mediaOpacity);
     const p = clamp((t - s.t0) / Math.max(1, Math.min(8, s.t1 - s.t0)));
-    im.style.transform = `scale(${1.04 + .08 * p}) translate(${(i % 2 ? -1 : 1) * 14 * p}px, ${-10 * p}px)`;
+    im.style.transform = `scale(${(1.04 + .08 * p) * pk}) translate(${(i % 2 ? -1 : 1) * 14 * p}px, ${-10 * p}px)`;
   });
   await Promise.all(waits);
 }
@@ -97,7 +107,8 @@ export async function boot(frame) {
   await document.fonts.ready;
   for (const f of ['64px Anton', '900 40px Inter', '500 italic 30px Inter', '26px Mono', '40px VT', '40px Slab', '900 40px Cinzel', '600 40px Cinzel', '900 40px Playfair', '900 italic 40px Playfair', '700 40px Grotesk', '500 40px Grotesk'])
     await document.fonts.load(f);
-  window.__seek = async t => { frame(t); subtitles(t); endCard(t); await media(t); return true; };
+  const PANELS = [...document.querySelectorAll('.ph, #photo')];
+  window.__seek = async t => { frame(t); subtitles(t); endCard(t); const k = punch(t); PANELS.forEach(el => el.style.scale = String(1 + (k - 1) * .8)); await media(t); return true; };
   window.__ready = true;
 }
 

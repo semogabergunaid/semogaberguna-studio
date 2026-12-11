@@ -1,0 +1,77 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r10b-real-fake-p2",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "PART 2/2",
+  "hookImg": "pluto.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "pluto.jpg",
+   "en": "Real or fake, part two. These two are harder."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "pluto.jpg",
+   "claim": "Russia is bigger than Pluto.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "img": "pluto.jpg",
+   "en": "Russia is bigger than Pluto."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Fake. Pluto's surface is slightly bigger than all of Russia."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "cleopatra.jpg",
+   "claim": "Cleopatra lived closer to the Moon landing than to the Great Pyramid.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "img": "cleopatra.jpg",
+   "en": "Cleopatra lived closer in time to the Moon landing than to the Great Pyramid."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "Real. About two thousand years to the Moon landing. Two and a half thousand back to the pyramid."
+  }
+ ],
+ "end": {
+  "seg": 5,
+  "en": "How many did you get? Comment your score. Real, or fake?"
+ },
+ "speed": 1.0
+}

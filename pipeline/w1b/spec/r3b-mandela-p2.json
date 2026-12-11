@@ -1,0 +1,46 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r3b-mandela-p2",
+ "n_segs": 4,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "a": "YOUR MEMORY|IS LYING",
+   "b": "> PART 2/2. BE HONEST.",
+   "hold": 0.2,
+   "en": "Part two. The one everyone gets wrong.",
+   "media": "oldbooks.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "q": "THE BEAR FAMILY BOOKS ARE SPELLED...",
+   "opts": [
+    "BERENSTAIN",
+    "BERENSTEIN"
+   ],
+   "ans": 0,
+   "note": "!! ALWAYS \"-STAIN\"",
+   "en": "The Berenstain Bears. Spelled E, I, N... or A, I, N?",
+   "media": "oldbooks.jpg"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "A, I, N. It has always been Berenstain."
+  }
+ ],
+ "end": {
+  "seg": 3,
+  "en": "Still believe your memory? Comment E I N, or A I N."
+ },
+ "speed": 1.0
+}

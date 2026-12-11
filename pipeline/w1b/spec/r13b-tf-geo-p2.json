@@ -1,0 +1,77 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r13b-tf-geo-p2",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "YOUR MAP<br>IS WRONG",
+  "hookB": "TRUE OR FALSE? · PART 2/2",
+  "hookImg": "africa.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "africa.jpg",
+   "en": "Your map is wrong, part two."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "maunakea.jpg",
+   "claim": "Base to peak, Everest is the tallest mountain on Earth.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "img": "maunakea.jpg",
+   "en": "Base to peak, Mount Everest is the tallest mountain on Earth."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "False. That's Mauna Kea, about ten thousand metres from the ocean floor."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "hold": 0.1,
+   "media": "africa.jpg",
+   "claim": "Africa is bigger than the USA, China and India combined.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "img": "africa.jpg",
+   "en": "Africa is bigger than the USA, China and India combined."
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.5,
+   "en": "True. About thirty million square kilometres, against twenty-three."
+  }
+ ],
+ "end": {
+  "seg": 5,
+  "en": "Comment your score out of four. Still trust your map?"
+ },
+ "speed": 1.0
+}

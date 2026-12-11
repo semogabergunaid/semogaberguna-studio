@@ -1,0 +1,92 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r2-wcf-mammoth",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "hookA": "This breaks<br>your timeline",
+  "hookB": "WHICH CAME FIRST?",
+  "A": "THE GREAT<br>PYRAMID",
+  "As": "of Giza",
+  "B": "THE LAST<br>MAMMOTH",
+  "Bs": "woolly mammoth extinction",
+  "first": "A",
+  "answer": "THE PYRAMID",
+  "tl": [
+   3000,
+   1500
+  ],
+  "m1": {
+   "y": 2560,
+   "label": "c. 2560 BC",
+   "d": "GREAT PYRAMID FINISHED"
+  },
+  "m2": {
+   "y": 2000,
+   "label": "c. 2000 BC",
+   "d": "LAST MAMMOTHS \u00b7 WRANGEL ISLAND"
+  },
+  "gap": "MAMMOTHS STILL ALIVE<br>CENTURIES AFTER THE PYRAMID",
+  "imgA": "pyramid.jpg",
+  "imgB": "mammoth.jpg"
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.15,
+   "en": "This breaks your timeline.",
+   "media": "pyramid.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "versus",
+   "hold": 0.3,
+   "en": "The Great Pyramid, or the last woolly mammoth. Which came first?",
+   "media": null
+  },
+  {
+   "seg": 2,
+   "kind": "rule",
+   "hold": 0.05,
+   "en": "Five seconds."
+  },
+  {
+   "gap": 5,
+   "kind": "timer"
+  },
+  {
+   "seg": 3,
+   "kind": "answer",
+   "hold": 0.6,
+   "en": "The pyramid."
+  },
+  {
+   "seg": 4,
+   "kind": "fact1",
+   "hold": 0.3,
+   "en": "Finished around 2560 BC.",
+   "media": "pyramid.jpg"
+  },
+  {
+   "seg": 5,
+   "kind": "fact2",
+   "hold": 0.3,
+   "en": "But the last mammoths lived on Wrangel Island until about 2000 BC.",
+   "media": "wrangel.jpg"
+  },
+  {
+   "seg": 6,
+   "kind": "gap2",
+   "hold": 0.8,
+   "en": "So mammoths were still alive when the pyramid was brand new.",
+   "media": "mammoth2.jpg"
+  }
+ ],
+ "end": {
+  "seg": 7,
+  "en": "Bonus: was Cleopatra closer in time to the Moon landing, or to this pyramid? Answer drops Sunday morning.",
+  "media": "cleopatra.jpg"
+ },
+ "speed": 1.0
+}

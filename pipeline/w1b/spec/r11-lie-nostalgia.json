@@ -1,0 +1,79 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r11-lie-nostalgia",
+ "n_segs": 9,
+ "theme": "gold",
+ "speed": 1.0,
+ "meta": {
+  "case": "NOSTALGIA",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 1,
+  "was": "\u201cNOKIA 3310\u201d",
+  "big": "NOKIA 6110",
+  "sm": "Snake debuted there in the late 90s."
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "media": "oldphone.jpg",
+   "en": "If you grew up with a Nokia, one of these is a lie."
+  },
+  {
+   "seg": 1,
+   "kind": "s",
+   "s": "The first YouTube video was filmed at a zoo, in 2005.",
+   "img": "zoo.jpg",
+   "en": "One. The first YouTube video was filmed at a zoo."
+  },
+  {
+   "seg": 2,
+   "kind": "s",
+   "s": "The game Snake first appeared on the Nokia 3310.",
+   "img": "oldphone.jpg",
+   "en": "Two. Snake first appeared on the Nokia 3310."
+  },
+  {
+   "seg": 3,
+   "kind": "s",
+   "s": "The @ in email addresses was chosen in 1971.",
+   "img": "email.jpg",
+   "en": "Three. The at sign in email was chosen in 1971."
+  },
+  {
+   "seg": 4,
+   "kind": "ask",
+   "hold": 0.1,
+   "en": "Which one is the lie?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 5,
+   "kind": "reveal",
+   "hold": 0.3,
+   "en": "Number two."
+  },
+  {
+   "seg": 6,
+   "kind": "fix",
+   "hold": 0.3,
+   "media": "oldphone.jpg",
+   "en": "Snake debuted on the Nokia 6110, years before the 3310."
+  },
+  {
+   "seg": 7,
+   "kind": "true",
+   "hold": 0.3,
+   "media": "zoo.jpg",
+   "en": "The zoo video and the 1971 at sign? Both real."
+  }
+ ],
+ "end": {
+  "seg": 8,
+  "en": "Did you catch it? Comment one, two, or three."
+ }
+}

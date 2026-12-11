@@ -27,7 +27,7 @@
 #o0 { top: 440px; } #o1 { top: 590px; }
 #note { position: absolute; top: 745px; left: 0; width: 848px; text-align: center; font-size: 54px; color: #ff4a57; text-shadow: 0 0 12px rgba(255,40,60,.7); }
 .cur { display: inline-block; width: .5em; height: .9em; background: var(--ph); vertical-align: -.1em; margin-left: 4px; }
-#sb-media img { filter: grayscale(1) sepia(1) saturate(2.4) hue-rotate(-10deg) brightness(.40) contrast(1.25) !important; }
+#sb-media img { filter: grayscale(1) sepia(1) saturate(2.4) hue-rotate(-10deg) brightness(.62) contrast(1.2) !important; }
 #sb-media .tint { display: none; }
 #sb-timer .lbl { font-family: VT; font-size: 40px; color: var(--ph); }
 </style></head>
@@ -76,7 +76,7 @@ function frame(t) {
   if (inRound) {
     const q = qs[qi], a = as[qi];
     const fadeOut = qs[qi + 1] ? 1 - seg(t, qs[qi + 1].t0 - .2, qs[qi + 1].t0) : 1 - seg(t, END - .3, END);
-    $('#round').style.opacity = fadeOut; $('#round').textContent = `ROUND ${qi + 1}/${qs.length}`;
+    $('#round').style.opacity = fadeOut; $("#round").textContent = qs.length === 1 ? "FINAL ROUND" : `ROUND ${qi + 1}/${qs.length}`;
     $('#q').style.opacity = fadeOut;
     $('#q').innerHTML = typed(q.q, t, q.t0 + .15, 34) + (t < a.t0 && Math.floor(t * 2.5) % 2 ? '<span class="cur"></span>' : '');
     [0, 1].forEach(k => {

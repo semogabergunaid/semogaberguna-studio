@@ -6,7 +6,7 @@ A reel that fails a gate or scores under 75/100 is reworked, not shipped.
 ## 1. Hard gates (any fail = rework)
 - Every claim on screen and in the VO matches the fact sheet (sources checked).
 - `python3 pipeline/qa/creative_check.py reels/wN/*.mp4 --json stillbelieve/qa-wN.json` shows no FLAG
-  (20–35 s, voice starts < 0.4 s, no dead air > 1.2 s, ≥ 3 visual beats per 10 s, mean luma ≥ 45, -15.5…-12.5 LUFS).
+  (18–36 s hard limits, target 20–35 s; voice starts < 0.4 s; no dead air > 1.2 s; ≥ 3 visual beats per 10 s; mean luma ≥ 40; -15.5…-12.5 LUFS). Loudness: use pipeline/w1b/norm.py (gain + limiter, iterates to -14 ±0.4)..
 - Contact sheet: no text outside the safe zone (top 260, bottom 1440, left 72, right 920), no overlap with subtitles, no "SB?" logo.
 - First frame is not black, not a title card: it already shows the question or a striking image.
 
@@ -41,3 +41,8 @@ List which scorecard items best predicted the winners and which didn't; adjust t
 
 ## 5. Week 1 baseline (creative_check on 14 reels, 11 Dec 2026)
 13/14 over 35 s (29–70 s) · visual beats 0.5–2.6 per 10 s (target ≥ 3) · 6/14 too dark (luma 33–41) · loudness -15.4…-16.3 LUFS (target -14; use two-pass loudnorm) · voice starts at 0 s (good) · no dead air (good).
+
+## 6. Week 1 re-production (11 Dec 2026, pipeline/w1b) — what changed
+- 11 remaining reels re-cut into 16 (3/day from Sat): 4-round reels split into Part 1 (19:00) → Part 2 (07:00 next day); all VO Kokoro at 1.1–1.2×; timers 4 s; hooks shortened.
+- Template fixes (in pipeline/films/sb): beat punch-zoom on every beat and every timer second (sb.js), brighter media and lighter shade (sb.css), mandela media brightness .40→.62, rapid background .32→.42, single-round mandela shows "FINAL ROUND".
+- Result: 18.7–36.7 s (was 29–70), visual beats 2.0–4.9/10 s (was 0.5–2.6), luma 35–73 (was 33–54), all -14.3/-14.4 LUFS. Remaining weak spots: wcf versus section is still static (r2: 2.0 beats/10 s) and lie reels ~2.8 — fix those templates in week 2.

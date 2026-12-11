@@ -1,0 +1,69 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r12a-quotes-p1",
+ "n_segs": 6,
+ "theme": "gold",
+ "speed": 1.0,
+ "meta": {},
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "a": "YOU QUOTED|THESE WRONG",
+   "b": "> PART 1/2. BE HONEST.",
+   "hold": 0.2,
+   "media": "brain.jpg",
+   "en": "You've been quoting these wrong your whole life. Part one."
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "q": "DARTH VADER SAYS...",
+   "opts": [
+    "\"LUKE, I AM...\"",
+    "\"NO, I AM...\""
+   ],
+   "ans": 1,
+   "note": "!! NO \"LUKE\" IN THE LINE",
+   "media": "moon.jpg",
+   "en": "Darth Vader says... Luke, I am your father... or, No, I am your father?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "No, I am your father. Luke's name isn't in the line."
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "q": "CASABLANCA (1942)...",
+   "opts": [
+    "\"PLAY IT AGAIN, SAM\"",
+    "\"PLAY IT, SAM\""
+   ],
+   "ans": 1,
+   "note": "!! \"AGAIN\" NEVER SAID",
+   "media": "filmreel.jpg",
+   "en": "Casablanca. Play it again, Sam... or, Play it, Sam?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "hold": 0.4,
+   "en": "Play it, Sam. Again is never said."
+  }
+ ],
+ "end": {
+  "seg": 5,
+  "en": "Part two tomorrow morning. Follow so you don't miss it."
+ }
+}

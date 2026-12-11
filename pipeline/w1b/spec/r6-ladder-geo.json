@@ -1,0 +1,93 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r6-ladder-geo",
+ "n_segs": 8,
+ "theme": "silver",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "big": "1%",
+   "l1": "PASS ALL THREE",
+   "l2": "CAN YOU?",
+   "hold": 0.15,
+   "en": "Only one percent pass all three.",
+   "media": "pacific.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "q",
+   "k1": "OCEANS",
+   "k2": "Which is the largest?",
+   "en": "Level one. The largest ocean on Earth?",
+   "media": "pacific.jpg"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 2,
+   "kind": "a",
+   "big": "PACIFIC",
+   "small": "BIGGER THAN ALL LAND",
+   "size": 250,
+   "en": "The Pacific. Bigger than all land combined.",
+   "media": "c_shark1"
+  },
+  {
+   "seg": 3,
+   "kind": "q",
+   "k1": "TIME ZONES",
+   "k2": "Which country has the most?",
+   "en": "Level two. Which country has the most time zones?",
+   "media": "timezones.jpg"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 4,
+   "kind": "a",
+   "big": "FRANCE",
+   "small": "12 TIME ZONES",
+   "size": 270,
+   "en": "France. Twelve. Russia has eleven.",
+   "media": "timezones.jpg"
+  },
+  {
+   "seg": 5,
+   "kind": "q",
+   "k1": "AUSTRALIA",
+   "k2": "or the Moon: which is wider?",
+   "en": "Level three. Which is wider: Australia, or the Moon?",
+   "media": "moon.jpg"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 6,
+   "kind": "a",
+   "big": "AUSTRALIA",
+   "small": "~4,000 KM VS 3,474 KM",
+   "size": 200,
+   "en": "Australia. About four thousand kilometres. The Moon, about three and a half thousand.",
+   "media": "australia.jpg"
+  }
+ ],
+ "end": {
+  "seg": 7,
+  "en": "Which level got you?"
+ },
+ "speed": 1.0
+}

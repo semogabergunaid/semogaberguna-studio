@@ -1,0 +1,79 @@
+{
+ "vo_dir": "/home/claude/sb/sbw1b/vo",
+ "prefix": "r4-lie-cinema",
+ "n_segs": 9,
+ "theme": "gold",
+ "meta": {
+  "case": "MOVIE SECRETS",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 1,
+  "was": "\u201cSTEVEN\u201d",
+  "big": "BRUCE",
+  "sm": "Named after Spielberg's lawyer, Bruce Ramer."
+ },
+ "plan": [
+  {
+   "seg": 0,
+   "kind": "hook",
+   "hold": 0.2,
+   "en": "Two of these movie secrets are true. One is a lie.",
+   "media": "shark.jpg"
+  },
+  {
+   "seg": 1,
+   "kind": "s",
+   "s": "Jurassic Park's raptor calls came from tortoises mating.",
+   "en": "One. Jurassic Park's raptor calls came from tortoises mating.",
+   "img": "tortoise.jpg"
+  },
+  {
+   "seg": 2,
+   "kind": "s",
+   "s": "The mechanical shark in Jaws was nicknamed \u201cSteven\u201d.",
+   "en": "Two. The shark in Jaws was nicknamed Steven, after the director.",
+   "img": "shark.jpg"
+  },
+  {
+   "seg": 3,
+   "kind": "s",
+   "s": "Viggo Mortensen broke his toes on set, and the scream stayed in the film.",
+   "en": "Three. Viggo Mortensen broke his toes on set, and that scream is in the film.",
+   "img": "helmet.jpg"
+  },
+  {
+   "seg": 4,
+   "kind": "ask",
+   "hold": 0.1,
+   "en": "Which one is the lie?"
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "seg": 5,
+   "kind": "reveal",
+   "hold": 0.3,
+   "en": "Number two."
+  },
+  {
+   "seg": 6,
+   "kind": "fix",
+   "hold": 0.3,
+   "en": "The shark was nicknamed Bruce, after Spielberg's lawyer.",
+   "media": "c_shark2"
+  },
+  {
+   "seg": 7,
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The tortoises and the broken toes? Both real.",
+   "media": "tortoise.jpg"
+  }
+ ],
+ "end": {
+  "seg": 8,
+  "en": "Did you catch it? Comment one, two, or three."
+ },
+ "speed": 1.0
+}
