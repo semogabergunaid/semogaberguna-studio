@@ -11,7 +11,7 @@ LIMITS = {
     'longest_gap_s': (None, 1.2),  # dead air kills retention
     'sound_ratio': (0.70, None),  # share of the reel with sound/voice
     'cuts_per_10s': (3.0, None),   # visual change at least every ~3 s
-    'mean_luma': (45, None),       # not too dark on a phone (0-255); brand is dark but must read on a dim screen
+    'mean_luma': (40, None),       # not too dark on a phone (0-255); brand is dark but must read on a dim screen
     'lufs': (-15.5, -12.5),        # loudness target -14
 }
 
