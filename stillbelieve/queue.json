@@ -87,7 +87,11 @@
   "posted_at": "2026-12-11T18:44:57+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dgzpnm2h83Z/"
+  "permalink": "https://www.instagram.com/reel/Dgzpnm2h83Z/",
+  "xpost": {
+   "tiktok": "6b1be30f829a22c579adc86c",
+   "youtube": "error:YouTube daily limit 2 reached"
+  }
  },
  {
   "id": "r5-wcf-oxford",
