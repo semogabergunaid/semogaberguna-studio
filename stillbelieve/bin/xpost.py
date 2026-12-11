@@ -50,6 +50,25 @@ if sys.argv[1] == 'next':
                          'due_at': due.replace(second=0, microsecond=0).isoformat()})
     print(json.dumps(jobs, ensure_ascii=False, indent=1))
 
+elif sys.argv[1] == 'metric':
+    # append Buffer per-post metrics: '<json list of {id, service, ...metrics}>'
+    rows = json.loads(sys.argv[2])
+    stamp = dt.datetime.now(WIB).isoformat(timespec='minutes')
+    with open('stillbelieve/xmetrics.jsonl', 'a') as fh:
+        for r in rows:
+            fh.write(json.dumps({'at': stamp, **r}, ensure_ascii=False) + '\n')
+    print(f'{len(rows)} metric rows')
+
+elif sys.argv[1] == 'sent':
+    # list Buffer post ids sent in the last 3 days, for metrics
+    now = dt.datetime.now(WIB)
+    out = []
+    for it in q:
+        for svc, pid in it.get('xpost', {}).items():
+            if pid and not pid.startswith('error') and dt.datetime.fromisoformat(it['slot']) >= now - dt.timedelta(days=3):
+                out.append({'id': it['id'], 'service': svc, 'post_id': pid})
+    print(json.dumps(out))
+
 elif sys.argv[1] == 'mark':
     _, _, iid, svc, val = sys.argv
     for it in q:

@@ -131,4 +131,36 @@ def run_insights():
     out({'followers': (f or {}).get('followers_count'), 'reels': rows})
 
 
-{'post': run_post, 'insights': run_insights}[MODE]()
+ME = 'stillbelieve.daily'
+
+
+def run_comments():
+    """Unanswered comments on reels from the last 7 days."""
+    m, _ = px('GET', f'/{UID}/media', {'fields': 'id,timestamp,caption', 'limit': '20'})
+    since = dt.datetime.now(UTC) - dt.timedelta(days=7)
+    todo = []
+    for it in (m or {}).get('data', []):
+        if ts(it['timestamp'].replace('+0000', '+00:00')) < since:
+            continue
+        c, _ = px('GET', f"/{it['id']}/comments",
+                  {'fields': 'id,text,username,timestamp,replies{username}', 'limit': '50'})
+        for cm in (c or {}).get('data', []):
+            if cm.get('username') == ME:
+                continue
+            if any(r.get('username') == ME for r in cm.get('replies', {}).get('data', [])):
+                continue
+            todo.append({'comment_id': cm['id'], 'media_id': it['id'], 'user': cm.get('username'),
+                         'text': cm.get('text', '')[:300], 'reel_caption': (it.get('caption') or '')[:200]})
+    out({'comments': todo[:25]})
+
+
+def run_reply():
+    """REPLIES = [{'comment_id': ..., 'message': ...}] must be defined before exec."""
+    done = []
+    for r in REPLIES[:25]:
+        p, e = px('POST', f"/{r['comment_id']}/replies", body={'message': r['message'][:300]})
+        done.append({'comment_id': r['comment_id'], 'ok': bool(p and p.get('id')), 'err': e})
+    out({'replied': done})
+
+
+{'post': run_post, 'insights': run_insights, 'comments': run_comments, 'reply': run_reply}[MODE]()
