@@ -44,15 +44,17 @@
   "slot": "2026-12-11T12:00:00+07:00",
   "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w1/r9-wcf-quickfire.mp4",
   "caption": "Four rounds of which came first. Round three will mess with your sense of history.\n\nComment your score out of 4.\n\nSTILL BELIEVE?",
-  "status": "approved",
-  "media_id": null,
-  "posted_at": null,
-  "trial": null,
+  "status": "posted",
+  "media_id": "18174066907515899",
+  "posted_at": "2026-12-11T11:44:41+07:00",
+  "trial": false,
   "approved_at": "2026-12-10T14:37:00+07:00",
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r9-wcf-quickfire.jpg",
   "duration_s": 70.3,
   "format": "Which Came First",
-  "credits": "Images & footage via Wikimedia Commons: Elias Levy (CC BY 2.0); Maja Dumat from Deutschland et al. (CC BY 2.0). Others public domain."
+  "credits": "Images & footage via Wikimedia Commons: Elias Levy (CC BY 2.0); Maja Dumat from Deutschland et al. (CC BY 2.0). Others public domain.",
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/Dgy5fQZMJYN/"
  },
  {
   "id": "r2-wcf-mammoth",
