@@ -1,0 +1,43 @@
+# Creative review — Still Believe?
+
+Every reel is reviewed BEFORE it goes to the owner, and the review is calibrated AFTER it airs.
+A reel that fails a gate or scores under 75/100 is reworked, not shipped.
+
+## 1. Hard gates (any fail = rework)
+- Every claim on screen and in the VO matches the fact sheet (sources checked).
+- `python3 pipeline/qa/creative_check.py reels/wN/*.mp4 --json stillbelieve/qa-wN.json` shows no FLAG
+  (20–35 s, voice starts < 0.4 s, no dead air > 1.2 s, ≥ 3 visual beats per 10 s, mean luma ≥ 45, -15.5…-12.5 LUFS).
+- Contact sheet: no text outside the safe zone (top 260, bottom 1440, left 72, right 920), no overlap with subtitles, no "SB?" logo.
+- First frame is not black, not a title card: it already shows the question or a striking image.
+
+## 2. Scorecard (100 points) — judge from the script + contact sheet + a 1 s/frame strip
+Score each 0–max honestly; write one line of evidence per item.
+
+| # | Item | Max | Full marks when |
+|---|------|-----|-----------------|
+| 1 | Hook (0–1 s) | 20 | Spoken line + on-screen text create a curiosity gap or bold claim in ≤ 7 words; striking image; no intro, no greeting |
+| 2 | Clarity | 10 | One idea per beat; on-screen text ≤ 8 words per beat; a viewer with sound off still gets it |
+| 3 | Retention structure | 15 | Open loop stated early, difficulty escalates, visual beat every ≤ 3 s, payoff lands in the last third, no filler line |
+| 4 | Surprise / payoff | 15 | The answer genuinely flips an expectation (would make someone say "no way"); not common knowledge |
+| 5 | Participation | 10 | Visible 4–5 s timer and one specific comment prompt ("comment your score out of 3") |
+| 6 | Follow trigger | 10 | Clear reason to follow: series part, tomorrow's answer, or "Part 2" tease (series only) |
+| 7 | Loop ending | 5 | Last line flows back into the first frame so a rewatch feels natural |
+| 8 | Visual quality | 10 | ≥ 50% real photos/footage that match each line; bright enough on a phone; on-brand black/gold/silver |
+| 9 | Audio | 5 | VO pace 160–185 wpm, clear over SFX, -14 LUFS |
+
+Thresholds: ≥ 85 ship · 75–84 ship after one fix · < 75 rework (hook first, then payoff).
+
+## 3. Common failure fixes
+- Weak hook → lead with the most surprising number or the wrong belief ("Napoleon wasn't short.").
+- Slow middle → cut a round, add a visual change every 2–3 s (new photo, zoom punch, text swap).
+- Flat payoff → swap the fact for a more counter-intuitive one; drop anything people already know.
+- Dark visuals → raise media brightness, lighter shade over photos, avoid near-black stock.
+- Too long → 3 rounds max; ≤ 35 s.
+
+## 4. Calibration after airing (weekly report)
+For each reel compare the pre-launch score with real results: avg watch time ÷ length, shares and saves per reach, follows.
+List which scorecard items best predicted the winners and which didn't; adjust the guidance above in the report
+(e.g. "hook with a number beat hook with a question 2:1 on TikTok"). The goal is a scorecard that predicts performance.
+
+## 5. Week 1 baseline (creative_check on 14 reels, 11 Dec 2026)
+13/14 over 35 s (29–70 s) · visual beats 0.5–2.6 per 10 s (target ≥ 3) · 6/14 too dark (luma 33–41) · loudness -15.4…-16.3 LUFS (target -14; use two-pass loudnorm) · voice starts at 0 s (good) · no dead air (good).
