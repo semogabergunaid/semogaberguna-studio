@@ -13,7 +13,10 @@
   "permalink": "https://www.instagram.com/reel/DgwpOMrvDu9/",
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r8-myth-school.jpg",
   "duration_s": 59.7,
-  "format": "Fact/Myth"
+  "format": "Fact/Myth",
+  "xpost": {
+   "tiktok": "6b1b7ba8661563a3c283026b"
+  }
  },
  {
   "id": "r1-ladder-animals",
@@ -30,7 +33,10 @@
   "duration_s": 50.1,
   "format": "1% vs 99%",
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DgxE1-1w-ow/"
+  "permalink": "https://www.instagram.com/reel/DgxE1-1w-ow/",
+  "xpost": {
+   "tiktok": "6b1b7bb2d26164b7b9e6c887"
+  }
  },
  {
   "id": "r9-wcf-quickfire",

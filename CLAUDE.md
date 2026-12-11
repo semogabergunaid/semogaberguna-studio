@@ -1,6 +1,6 @@
 # Still Believe? — @stillbelieve.daily
 
-Faceless English trivia channel on Instagram. IG user id 17841456636079329, posted through Composio (toolkit `instagram`).
+Faceless English trivia channel on Instagram @stillbelieve.daily, TikTok @stillbelieve.daily and YouTube Shorts @stillbelieve.trivia. IG user id 17841456636079329, posted through Composio (toolkit `instagram`).
 The owner only approves each week's 14 reels in chat. Keep runs short: use the scripts, don't re-derive.
 
 ## Rules
@@ -20,4 +20,5 @@ The owner only approves each week's 14 reels in chat. Keep runs short: use the s
 - `stillbelieve/bin/ig.py` — runs inside the Composio workbench (`MODE='post'` or `'insights'`), prints `RESULT {json}`.
 - `stillbelieve/bin/apply.py` — applies a RESULT to the repo (`post` → queue.json, `insights` → metrics.csv + format_ranking.json + summary).
 - `stillbelieve/AUTOPOST.md` — details and scoring. `pipeline/` — renderer, templates, covers (see pipeline/README.md).
+- `stillbelieve/bin/xpost.py` — TikTok + YouTube Shorts via the Buffer connector (TikTok slot+1h, YouTube slot+2h); results in each item's `xpost` field. Optional `yt_title` per item (≤ 60 chars, question form).
 - Trial reels need more followers (refused at 0; assume 1000); ig.py switches automatically.
