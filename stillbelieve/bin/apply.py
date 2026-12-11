@@ -75,5 +75,11 @@ elif mode == 'insights':
             print(f"worst_score: {title(w_)} {w_['score']} avg_watch={sec(w_)}/{w_['duration_s']}s")
     if rank:
         print('format_ranking: ' + ', '.join(f"{x['format']} {x['avg_score']}" for x in rank))
+    vs = sorted(r['views'] or 0 for r in rows)
+    if len(vs) >= 4:
+        med = vs[len(vs) // 2] or 1
+        for r in rows:
+            if (r['views'] or 0) >= 5 * med and r['hours_since_post'] <= 72:
+                print(f"BREAKOUT: {title(r)} views={r['views']} (median {med}) -> follow up with a series on this angle")
     if (res.get('followers') or 0) >= 1000:
         print('TRIAL_REELS_AVAILABLE: followers >= 1000')

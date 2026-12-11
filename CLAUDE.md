@@ -13,6 +13,7 @@ The owner only approves each week's 14 reels in chat. Keep runs short: use the s
 - Captions: English, no hashtags, no source/credit lines and no voice credit (owner rule), end with "STILL BELIEVE?". Prefer public-domain/CC0 media so no attribution is needed; store any CC BY credit in the queue item's `credits` field, never in the caption. Loudness -14 LUFS.
 - Every reel has a designed cover JPEG in `covers/wN/`. AI label (`is_ai_generated: true`) always on.
 - Fact-check every claim; drop anything disputed.
+- Topic intelligence is mandatory: follow stillbelieve/TOPICS.md (audience ranking via bin/topic_rank.py, market demand scan, 50-point topic scorecard ≥ 35, explore/exploit, kill/double-down rules). Every queue item has `topic` and `angle`.
 - Creative review is mandatory: follow stillbelieve/CREATIVE_REVIEW.md (hard gates + 100-point scorecard, < 75 = rework) before sending reels for approval.
 - Publish only queue items with status `approved`. Never set `approved` without the owner's yes in chat.
 

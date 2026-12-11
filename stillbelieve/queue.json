@@ -17,7 +17,9 @@
   "xpost": {
    "tiktok": "6b1b7ba8661563a3c283026b",
    "youtube": "6b1b8188661563a3c2844dc1"
-  }
+  },
+  "topic": "history",
+  "angle": "school myths"
  },
  {
   "id": "r1-ladder-animals",
@@ -38,7 +40,9 @@
   "xpost": {
    "tiktok": "6b1b7bb2d26164b7b9e6c887",
    "youtube": "6b1b818804d05f6a736e405f"
-  }
+  },
+  "topic": "animals",
+  "angle": "animal facts"
  },
  {
   "id": "r9-wcf-quickfire",
@@ -60,7 +64,9 @@
   "xpost": {
    "tiktok": "6b1b8189d26164b7b9e7fb6d",
    "youtube": "6b1b8189661563a3c2844dc2"
-  }
+  },
+  "topic": "history",
+  "angle": "timeline surprises"
  },
  {
   "id": "r2-wcf-mammoth",
@@ -77,7 +83,9 @@
   "duration_s": 38.8,
   "format": "Which Came First",
   "credits": "Images & footage via Wikimedia Commons: Pierre Markuse (CC BY 2.0). Others public domain.",
-  "voice": "elevenlabs"
+  "voice": "elevenlabs",
+  "topic": "history",
+  "angle": "timeline surprises"
  },
  {
   "id": "r10-real-fake",
@@ -93,7 +101,9 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r10-real-fake.jpg",
   "duration_s": 65.1,
   "format": "Real/Fake",
-  "credits": "Images & footage via Wikimedia Commons: GregTheBusker (CC BY 2.0). Others public domain."
+  "credits": "Images & footage via Wikimedia Commons: GregTheBusker (CC BY 2.0). Others public domain.",
+  "topic": "weird facts",
+  "angle": "real or fake"
  },
  {
   "id": "r3-mandela",
@@ -110,7 +120,9 @@
   "duration_s": 46.4,
   "format": "Mandela Effect",
   "credits": "Images & footage via Wikimedia Commons: Raymond F Sekula Jr et al. (CC BY 2.0). Others public domain.",
-  "voice": "elevenlabs"
+  "voice": "elevenlabs",
+  "topic": "pop culture",
+  "angle": "mandela effect"
  },
  {
   "id": "r13-tf-geo",
@@ -126,7 +138,9 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r13-tf-geo.jpg",
   "duration_s": 64.5,
   "format": "True/False",
-  "credits": "Images & footage via Wikimedia Commons: Alex Proimos from Sydney et al. (CC BY 2.0); Robert Linsdell from St. Andrews et al. (CC BY 2.0). Others public domain."
+  "credits": "Images & footage via Wikimedia Commons: Alex Proimos from Sydney et al. (CC BY 2.0); Robert Linsdell from St. Andrews et al. (CC BY 2.0). Others public domain.",
+  "topic": "geography",
+  "angle": "map myths"
  },
  {
   "id": "r4-lie-cinema",
@@ -143,7 +157,9 @@
   "duration_s": 42.5,
   "format": "Spot the Lie",
   "credits": "Images & footage via Wikimedia Commons: Elias Levy (CC BY 2.0); David Stanley from Nanaimo, Canada (CC BY 2.0); Gremly Media (CC BY 3.0). Others public domain.",
-  "voice": "elevenlabs"
+  "voice": "elevenlabs",
+  "topic": "pop culture",
+  "angle": "movie secrets"
  },
  {
   "id": "r12-mandela-quotes",
@@ -159,7 +175,9 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r12-mandela-quotes.jpg",
   "duration_s": 49.0,
   "format": "Mandela Effect",
-  "credits": "Images & footage via Wikimedia Commons: Raymond F Sekula Jr et al. (CC BY 2.0); mannyisdead on Deviantart (CC BY 3.0). Others public domain."
+  "credits": "Images & footage via Wikimedia Commons: Raymond F Sekula Jr et al. (CC BY 2.0); mannyisdead on Deviantart (CC BY 3.0). Others public domain.",
+  "topic": "pop culture",
+  "angle": "misquoted lines"
  },
  {
   "id": "r5-wcf-oxford",
@@ -176,7 +194,9 @@
   "duration_s": 29.0,
   "format": "Which Came First",
   "credits": "Images & footage via Wikimedia Commons: Julian Herzog (Website) (CC BY 4.0). Others public domain.",
-  "voice": "elevenlabs"
+  "voice": "elevenlabs",
+  "topic": "history",
+  "angle": "timeline surprises"
  },
  {
   "id": "r11-lie-nostalgia",
@@ -192,7 +212,9 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r11-lie-nostalgia.jpg",
   "duration_s": 50.7,
   "format": "Spot the Lie",
-  "credits": "Images & footage via Wikimedia Commons: Santeri Viinamäki (CC BY 4.0); Alen Ištoković (CC BY 3.0). Others public domain."
+  "credits": "Images & footage via Wikimedia Commons: Santeri Viinamäki (CC BY 4.0); Alen Ištoković (CC BY 3.0). Others public domain.",
+  "topic": "nostalgia",
+  "angle": "2000s tech"
  },
  {
   "id": "r6-ladder-geo",
@@ -209,7 +231,9 @@
   "duration_s": 49.1,
   "format": "1% vs 99%",
   "credits": "Images & footage via Wikimedia Commons: Gremly Media (CC BY 3.0); Kevin Gill from Los Angeles et al. (CC BY 2.0). Others public domain.",
-  "voice": "elevenlabs"
+  "voice": "elevenlabs",
+  "topic": "geography",
+  "angle": "map myths"
  },
  {
   "id": "r7-lie-history",
@@ -226,7 +250,9 @@
   "duration_s": 43.9,
   "format": "Spot the Lie",
   "credits": "Images & footage via Wikimedia Commons: …trialsanderrors (CC BY 2.0); Cocked hat et al. (CC BY 4.0). Others public domain.",
-  "voice": "elevenlabs"
+  "voice": "elevenlabs",
+  "topic": "history",
+  "angle": "school myths"
  },
  {
   "id": "r14-week-exam",
@@ -242,6 +268,8 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1/r14-week-exam.jpg",
   "duration_s": 55.0,
   "format": "Exam",
-  "credits": "Images & footage via Wikimedia Commons: Till Niermann (CC BY 3.0); Elias Levy (CC BY 2.0); Cocked hat et al. (CC BY 4.0). Others public domain."
+  "credits": "Images & footage via Wikimedia Commons: Till Niermann (CC BY 3.0); Elias Levy (CC BY 2.0); Cocked hat et al. (CC BY 4.0). Others public domain.",
+  "topic": "mixed",
+  "angle": "weekly recap"
  }
 ]
