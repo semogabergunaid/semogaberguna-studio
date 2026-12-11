@@ -15,7 +15,8 @@
   "duration_s": 59.7,
   "format": "Fact/Myth",
   "xpost": {
-   "tiktok": "6b1b7ba8661563a3c283026b"
+   "tiktok": "6b1b7ba8661563a3c283026b",
+   "youtube": "6b1b8188661563a3c2844dc1"
   }
  },
  {
@@ -35,7 +36,8 @@
   "ai_label": true,
   "permalink": "https://www.instagram.com/reel/DgxE1-1w-ow/",
   "xpost": {
-   "tiktok": "6b1b7bb2d26164b7b9e6c887"
+   "tiktok": "6b1b7bb2d26164b7b9e6c887",
+   "youtube": "6b1b818804d05f6a736e405f"
   }
  },
  {
@@ -54,7 +56,11 @@
   "format": "Which Came First",
   "credits": "Images & footage via Wikimedia Commons: Elias Levy (CC BY 2.0); Maja Dumat from Deutschland et al. (CC BY 2.0). Others public domain.",
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dgy5fQZMJYN/"
+  "permalink": "https://www.instagram.com/reel/Dgy5fQZMJYN/",
+  "xpost": {
+   "tiktok": "6b1b8189d26164b7b9e7fb6d",
+   "youtube": "6b1b8189661563a3c2844dc2"
+  }
  },
  {
   "id": "r2-wcf-mammoth",
