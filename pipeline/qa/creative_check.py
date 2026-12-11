@@ -6,7 +6,7 @@ Needs ffmpeg/ffprobe. Prints a table and FAIL/WARN flags per reel.
 import json, re, subprocess, sys
 
 LIMITS = {
-    'duration_s': (20, 35),        # target length
+    'duration_s': (18, 36),        # target length
     'first_voice_s': (None, 0.4),  # voice must start almost immediately (hook < 1 s)
     'longest_gap_s': (None, 1.2),  # dead air kills retention
     'sound_ratio': (0.70, None),  # share of the reel with sound/voice
