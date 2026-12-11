@@ -112,7 +112,11 @@
   "posted_at": "2026-12-12T06:44:54+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg08AstBWYC/"
+  "permalink": "https://www.instagram.com/reel/Dg08AstBWYC/",
+  "xpost": {
+   "tiktok": "6b1c8bcdbc9ba00e3237a42c",
+   "youtube": "6b1c8bcee4127730e12e3c36"
+  }
  },
  {
   "id": "r4-lie-cinema",
