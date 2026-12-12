@@ -1,0 +1,44 @@
+{
+ "updated": "2026-12-12",
+ "reels_scored": 2,
+ "topics": [
+  {
+   "topic": "history",
+   "score": 35.6,
+   "raw": 6.7,
+   "reels": 1
+  },
+  {
+   "topic": "animals",
+   "score": 35.6,
+   "raw": 6.7,
+   "reels": 1
+  }
+ ],
+ "angles": [
+  {
+   "angle": "school myths",
+   "score": 35.6,
+   "raw": 6.7,
+   "reels": 1
+  },
+  {
+   "angle": "animal facts",
+   "score": 35.6,
+   "raw": 6.7,
+   "reels": 1
+  }
+ ],
+ "reels": [
+  {
+   "id": "r8-myth-school",
+   "score": 6.7,
+   "topic": "history"
+  },
+  {
+   "id": "r1-ladder-animals",
+   "score": 6.7,
+   "topic": "animals"
+  }
+ ]
+}

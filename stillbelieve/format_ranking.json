@@ -1,4 +1,15 @@
 {
- "updated": "2026-12-11",
- "ranking": []
+ "updated": "2026-12-12",
+ "ranking": [
+  {
+   "format": "1% vs 99%",
+   "avg_score": 0.1796,
+   "reels": 1
+  },
+  {
+   "format": "Fact/Myth",
+   "avg_score": 0.0689,
+   "reels": 1
+  }
+ ]
 }

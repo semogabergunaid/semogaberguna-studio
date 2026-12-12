@@ -1,3 +1,8 @@
 date,media_id,reel_id,format,hours_since_post,views,reach,avg_watch_ms,duration_s,saves,shares,comments,interactions,followers,score
 2026-12-11,18032286350864423,r1-ladder-animals,1% vs 99%,13.5,5,3,30284,50.1,0,0,0,0,0,
 2026-12-11,18203900386381439,r8-myth-school,Fact/Myth,17.5,23,17,10889,59.7,0,0,0,0,0,
+2026-12-12,18018151613760957,r5-wcf-oxford,Which Came First,1.5,11,2,10093,29.017,0,0,0,0,1,
+2026-12-12,18135215069486533,r2-wcf-mammoth,Which Came First,13.5,65,50,8779,34.7,0,0,0,1,1,
+2026-12-12,18174066907515899,r9-wcf-quickfire,Which Came First,20.5,53,40,10154,70.3,0,0,0,1,1,
+2026-12-12,18032286350864423,r1-ladder-animals,1% vs 99%,37.5,7,3,22500,50.1,0,0,0,1,1,0.1796
+2026-12-12,18203900386381439,r8-myth-school,Fact/Myth,41.5,25,17,10280,59.7,0,0,0,1,1,0.0689
