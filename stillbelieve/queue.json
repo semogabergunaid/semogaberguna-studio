@@ -187,7 +187,11 @@
   "posted_at": "2026-12-13T06:44:46+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg3gyjYTXfR/"
+  "permalink": "https://www.instagram.com/reel/Dg3gyjYTXfR/",
+  "xpost": {
+   "tiktok": "6b1ddd484e5641fbcc8d9abc",
+   "youtube": "6b1ddd485764005428463b88"
+  }
  },
  {
   "id": "r11-lie-nostalgia",
