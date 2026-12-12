@@ -130,9 +130,14 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1b/r4-lie-cinema.jpg",
   "caption": "Movie secrets: two are true, one is a lie. Jurassic Park, Jaws, Lord of the Rings.\n\nComment 1, 2 or 3 before the reveal.\n\nSTILL BELIEVE?",
   "yt_title": "Which movie secret is a lie?",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-11T13:32:00+07:00",
-  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")"
+  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")",
+  "media_id": "18174945697473282",
+  "posted_at": "2026-12-12T11:44:52+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/Dg1eV8lM8ev/"
  },
  {
   "id": "r10a-real-fake-p1",
