@@ -162,7 +162,11 @@
   "posted_at": "2026-12-12T18:45:33+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg2OewGhl1S/"
+  "permalink": "https://www.instagram.com/reel/Dg2OewGhl1S/",
+  "xpost": {
+   "tiktok": "6b1d34a1f30f22d706c25a3a",
+   "youtube": "6b1d34a16424bceeb2137267"
+  }
  },
  {
   "id": "r10b-real-fake-p2",
