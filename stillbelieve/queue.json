@@ -262,7 +262,11 @@
   "posted_at": "2026-12-14T06:44:40+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg6FlDIBd9F/"
+  "permalink": "https://www.instagram.com/reel/Dg6FlDIBd9F/",
+  "xpost": {
+   "tiktok": "6b1f2ebe5f81751efe382923",
+   "youtube": "6b1f2ebfbee0e9daae0e687f"
+  }
  },
  {
   "id": "r6-ladder-geo",
