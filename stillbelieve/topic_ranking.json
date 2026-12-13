@@ -1,44 +1,65 @@
 {
- "updated": "2026-12-12",
- "reels_scored": 2,
+ "updated": "2026-12-13",
+ "reels_scored": 5,
  "topics": [
   {
-   "topic": "history",
-   "score": 35.6,
-   "raw": 6.7,
+   "topic": "animals",
+   "score": 39.3,
+   "raw": 17.8,
    "reels": 1
   },
   {
-   "topic": "animals",
-   "score": 35.6,
-   "raw": 6.7,
-   "reels": 1
+   "topic": "history",
+   "score": 33.8,
+   "raw": 25.8,
+   "reels": 4
   }
  ],
  "angles": [
   {
    "angle": "school myths",
-   "score": 35.6,
-   "raw": 6.7,
+   "score": 39.4,
+   "raw": 18.1,
    "reels": 1
   },
   {
    "angle": "animal facts",
-   "score": 35.6,
-   "raw": 6.7,
+   "score": 39.3,
+   "raw": 17.8,
    "reels": 1
+  },
+  {
+   "angle": "timeline surprises",
+   "score": 37.0,
+   "raw": 28.3,
+   "reels": 3
   }
  ],
  "reels": [
   {
+   "id": "r9-wcf-quickfire",
+   "score": 60.7,
+   "topic": "history"
+  },
+  {
    "id": "r8-myth-school",
-   "score": 6.7,
+   "score": 18.1,
    "topic": "history"
   },
   {
    "id": "r1-ladder-animals",
-   "score": 6.7,
+   "score": 17.8,
    "topic": "animals"
+  },
+  {
+   "id": "r2-wcf-mammoth",
+   "score": 12.5,
+   "topic": "history"
+  },
+  {
+   "id": "r5-wcf-oxford",
+   "score": 11.7,
+   "topic": "history"
   }
  ]
 }

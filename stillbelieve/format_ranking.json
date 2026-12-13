@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "ranking": [
   {
    "format": "1% vs 99%",
    "avg_score": 0.1796,
    "reels": 1
+  },
+  {
+   "format": "Which Came First",
+   "avg_score": 0.1003,
+   "reels": 3
   },
   {
    "format": "Fact/Myth",
