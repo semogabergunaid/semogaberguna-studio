@@ -230,9 +230,14 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1b/r3a-mandela-p1.jpg",
   "caption": "Mandela effect test: does the Monopoly man wear a monocle? What does the queen say in Snow White? Part 1 of 2.\n\nPart 2 drops tomorrow morning.\n\nSTILL BELIEVE?",
   "yt_title": "Does the Monopoly man wear a monocle?",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-11T13:32:00+07:00",
-  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")"
+  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")",
+  "media_id": "17927527701220085",
+  "posted_at": "2026-12-13T18:44:27+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/Dg4zLEiBn3K/"
  },
  {
   "id": "r3b-mandela-p2",
