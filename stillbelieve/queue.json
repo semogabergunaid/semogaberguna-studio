@@ -237,7 +237,11 @@
   "posted_at": "2026-12-13T18:44:27+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg4zLEiBn3K/"
+  "permalink": "https://www.instagram.com/reel/Dg4zLEiBn3K/",
+  "xpost": {
+   "tiktok": "6b1e86072efac0defc12fce6",
+   "youtube": "6b1e860774fb1334094bd46e"
+  }
  },
  {
   "id": "r3b-mandela-p2",
