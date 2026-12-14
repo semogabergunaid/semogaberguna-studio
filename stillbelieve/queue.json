@@ -280,9 +280,10 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1b/r6-ladder-geo.jpg",
   "caption": "Geography quiz: only 1% pass all three levels. Largest ocean, most time zones, Australia vs the Moon.\n\nWhich level got you?\n\nSTILL BELIEVE?",
   "yt_title": "Only 1% pass this geography quiz",
-  "status": "approved",
+  "status": "failed",
   "approved_at": "2026-12-11T13:32:00+07:00",
-  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")"
+  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")",
+  "error": "API returned status 500: {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'AfBpHg8OJQDKA_irXCk_jIY'}"
  },
  {
   "id": "r13a-tf-geo-p1",
