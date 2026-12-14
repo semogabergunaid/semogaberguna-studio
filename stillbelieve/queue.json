@@ -287,7 +287,11 @@
   "posted_at": "2026-12-14T14:32:09+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg67FlWRm0d/"
+  "permalink": "https://www.instagram.com/reel/Dg67FlWRm0d/",
+  "xpost": {
+   "tiktok": "6b1fd79448491a1b49a63253",
+   "youtube": "6b1fd7a191fa284d2f1922ff"
+  }
  },
  {
   "id": "r13a-tf-geo-p1",
@@ -308,7 +312,11 @@
   "posted_at": "2026-12-14T18:45:18+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg7YDmYBobX/"
+  "permalink": "https://www.instagram.com/reel/Dg7YDmYBobX/",
+  "xpost": {
+   "tiktok": "6b1fd79564087945c0fcd3e6",
+   "youtube": "error:youtube daily limit 2 reached"
+  }
  },
  {
   "id": "r13b-tf-geo-p2",
