@@ -1,7 +1,7 @@
 # Still Believe? — @stillbelieve.daily
 
 Faceless English trivia channel on Instagram @stillbelieve.daily, TikTok @stillbelieve.daily and YouTube Shorts @stillbelieve.trivia. IG user id 17841456636079329, posted through Composio (toolkit `instagram`).
-The owner only approves each week's 14 reels in chat. Keep runs short: use the scripts, don't re-derive.
+The owner only approves each week's reels in chat. Keep runs short: use the scripts, don't re-derive.
 
 ## Rules
 - 100% Reels. Week 1: 2 per day (12:00, 19:00 WIB). From week 2: 3 per day (07:00, 12:00, 19:00 WIB) on all three platforms. Weeks run Thu–Wed. Goal: 10k followers total by ~10 Jan 2027.
@@ -13,6 +13,7 @@ The owner only approves each week's 14 reels in chat. Keep runs short: use the s
 - Captions: English, no hashtags, no source/credit lines and no voice credit (owner rule), end with "STILL BELIEVE?". Prefer public-domain/CC0 media so no attribution is needed; store any CC BY credit in the queue item's `credits` field, never in the caption. Loudness -14 LUFS.
 - Every reel has a designed cover JPEG in `covers/wN/`. AI label (`is_ai_generated: true`) always on.
 - Fact-check every claim; drop anything disputed.
+- Learn before you make: read stillbelieve/LEARNINGS.md first, run the post-mortem it describes on every posted reel, and append a dated section with evidence-backed rules. Current rules there override older guidance.
 - Topic intelligence is mandatory: follow stillbelieve/TOPICS.md (audience ranking via bin/topic_rank.py, market demand scan, 50-point topic scorecard ≥ 35, explore/exploit, kill/double-down rules). Every queue item has `topic` and `angle`.
 - Creative review is mandatory: follow stillbelieve/CREATIVE_REVIEW.md (hard gates + 100-point scorecard, < 75 = rework) before sending reels for approval.
 - Publish only queue items with status `approved`. Never set `approved` without the owner's yes in chat.
