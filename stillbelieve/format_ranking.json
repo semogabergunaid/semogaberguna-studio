@@ -1,9 +1,19 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "ranking": [
   {
    "format": "1% vs 99%",
    "avg_score": 0.1796,
+   "reels": 1
+  },
+  {
+   "format": "Real/Fake",
+   "avg_score": 0.1303,
+   "reels": 2
+  },
+  {
+   "format": "Spot the Lie",
+   "avg_score": 0.1086,
    "reels": 1
   },
   {
