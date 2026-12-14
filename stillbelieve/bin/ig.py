@@ -84,6 +84,8 @@ def run_post():
     if not cur or cur.get('id') != due['id']:
         f, _ = px('GET', f'/{UID}', {'fields': 'followers_count'})
         cid, trial, e = create(due, (f or {}).get('followers_count', 0) >= 1000)
+        if not cid and e and ('is_transient' in e and 'True' in e or '"is_transient": true' in e):
+            return out({'action': 'pending', 'note': f'transient error, retry: {e[:120]}'})
         if not cid:
             return out({'action': 'failed', 'patch': {'id': due['id'], 'status': 'failed', 'error': e}, 'missed': missed})
         cur = st['cur'] = {'id': due['id'], 'cid': cid, 'tries': 1}

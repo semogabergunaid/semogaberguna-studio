@@ -41,6 +41,9 @@ if sys.argv[1] == 'next':
         for svc, cid in chans.items():
             if it.get('xpost', {}).get(svc):
                 continue
+            # Buffer/YouTube allows 2 uploads per day: YouTube gets the 12:00 and 19:00 reels only
+            if svc == 'youtube' and slot.hour == 7:
+                continue
             due = slot + dt.timedelta(hours=OFFSET[svc])
             if due < now + dt.timedelta(minutes=10):
                 k += 1
