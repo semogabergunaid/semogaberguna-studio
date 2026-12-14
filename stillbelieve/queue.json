@@ -301,9 +301,14 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1b/r13a-tf-geo-p1.jpg",
   "caption": "True or false: Reno, Nevada is further west than Los Angeles. Your mental map is wrong. Part 1 of 2.\n\nPart 2 drops tomorrow morning.\n\nSTILL BELIEVE?",
   "yt_title": "Is Reno further west than Los Angeles?",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-11T13:32:00+07:00",
-  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")"
+  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")",
+  "media_id": "18125290169057643",
+  "posted_at": "2026-12-14T18:45:18+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/Dg7YDmYBobX/"
  },
  {
   "id": "r13b-tf-geo-p2",
