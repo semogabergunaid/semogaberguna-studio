@@ -4,6 +4,7 @@
       -> prints JSON list of jobs: {id, service, channel_id, video_url, text, yt_title, due_at}
   python3 stillbelieve/bin/xpost.py mark <id> <service> <buffer_post_id|yt:<video_id>|error:...>
   python3 stillbelieve/bin/xpost.py buferr '<json list of Buffer post ids with status error>'   -> marks those as error (Buffer fails at send time)
+  python3 stillbelieve/bin/xpost.py ytlabel <id> true|false ; ytpending   -> AI-label bookkeeping for direct uploads
   python3 stillbelieve/bin/xpost.py ytjobs   -> JSON list (max 1) for the direct YouTube upload (stillbelieve/bin/yt.py):
       the due 07:00 reel (Buffer can't take a 3rd YouTube post per 24 h), else the oldest failed YouTube post of the last 3 days.
 Rules: items with status approved/posted, slot between now-3 days and now+20 min, not yet done for that service.
@@ -99,6 +100,15 @@ elif sys.argv[1] == 'ytjobs':
             job['tries'] = int(yt[12]) if yt.startswith('error:direct') else 0
             backlog.append(job)
     print(json.dumps((due + backlog)[:1], ensure_ascii=False))
+
+elif sys.argv[1] == 'ytlabel':   # ytlabel <id> true|false  (AI label state of a direct YouTube upload)
+    for it in q:
+        if it['id'] == sys.argv[2]:
+            it['yt_ai_label'] = sys.argv[3] == 'true'
+    json.dump(q, open(Q, 'w'), indent=1, ensure_ascii=False)
+
+elif sys.argv[1] == 'ytpending':  # video ids of direct uploads still without the AI label
+    print(json.dumps([it['xpost']['youtube'][3:] for it in q if it.get('yt_ai_label') is False and it.get('xpost', {}).get('youtube', '').startswith('yt:')]))
 
 elif sys.argv[1] == 'mark':
     _, _, iid, svc, val = sys.argv

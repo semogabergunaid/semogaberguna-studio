@@ -29,3 +29,13 @@ Buffer accepts a YouTube post and only fails at send time (`error: The daily pos
 rolling 24 h). After each cross-post run, list the YouTube channel's posts in Buffer (status `error`) and run
 `python3 stillbelieve/bin/xpost.py mark <id> youtube "error:YouTube daily limit (Buffer post failed)"` for each failure, so metrics and
 topic_rank.py don't read a failed upload as 0 views.
+
+## YouTube direct upload (added 15 Dec 2026, owner: "youtube atur aja ... yang penting keposting")
+Buffer takes the 12:00 and 19:00 reels for YouTube. Everything Buffer can't do goes straight to YouTube through the Composio
+YouTube connection (`stillbelieve/bin/yt.py`, runs in the workbench): the 07:00 reel, plus any Buffer YouTube post that failed
+(backlog, last 3 days). One upload per crosspost run (API quota). Flow inside the crosspost run:
+1. Buffer `list_posts` on the YouTube channel with status `error` → `xpost.py buferr '<ids>'`.
+2. `xpost.py ytjobs` → if non-empty, workbench `JOBS=<that>; MODE='upload'` + exec yt.py.
+3. Success → `xpost.py mark <id> youtube yt:<video_id>` and `xpost.py ytlabel <id> <ai_label>`. Failure → `mark <id> youtube error:directN:<reason>` (N = previous tries + 1; gives up after 3).
+4. `xpost.py ytpending` non-empty → workbench `IDS=<that>; MODE='label'` and record the result with ytlabel (the read/update quota on this
+   connection is sometimes exhausted while uploads still work; the label is retried every run).

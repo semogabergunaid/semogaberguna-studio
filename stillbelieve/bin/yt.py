@@ -3,6 +3,7 @@
 # Usage, one cell:  import requests, time; JOBS=<output of `xpost.py ytjobs`>; MODE='upload'
 #                   exec(requests.get('https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/stillbelieve/bin/yt.py', params={'t': int(time.time())}).text)
 #   MODE='stats'; IDS=['videoId', ...]  -> views/likes/comments for directly uploaded Shorts
+#   MODE='label'; IDS=`xpost.py ytpending`  -> retry the AI label on uploads whose label failed
 # Prints exactly one line: RESULT {json}.  Mark each result with: xpost.py mark <id> youtube yt:<video_id>  (or error:directN:<reason>)
 import json, io, contextlib, requests
 
@@ -40,13 +41,21 @@ def upload(job):
     if not vid:
         return {'id': job['id'], 'error': f'no video id: {txt[:140]}'}
     # AI disclosure + not made for kids (owner rule: AI label always on)
-    s, e2 = quiet(proxy_execute, 'PUT', '/videos', 'youtube', query_params={'part': 'status'},
-                  body={'id': vid, 'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': True}})
-    return {'id': job['id'], 'video_id': vid, 'url': f'https://www.youtube.com/shorts/{vid}', 'ai_label': not e2}
+    return {'id': job['id'], 'video_id': vid, 'url': f'https://www.youtube.com/shorts/{vid}', 'ai_label': label(vid)}
+
+
+def label(vid):
+    """AI disclosure (containsSyntheticMedia) + not made for kids. Read quota is often exhausted on this connection: False = retry later."""
+    s, e = quiet(proxy_execute, 'PUT', '/videos', 'youtube', query_params={'part': 'status'},
+                 body={'id': vid, 'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': True}})
+    d = (s or {}).get('data') if isinstance(s, dict) else None
+    return bool(isinstance(d, dict) and d.get('id') == vid and (d.get('status') or {}).get('containsSyntheticMedia') is True and not e)
 
 
 if MODE == 'upload':
     out({'results': [upload(j) for j in JOBS[:1]]})
+elif MODE == 'label':   # IDS = ['videoId', ...] uploaded earlier with ai_label false
+    out({'labels': [{'video_id': v, 'ai_label': label(v)} for v in IDS]})
 elif MODE == 'stats':
     r, e = quiet(run_composio_tool, 'YOUTUBE_GET_VIDEO_DETAILS_BATCH', {'id': IDS, 'parts': ['statistics']})
     rows = []
