@@ -190,8 +190,9 @@
   "permalink": "https://www.instagram.com/reel/Dg3gyjYTXfR/",
   "xpost": {
    "tiktok": "6b1ddd484e5641fbcc8d9abc",
-   "youtube": "error:YouTube daily limit (Buffer post failed)"
-  }
+   "youtube": "yt:WNj57z5qzyQ"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "r11-lie-nostalgia",
@@ -388,7 +389,11 @@
   "posted_at": "2026-12-15T18:45:53+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg986QfTgA7/"
+  "permalink": "https://www.instagram.com/reel/Dg986QfTgA7/",
+  "xpost": {
+   "tiktok": "6b2129376e0af5e59f3cd96a",
+   "youtube": "error:buffer daily limit 1"
+  }
  },
  {
   "id": "r12b-quotes-p2",
