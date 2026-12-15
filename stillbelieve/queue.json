@@ -407,9 +407,14 @@
   "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w1b/r12b-quotes-p2.jpg",
   "caption": "Misquoted lines, part 2: what did Apollo 13 really say to Houston?\n\nDid you get it right?\n\nSTILL BELIEVE?",
   "yt_title": "What did Apollo 13 really say?",
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-11T13:32:00+07:00",
-  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")"
+  "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")",
+  "media_id": "18097964582188558",
+  "posted_at": "2026-12-16T06:46:45+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/Dg_PatBv_L7/"
  },
  {
   "id": "r14a-exam-p1",
