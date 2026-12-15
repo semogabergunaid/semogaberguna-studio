@@ -414,7 +414,12 @@
   "posted_at": "2026-12-16T06:46:45+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg_PatBv_L7/"
+  "permalink": "https://www.instagram.com/reel/Dg_PatBv_L7/",
+  "xpost": {
+   "tiktok": "6b21d1d1fd8f7c921cd82c9c",
+   "youtube": "yt:8hxSYH1j4Vg"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "r14a-exam-p1",
