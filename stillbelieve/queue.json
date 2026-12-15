@@ -361,7 +361,11 @@
   "posted_at": "2026-12-15T11:45:20+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg9Mx_cBZl0/"
+  "permalink": "https://www.instagram.com/reel/Dg9Mx_cBZl0/",
+  "xpost": {
+   "tiktok": "6b20c6c754d6a426ba9cb18c",
+   "youtube": "6b20c6ce08e878e28e72ba35"
+  }
  },
  {
   "id": "r12a-quotes-p1",
