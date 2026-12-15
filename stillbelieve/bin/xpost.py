@@ -2,7 +2,10 @@
 """Cross-post plan for TikTok + YouTube Shorts via Buffer. Run from repo root.
   python3 stillbelieve/bin/xpost.py next '<channels json>'   channels = {"tiktok": "<buffer channel id>", "youtube": "<id>"} (only those present)
       -> prints JSON list of jobs: {id, service, channel_id, video_url, text, yt_title, due_at}
-  python3 stillbelieve/bin/xpost.py mark <id> <service> <buffer_post_id|error:...>
+  python3 stillbelieve/bin/xpost.py mark <id> <service> <buffer_post_id|yt:<video_id>|error:...>
+  python3 stillbelieve/bin/xpost.py buferr '<json list of Buffer post ids with status error>'   -> marks those as error (Buffer fails at send time)
+  python3 stillbelieve/bin/xpost.py ytjobs   -> JSON list (max 1) for the direct YouTube upload (stillbelieve/bin/yt.py):
+      the due 07:00 reel (Buffer can't take a 3rd YouTube post per 24 h), else the oldest failed YouTube post of the last 3 days.
 Rules: items with status approved/posted, slot between now-3 days and now+20 min, not yet done for that service.
 TikTok goes out slot+1h, YouTube slot+2h (or 15/30 min from now when catching up).
 """
@@ -68,9 +71,34 @@ elif sys.argv[1] == 'sent':
     out = []
     for it in q:
         for svc, pid in it.get('xpost', {}).items():
-            if pid and not pid.startswith('error') and dt.datetime.fromisoformat(it['slot']) >= now - dt.timedelta(days=3):
+            if pid and not pid.startswith(('error', 'yt:')) and dt.datetime.fromisoformat(it['slot']) >= now - dt.timedelta(days=3):
                 out.append({'id': it['id'], 'service': svc, 'post_id': pid})
     print(json.dumps(out))
+
+elif sys.argv[1] == 'buferr':
+    bad = set(json.loads(sys.argv[2])); n = 0
+    for it in q:
+        if it.get('xpost', {}).get('youtube') in bad:
+            it['xpost']['youtube'] = 'error:buffer daily limit'; n += 1
+    json.dump(q, open(Q, 'w'), indent=1, ensure_ascii=False)
+    print(f'{n} failed Buffer YouTube posts marked')
+
+elif sys.argv[1] == 'ytjobs':
+    now = dt.datetime.now(WIB); due, backlog = [], []
+    for it in sorted(q, key=lambda i: i['slot']):
+        if it.get('status') not in ('approved', 'posted'):
+            continue
+        slot = dt.datetime.fromisoformat(it['slot'])
+        if not (now - dt.timedelta(days=3) <= slot <= now + dt.timedelta(minutes=20)):
+            continue
+        yt = it.get('xpost', {}).get('youtube')
+        job = {'id': it['id'], 'video_url': it['video_url'], 'yt_title': yt_title(it), 'text': clean(it['caption'])}
+        if not yt and slot.hour == 7:
+            due.append(job)
+        elif yt and yt.startswith('error') and not yt.startswith('error:direct3'):
+            job['tries'] = int(yt[12]) if yt.startswith('error:direct') else 0
+            backlog.append(job)
+    print(json.dumps((due + backlog)[:1], ensure_ascii=False))
 
 elif sys.argv[1] == 'mark':
     _, _, iid, svc, val = sys.argv
