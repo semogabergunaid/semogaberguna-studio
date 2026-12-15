@@ -1,0 +1,103 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-02-ladder-winter",
+ "n_segs": 8,
+ "theme": "silver",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "big": "1%",
+   "l1": "GET LEVEL 3",
+   "l2": "WINTER SCIENCE",
+   "en": "Only one percent get level three.",
+   "media": "w2_earth_orbit.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "EARTH & SUN",
+   "k2": "When are we closest?",
+   "en": "Level one. When is Earth closest to the Sun?",
+   "media": "w2_sun.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "JANUARY",
+   "small": "IN THE MIDDLE OF NORTHERN WINTER",
+   "size": 270,
+   "en": "January. In the middle of northern winter.",
+   "media": "w2_earth_orbit.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "SNOW",
+   "k2": "What colour is it really?",
+   "en": "Level two. What colour is snow, really?",
+   "media": "w2_snowflake1.jpg",
+   "mop": 0.55,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "CLEAR",
+   "small": "ICE CRYSTALS JUST SCATTER LIGHT",
+   "size": 300,
+   "en": "Clear. The ice crystals just scatter the light.",
+   "media": "w2_snowflake.jpg",
+   "mop": 0.45,
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "SUNSET",
+   "k2": "Earliest one: on the shortest day?",
+   "en": "Level three. Is the earliest sunset on the shortest day?",
+   "media": "w2_winter_sunset.jpg",
+   "seg": 5
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "NO",
+   "small": "1–2 WEEKS EARLIER, IN DECEMBER",
+   "size": 330,
+   "en": "No. In the north, it comes one to two weeks earlier.",
+   "media": "w2_winter_sunset.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Type the level that got you. Only one percent get level three.",
+  "media": "w2_earth_orbit.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "ladder"
+}

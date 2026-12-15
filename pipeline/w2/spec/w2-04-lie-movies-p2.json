@@ -1,0 +1,74 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-04-lie-movies-p2",
+ "n_segs": 5,
+ "theme": "gold",
+ "meta": {
+  "case": "MOVIE SECRETS · 2/3",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 2,
+  "was": "“KETCHUP”",
+  "big": "CHOCOLATE",
+  "sm": "Chocolate syrup, on black-and-white film.",
+  "mode": "all",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Part two. One is a lie. Three seconds.",
+   "media": "w2_cinema_1940s.jpg",
+   "seg": 0
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "It's a Wonderful Life flopped in 1946.",
+   "img": "w2_cinema_1940s.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "In the Oz book, Dorothy's shoes were silver.",
+   "img": "w2_oz_cover.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "The blood in Psycho's shower scene was ketchup.",
+   "img": "w2_showerhead.jpg"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number three.",
+   "seg": 1
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "It was chocolate syrup. It read better on black and white film.",
+   "media": "w2_choc_syrup.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The 1946 flop and the silver shoes? Both true.",
+   "media": "w2_oz_cover.jpg",
+   "seg": 3
+  }
+ ],
+ "end": {
+  "en": "Part three tonight. The hardest one. Follow so you don't miss it.",
+  "media": "w2_cinema_1940s.jpg",
+  "seg": 4
+ },
+ "speed": 1.0,
+ "tpl": "lie"
+}

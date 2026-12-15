@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-01-rf-xmas",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "CHRISTMAS EDITION",
+  "hookImg": "w2_santa_red.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_santa_red.jpg",
+   "en": "Real or fake? Christmas edition.",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_letters_santa.jpg",
+   "img": "w2_letters_santa.jpg",
+   "claim": "Santa has his own postal code in Canada.",
+   "en": "Santa has his own postal code in Canada.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. H zero H, zero H zero. Ho ho ho. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_santa_red.jpg",
+   "img": "w2_santa_red.jpg",
+   "claim": "Coca-Cola invented Santa's red suit.",
+   "en": "Coca-Cola invented Santa's red suit.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. Santa wore red decades before Coca-Cola's 1931 ads.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Did the Coca-Cola one get you? Type yes or no.",
+  "media": "w2_santa_red.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

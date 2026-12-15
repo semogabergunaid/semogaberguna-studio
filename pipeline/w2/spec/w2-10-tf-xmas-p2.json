@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-10-tf-xmas-p2",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "CHRISTMAS<br>MYTHS",
+  "hookB": "TRUE OR FALSE? · PART 2/2",
+  "hookImg": "w2_poinsettia.jpg",
+  "timerLabel": "COMMENT TRUE OR FALSE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_poinsettia.jpg",
+   "en": "Christmas myths, part two.",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_spruce.jpg",
+   "img": "w2_spruce.jpg",
+   "claim": "The 12 Days of Christmas end on Christmas Day.",
+   "en": "The twelve days of Christmas end on Christmas Day.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "False. They start on Christmas Day and run into January.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_poinsettia.jpg",
+   "img": "w2_poinsettia.jpg",
+   "claim": "Poinsettias are deadly poisonous.",
+   "en": "Poinsettias are deadly poisonous.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "False. At worst, an upset stomach.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "How many did you still believe? Type zero, one or two.",
+  "media": "w2_poinsettia.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-09-tf-xmas-p1",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "CHRISTMAS<br>MYTHS",
+  "hookB": "TRUE OR FALSE? · PART 1/2",
+  "hookImg": "w2_santa_nast.jpg",
+  "timerLabel": "COMMENT TRUE OR FALSE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_santa_nast.jpg",
+   "en": "Christmas myths. Part one.",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_chirho.jpg",
+   "img": "w2_chirho.jpg",
+   "claim": "“Xmas” was invented to take Christ out of Christmas.",
+   "en": "Xmas was invented to take Christ out of Christmas.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "False. X is the Greek letter chi, for Christ. Xmas is centuries old. But the next one is worse.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_twelfth.jpg",
+   "img": "w2_twelfth.jpg",
+   "claim": "Christmas was once abolished in England.",
+   "en": "Christmas was once abolished in England.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "vgood": true,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "True. Parliament abolished it in 1647. It came back in 1660.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning. Follow so you don't miss it.",
+  "media": "w2_santa_nast.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

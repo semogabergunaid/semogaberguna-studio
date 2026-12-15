@@ -1,0 +1,69 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-12-qf-food-p1",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {
+  "series": "FOOD SECRETS",
+  "hookA": "FOOD<br>LIES",
+  "hookB": "PART 1/2",
+  "hookImg": "w2_purplecarrot.jpg",
+  "subBeats": true
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_purplecarrot.jpg",
+   "en": "Food facts nobody told you. Part one.",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_purplecarrot.jpg",
+   "img": "w2_purplecarrot.jpg",
+   "claim": "Carrots were originally what colour?",
+   "en": "Carrots were originally what colour?",
+   "seg": 1
+  },
+  {
+   "gap": 0.8,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Purple, or yellow. Orange came much later. And the next one is worse.",
+   "big": "PURPLE",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_fortunecookie.jpg",
+   "img": "w2_fortunecookie.jpg",
+   "claim": "Fortune cookies as we know them come from…?",
+   "en": "Fortune cookies, as we know them, come from which country?",
+   "seg": 3
+  },
+  {
+   "gap": 0.8,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "The USA. California, probably via Japanese bakers.",
+   "big": "THE USA",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning: the fruit that's secretly a berry. Follow so you don't miss it.",
+  "media": "w2_purplecarrot.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

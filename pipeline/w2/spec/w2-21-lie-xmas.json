@@ -1,0 +1,74 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-21-lie-xmas",
+ "n_segs": 5,
+ "theme": "gold",
+ "meta": {
+  "case": "CHRISTMAS",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 2,
+  "was": "“AN ORIGINAL”",
+  "big": "1939",
+  "sm": "Created for a department store booklet.",
+  "mode": "all",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "One of these Christmas facts is a lie. Three seconds.",
+   "media": "w2_guitar.jpg",
+   "seg": 0
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "“Silent Night” was first performed with a guitar.",
+   "img": "w2_guitar.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "Boston once fined people for celebrating Christmas.",
+   "img": "w2_vindication.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "Rudolph was one of Santa's original reindeer.",
+   "img": "w2_santa_sleigh.jpg"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number three.",
+   "seg": 1
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "Rudolph was created in 1939, for a department store booklet.",
+   "media": "w2_santa_sleigh.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The guitar and Boston's five shilling fine? Both real.",
+   "media": "w2_oberndorf.jpg",
+   "seg": 3
+  }
+ ],
+ "end": {
+  "en": "Bonus: which came first, Christmas trees or Christmas cards? Comment your answer.",
+  "media": "w2_guitar.jpg",
+  "seg": 4
+ },
+ "speed": 1.0,
+ "tpl": "lie"
+}

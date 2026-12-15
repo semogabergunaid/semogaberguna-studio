@@ -80,6 +80,8 @@ let mediaOpacity = 1;
 export function setMediaOpacity(o) { mediaOpacity = o; }
 // beat punch: short zoom kick at every beat start (and every second of a timer) = a visual beat every 1-3 s
 const BT = B.map(b => b.t0).sort((a, b) => a - b);
+// meta.subBeats: extra zoom kick every 2 s inside long beats (no-timer formats have no per-second timer punches)
+if (S.meta && S.meta.subBeats) { B.forEach(b => { for (let x = b.t0 + 2; x < b.t0 + (b.dur || 0) - .6; x += 2) BT.push(x); }); BT.sort((a, b) => a - b); }
 function punch(t) {
   let last = -99; for (const x of BT) { if (x <= t) last = x; else break; }
   let k = .07 * Math.exp(-(t - last) * 7);

@@ -9,6 +9,7 @@ A reel that fails a gate or scores under 75/100 is reworked, not shipped.
   (18–36 s hard limits, target 20–35 s; voice starts < 0.4 s; no dead air > 1.2 s; ≥ 3 visual beats per 10 s; mean luma ≥ 40; -15.5…-12.5 LUFS). Loudness: use pipeline/w1b/norm.py (gain + limiter, iterates to -14 ±0.4)..
 - Contact sheet: no text outside the safe zone (top 260, bottom 1440, left 72, right 920), no overlap with subtitles, no "SB?" logo.
 - First frame is not black, not a title card: it already shows the question or a striking image.
+- First answer revealed before 8 s and length 20–35 s: `python3 pipeline/wN/timeline.py` (added 2026-12-15; 8/11 week-1 reels lost viewers before a 9–17 s first answer).
 
 ## 2. Scorecard (100 points) — judge from the script + contact sheet + a 1 s/frame strip
 Score each 0–max honestly; write one line of evidence per item.
@@ -17,9 +18,9 @@ Score each 0–max honestly; write one line of evidence per item.
 |---|------|-----|-----------------|
 | 1 | Hook (0–1 s) | 20 | Spoken line + on-screen text create a curiosity gap or bold claim in ≤ 7 words; striking image; no intro, no greeting |
 | 2 | Clarity | 10 | One idea per beat; on-screen text ≤ 8 words per beat; a viewer with sound off still gets it |
-| 3 | Retention structure | 15 | Open loop stated early, difficulty escalates, visual beat every ≤ 3 s, payoff lands in the last third, no filler line |
+| 3 | Retention structure | 15 | Open loop stated early, first answer < 8 s, reveal 1 ends with a tease for the next round, difficulty escalates (level bar), visual beat every ≤ 3 s, no filler line |
 | 4 | Surprise / payoff | 15 | The answer genuinely flips an expectation (would make someone say "no way"); not common knowledge |
-| 5 | Participation | 10 | Visible 4–5 s timer and one specific comment prompt ("comment your score out of 3") |
+| 5 | Participation | 10 | 2–3 s timer with motion (or a deliberate no-timer rapid reveal) and one binary one-tap prompt ("Type A or B", "1, 2 or 3") on screen/caption |
 | 6 | Follow trigger | 10 | Clear reason to follow: series part, tomorrow's answer, or "Part 2" tease (series only) |
 | 7 | Loop ending | 5 | Last line flows back into the first frame so a rewatch feels natural |
 | 8 | Visual quality | 10 | ≥ 50% real photos/footage that match each line; bright enough on a phone; on-brand black/gold/silver |
@@ -46,3 +47,11 @@ List which scorecard items best predicted the winners and which didn't; adjust t
 - 11 remaining reels re-cut into 16 (3/day from Sat): 4-round reels split into Part 1 (19:00) → Part 2 (07:00 next day); all VO Kokoro at 1.1–1.2×; timers 4 s; hooks shortened.
 - Template fixes (in pipeline/films/sb): beat punch-zoom on every beat and every timer second (sb.js), brighter media and lighter shade (sb.css), mandela media brightness .40→.62, rapid background .32→.42, single-round mandela shows "FINAL ROUND".
 - Result: 18.7–36.7 s (was 29–70), visual beats 2.0–4.9/10 s (was 0.5–2.6), luma 35–73 (was 33–54), all -14.3/-14.4 LUFS. Remaining weak spots: wcf versus section is still static (r2: 2.0 beats/10 s) and lie reels ~2.8 — fix those templates in week 2.
+
+## 7. Week 2 template changes (15 Dec 2026, pipeline/w2)
+- Calibration from week 1: retention structure was the best predictor (r6 ladder 45% WT vs 15–34% for all others); the 4–5 s timer that
+  section 2 used to reward was the drop point → participation item rewritten (2–3 s timer or no timer, binary prompt).
+- lie.html `meta.mode='all'` (fast lie: cards at once, spotlight cycles during a 3 s timer, reveal < 8 s). Classic read-each mode kept for reference.
+- wcf.html versus section: alternating plate spotlight every 0.6 s + photo push-in (was 2.0 beats/10 s). WCF paused in week 2, so not yet measured.
+- sb.css end card translucent over the opening image (spec `end.media`, set automatically to the hook image by pipeline/w2/build.py) = visual loop.
+- pipeline/render.py stand-in so reel.py imports in a fresh container; pipeline/w2/timeline.py gate.

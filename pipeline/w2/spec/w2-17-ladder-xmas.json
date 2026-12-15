@@ -1,0 +1,101 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-17-ladder-xmas",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "big": "CAN YOU?",
+   "l1": "PASS LEVEL 3",
+   "l2": "CHRISTMAS TRIVIA",
+   "en": "Can you pass level three?",
+   "media": "w2_trafalgar_tree.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "LONDON'S TREE",
+   "k2": "Which country sends it?",
+   "en": "Level one. Which country sends London a Christmas tree every year?",
+   "media": "w2_trafalgar_tree.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "NORWAY",
+   "small": "EVERY YEAR SINCE 1947",
+   "size": 280,
+   "en": "Norway. Every year since 1947.",
+   "media": "w2_spruce.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "FAKE TREES",
+   "k2": "The first were made of…?",
+   "en": "Level two. The first fake Christmas trees were made of what?",
+   "media": "w2_featherTree.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "FEATHERS",
+   "small": "DYED GOOSE FEATHERS",
+   "size": 260,
+   "en": "Goose feathers. Dyed green.",
+   "media": "w2_featherTree.jpg",
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "IN ORBIT",
+   "k2": "1965: which song was played?",
+   "en": "Level three. In 1965, astronauts played a song in orbit. Which one?",
+   "media": "w2_gemini6.jpg",
+   "seg": 5
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "JINGLE BELLS",
+   "small": "HARMONICA + BELLS · GEMINI 6",
+   "size": 190,
+   "en": "Jingle Bells. On a harmonica and bells.",
+   "media": "w2_gemini6.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Type the level that got you.",
+  "media": "w2_trafalgar_tree.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "ladder"
+}

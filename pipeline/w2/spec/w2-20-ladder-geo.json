@@ -1,0 +1,101 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-20-ladder-geo",
+ "n_segs": 8,
+ "theme": "silver",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "big": "1%",
+   "l1": "PASS LEVEL 3",
+   "l2": "GEOGRAPHY",
+   "en": "Only one percent pass level three.",
+   "media": "w2_meroe.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "PYRAMIDS",
+   "k2": "Which country has the most?",
+   "en": "Level one. Which country has the most pyramids?",
+   "media": "w2_meroe.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "SUDAN",
+   "small": "ABOUT TWICE AS MANY AS EGYPT",
+   "size": 300,
+   "en": "Sudan. About twice as many as Egypt.",
+   "media": "w2_meroe.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "LAKES",
+   "k2": "Which country has the most?",
+   "en": "Level two. Which country has the most lakes?",
+   "media": "w2_lakes_canada.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "CANADA",
+   "small": "OVER 60% OF THE WORLD'S LARGE LAKES",
+   "size": 290,
+   "en": "Canada. Over sixty percent of the world's large lakes.",
+   "media": "w2_lakes_canada.jpg",
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "FURTHER NORTH",
+   "k2": "London or Calgary?",
+   "en": "Level three. Which is further north: London, or Calgary?",
+   "media": "w2_calgary.jpg",
+   "seg": 5
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "LONDON",
+   "small": "51.5°N VS 51.0°N",
+   "size": 290,
+   "en": "London. Further north than Calgary.",
+   "media": "w2_calgary.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Type the level that got you. Only one percent pass level three.",
+  "media": "w2_meroe.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "ladder"
+}

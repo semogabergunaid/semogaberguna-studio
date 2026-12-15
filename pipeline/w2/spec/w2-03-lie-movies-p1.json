@@ -1,0 +1,74 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-03-lie-movies-p1",
+ "n_segs": 5,
+ "theme": "gold",
+ "meta": {
+  "case": "MOVIE SECRETS · 1/3",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 1,
+  "was": "“A REAL 1930s FILM”",
+  "big": "SHOT IN 1990",
+  "sm": "Angels with Filthy Souls was made for Home Alone.",
+  "mode": "all",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Movie secrets, part one. One is a lie. Three seconds.",
+   "media": "w2_tinwoodman.jpg",
+   "seg": 0
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "The first Tin Man was hospitalised by his aluminium make-up.",
+   "img": "w2_tinwoodman.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "Home Alone's old gangster movie is a real 1930s film.",
+   "img": "w2_projector.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "Die Hard is based on a novel.",
+   "img": "w2_skyscraper_night.jpg"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number two.",
+   "seg": 1
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "It was shot just for Home Alone. That film never existed.",
+   "media": "w2_projector.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The make-up and the Die Hard novel? Both real.",
+   "media": "w2_tinwoodman.jpg",
+   "seg": 3
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning: the shower scene secret. Follow so you don't miss it.",
+  "media": "w2_tinwoodman.jpg",
+  "seg": 4
+ },
+ "speed": 1.0,
+ "tpl": "lie"
+}

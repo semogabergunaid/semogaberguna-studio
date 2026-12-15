@@ -1,0 +1,74 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-06-lie-movies-p3",
+ "n_segs": 5,
+ "theme": "gold",
+ "meta": {
+  "case": "MOVIE SECRETS · 3/3",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 2,
+  "was": "“A LION”",
+  "big": "BABY ELEPHANT",
+  "sm": "Mixed with a tiger and an alligator.",
+  "mode": "all",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Final part. One is a lie. Three seconds.",
+   "media": "w2_projector.jpg",
+   "seg": 0
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "The lightsaber hum came from an old film projector.",
+   "img": "w2_projector.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "Back to the Future's time machine was first a fridge.",
+   "img": "w2_fridge.jpg"
+  },
+  {
+   "gap": 0.32,
+   "kind": "s",
+   "s": "Jurassic Park's T. rex roar is a lion.",
+   "img": "w2_trex.jpg"
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number three.",
+   "seg": 1
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "It's a baby elephant, mixed with a tiger and an alligator.",
+   "media": "w2_baby_elephant.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The projector and the fridge? Both real.",
+   "media": "w2_projector.jpg",
+   "seg": 3
+  }
+ ],
+ "end": {
+  "en": "Bonus: which came first, Jaws or Star Wars? Comment your answer.",
+  "media": "w2_projector.jpg",
+  "seg": 4
+ },
+ "speed": 1.0,
+ "tpl": "lie"
+}

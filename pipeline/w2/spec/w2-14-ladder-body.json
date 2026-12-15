@@ -1,0 +1,103 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-14-ladder-body",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "big": "1%",
+   "l1": "PASS LEVEL 3",
+   "l2": "YOUR OWN BODY",
+   "en": "Only one percent pass level three.",
+   "media": "w2_skull_baby.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "TRY THIS",
+   "k2": "Pinch your nose and hum.",
+   "en": "Level one. Pinch your nose and hum. What happens?",
+   "media": "w2_guitar.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "IT STOPS",
+   "small": "THE AIR HAS NOWHERE TO GO",
+   "size": 250,
+   "en": "It stops. The air can't get out.",
+   "media": "w2_guitar.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "NEWBORNS",
+   "k2": "How many bones?",
+   "en": "Level two. How many bones does a newborn have?",
+   "media": "w2_skull_baby.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "~300",
+   "small": "ADULTS HAVE 206",
+   "size": 330,
+   "en": "About three hundred. Adults have two hundred and six.",
+   "media": "w2_skull_baby.jpg",
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "REGROWTH",
+   "k2": "Which organ can regrow?",
+   "en": "Level three. Which organ can grow back after surgery?",
+   "media": "w2_liver.jpg",
+   "mop": 0.4,
+   "seg": 5
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "THE LIVER",
+   "small": "NEARLY FULL SIZE IN WEEKS",
+   "size": 240,
+   "en": "The liver. Nearly full size again in weeks.",
+   "media": "w2_liver.jpg",
+   "mop": 0.4,
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Did you hum? Type yes or no.",
+  "media": "w2_skull_baby.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "ladder"
+}

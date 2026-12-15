@@ -1,0 +1,107 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-16-mf-words-p2",
+ "n_segs": 8,
+ "theme": "silver",
+ "meta": {
+  "series": "MYTH OR FACT?",
+  "hookA": "WORD<br>ORIGINS",
+  "hookB": "MYTH OR FACT? · PART 2/2",
+  "hookImg": "w2_rur.jpg",
+  "subBeats": true
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_rur.jpg",
+   "en": "Word origins, part two. Myth or fact?",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "titanic.jpg",
+   "img": "titanic.jpg",
+   "claim": "SOS stands for “Save Our Souls”.",
+   "en": "S O S stands for, save our souls.",
+   "opts": [
+    "MYTH",
+    "FACT"
+   ],
+   "ans": 0,
+   "verdict": "MYTH",
+   "vgood": false,
+   "seg": 1
+  },
+  {
+   "gap": 0.6,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Myth. It stands for nothing. It's just easy to tap in Morse code.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_rur.jpg",
+   "img": "w2_rur.jpg",
+   "claim": "“Robot” comes from a Czech word for forced labour.",
+   "en": "Robot comes from a Czech word for forced labour.",
+   "opts": [
+    "MYTH",
+    "FACT"
+   ],
+   "ans": 1,
+   "verdict": "FACT",
+   "vgood": true,
+   "seg": 3
+  },
+  {
+   "gap": 0.6,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fact. From a 1920 Czech play.",
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_jester.jpg",
+   "img": "w2_jester.jpg",
+   "claim": "“Nice” once meant “foolish”.",
+   "en": "Nice once meant foolish.",
+   "opts": [
+    "MYTH",
+    "FACT"
+   ],
+   "ans": 1,
+   "verdict": "FACT",
+   "vgood": true,
+   "seg": 5
+  },
+  {
+   "gap": 0.6,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fact. From the Latin for not knowing.",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Type your score out of three. Words you say every day.",
+  "media": "w2_rur.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

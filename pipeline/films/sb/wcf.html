@@ -99,8 +99,14 @@ function frame(t) {
   const win2 = seg(t, ans.t0, ans.t0 + .4);
   $('#pA').style.opacity = pA * plOut; $('#pB').style.opacity = pB * plOut * (M.first === 'A' ? 1 - .6 * win2 : 1);
   if (M.first === 'B') $('#pA').style.opacity = pA * plOut * (1 - .6 * win2);
-  $('#pA').style.transform = `translateY(${(1 - eo(pA)) * 80}px) rotate(${(1 - eo(pA)) * -4}deg) `;
-  $('#pB').style.transform = `translateY(${(1 - eo(pB)) * 80}px) rotate(${(1 - eo(pB)) * 4}deg) `;
+  // motion while the viewer decides: plates trade a spotlight every 0.6 s, photos push in
+  const live = t >= vs.t0 + 1.2 && t < ans.t0, alt = Math.floor((t - vs.t0) / .6) % 2;
+  const sA = live ? (alt ? 1.0 : 1.05) : 1, sB = live ? (alt ? 1.05 : 1.0) : 1;
+  $('#pA').style.transform = `translateY(${(1 - eo(pA)) * 80}px) rotate(${(1 - eo(pA)) * -4}deg) scale(${sA})`;
+  $('#pB').style.transform = `translateY(${(1 - eo(pB)) * 80}px) rotate(${(1 - eo(pB)) * 4}deg) scale(${sB})`;
+  const kz = clampW((t - vs.t0) / 8);
+  $('#pA .ph').style.transform = `scale(${1 + .12 * kz})`; $('#pB .ph').style.transform = `scale(${1 + .12 * kz}) translateX(${-10 * kz}px)`;
+  $('#pA').style.filter = live && !alt ? 'drop-shadow(0 0 18px rgba(240,190,60,.7))' : ''; $('#pB').style.filter = live && alt ? 'drop-shadow(0 0 18px rgba(240,190,60,.7))' : '';
   document.querySelector(M.first === 'A' ? '#pA .rib' : '#pB .rib').style.opacity = win2;
   const pv = seg(t, vs.t0 + 1.0, vs.t0 + 1.4);
   $('#vs').style.opacity = pv * (1 - seg(t, ans.t0, ans.t0 + .3));
@@ -115,5 +121,6 @@ function frame(t) {
   $('#br').style.opacity = pb; $('#br').style.clipPath = `inset(0 0 ${(1 - eo(pb)) * 100}% 0)`;
   $('#brl').style.opacity = seg(t, g2.t0 + .5, g2.t0 + .9);
 }
+const clampW = x => Math.min(1, Math.max(0, x));
 boot(frame);
 </script></body></html>

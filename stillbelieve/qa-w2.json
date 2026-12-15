@@ -1,0 +1,212 @@
+{
+ "w2-01-rf-xmas": {
+  "duration_s": 29.3,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.73,
+  "sound_ratio": 0.95,
+  "cuts_per_10s": 3.8,
+  "mean_luma": 47,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w2-02-ladder-winter": {
+  "duration_s": 33.1,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.52,
+  "sound_ratio": 0.98,
+  "cuts_per_10s": 4.2,
+  "mean_luma": 61,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w2-03-lie-movies-p1": {
+  "duration_s": 22.3,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.64,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.0,
+  "mean_luma": 66,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-04-lie-movies-p2": {
+  "duration_s": 20.8,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.94,
+  "sound_ratio": 0.93,
+  "cuts_per_10s": 4.3,
+  "mean_luma": 74,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-05-rf-animals-timer": {
+  "duration_s": 24.3,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.95,
+  "sound_ratio": 0.94,
+  "cuts_per_10s": 4.5,
+  "mean_luma": 48,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w2-06-lie-movies-p3": {
+  "duration_s": 20.2,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.55,
+  "sound_ratio": 0.92,
+  "cuts_per_10s": 4.0,
+  "mean_luma": 58,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-07-mandela-quotes": {
+  "duration_s": 21.8,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 1.0,
+  "cuts_per_10s": 4.6,
+  "mean_luma": 47,
+  "lufs": -14.5,
+  "flags": []
+ },
+ "w2-08-ladder-tech": {
+  "duration_s": 33.5,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.82,
+  "sound_ratio": 0.92,
+  "cuts_per_10s": 4.5,
+  "mean_luma": 67,
+  "lufs": -14.5,
+  "flags": []
+ },
+ "w2-09-tf-xmas-p1": {
+  "duration_s": 29.7,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.49,
+  "sound_ratio": 0.95,
+  "cuts_per_10s": 3.7,
+  "mean_luma": 42,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w2-10-tf-xmas-p2": {
+  "duration_s": 22.7,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.63,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.9,
+  "mean_luma": 45,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-11-rf-animals-notimer": {
+  "duration_s": 20.5,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.48,
+  "sound_ratio": 0.98,
+  "cuts_per_10s": 4.9,
+  "mean_luma": 48,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w2-12-qf-food-p1": {
+  "duration_s": 25.6,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.92,
+  "sound_ratio": 0.93,
+  "cuts_per_10s": 3.5,
+  "mean_luma": 42,
+  "lufs": -14.2,
+  "flags": []
+ },
+ "w2-13-qf-food-p2": {
+  "duration_s": 20.9,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.68,
+  "sound_ratio": 0.95,
+  "cuts_per_10s": 4.8,
+  "mean_luma": 41,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w2-14-ladder-body": {
+  "duration_s": 31.9,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.61,
+  "sound_ratio": 0.96,
+  "cuts_per_10s": 4.1,
+  "mean_luma": 59,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w2-15-mf-words-p1": {
+  "duration_s": 28.1,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.36,
+  "sound_ratio": 0.99,
+  "cuts_per_10s": 4.3,
+  "mean_luma": 46,
+  "lufs": -14.2,
+  "flags": []
+ },
+ "w2-16-mf-words-p2": {
+  "duration_s": 25.6,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.86,
+  "sound_ratio": 0.93,
+  "cuts_per_10s": 4.3,
+  "mean_luma": 51,
+  "lufs": -14.2,
+  "flags": []
+ },
+ "w2-17-ladder-xmas": {
+  "duration_s": 33.9,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.48,
+  "sound_ratio": 0.99,
+  "cuts_per_10s": 4.4,
+  "mean_luma": 74,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-18-rf-xmasworld-p1": {
+  "duration_s": 27.2,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.5,
+  "sound_ratio": 0.96,
+  "cuts_per_10s": 3.7,
+  "mean_luma": 42,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-19-rf-xmasworld-p2": {
+  "duration_s": 28.0,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.6,
+  "sound_ratio": 0.95,
+  "cuts_per_10s": 3.9,
+  "mean_luma": 44,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-20-ladder-geo": {
+  "duration_s": 34.0,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.94,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.7,
+  "mean_luma": 65,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w2-21-lie-xmas": {
+  "duration_s": 23.5,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.71,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 3.8,
+  "mean_luma": 58,
+  "lufs": -14.4,
+  "flags": []
+ }
+}

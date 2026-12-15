@@ -1,0 +1,101 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-08-ladder-tech",
+ "n_segs": 8,
+ "theme": "silver",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "big": "CAN YOU?",
+   "l1": "PASS LEVEL 3",
+   "l2": "TECH ORIGINS",
+   "en": "Can you pass level three?",
+   "media": "w2_stanford.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "GOOGLE",
+   "k2": "What was its first name?",
+   "en": "Level one. What was Google first called?",
+   "media": "w2_stanford.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "BACKRUB",
+   "small": "A 1996 STANFORD PROJECT",
+   "size": 260,
+   "en": "BackRub. Seriously.",
+   "media": "w2_stanford.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "BLUETOOTH",
+   "k2": "Named after who?",
+   "en": "Level two. Bluetooth is named after who?",
+   "media": "w2_jelling.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "A VIKING KING",
+   "small": "HARALD BLUETOOTH · LOGO = HIS RUNES",
+   "size": 200,
+   "en": "A Viking king, Harald Bluetooth. The logo is his initials in runes.",
+   "media": "w2_jelling.jpg",
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "FIRST TEXT",
+   "k2": "What did it say?",
+   "en": "Level three. What did the first text message ever say?",
+   "media": "oldphone.jpg",
+   "seg": 5
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "MERRY CHRISTMAS",
+   "small": "3 DECEMBER 1992",
+   "size": 170,
+   "en": "Merry Christmas. Sent in December 1992.",
+   "media": "oldphone.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Type the level that got you. Can you pass level three?",
+  "media": "w2_stanford.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "ladder"
+}

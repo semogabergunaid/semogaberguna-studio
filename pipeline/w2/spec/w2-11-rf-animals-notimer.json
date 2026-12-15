@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-11-rf-animals-notimer",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "ANIMAL EDITION",
+  "hookImg": "w2_elephant.jpg",
+  "subBeats": true
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_elephant.jpg",
+   "en": "Real or fake? Animal edition. No timer, so be quick.",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_elephant.jpg",
+   "img": "w2_elephant.jpg",
+   "claim": "Elephants can jump.",
+   "en": "Elephants can jump.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 1
+  },
+  {
+   "gap": 0.7,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. Adult elephants can't jump. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_polarbear2.jpg",
+   "img": "w2_polarbear2.jpg",
+   "claim": "Polar bears have black skin.",
+   "en": "Polar bears have black skin.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 3
+  },
+  {
+   "gap": 0.7,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. Black skin, hidden under thick fur.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Did the polar bear get you? Type yes or no.",
+  "media": "w2_elephant.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

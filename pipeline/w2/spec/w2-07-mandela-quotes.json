@@ -1,0 +1,73 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-07-mandela-quotes",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "a": "YOU QUOTED|THESE WRONG",
+   "b": "> BE HONEST.",
+   "en": "You've been quoting these wrong.",
+   "media": "w2_baseball.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "FIELD OF DREAMS: \"IF YOU BUILD IT...\"",
+   "opts": [
+    "\"...THEY WILL COME\"",
+    "\"...HE WILL COME\""
+   ],
+   "ans": 1,
+   "note": "!! IT WAS ALWAYS \"HE\"",
+   "en": "Field of Dreams. If you build it... they will come, or he will come?",
+   "media": "w2_baseball.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "He will come. Never they.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "DOES LECTER SAY \"HELLO, CLARICE\"?",
+   "opts": [
+    "YES, HE SAYS IT",
+    "NEVER SAYS IT"
+   ],
+   "ans": 1,
+   "note": "!! NEVER SAID",
+   "en": "Does Hannibal Lecter ever say, hello, Clarice?",
+   "media": "w2_moth.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Never. Not once in the film.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Which one got you? Type A or B. You've been quoting these wrong.",
+  "media": "w2_baseball.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "mandela"
+}

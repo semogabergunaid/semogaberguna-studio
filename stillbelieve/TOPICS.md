@@ -17,6 +17,9 @@ Each week, before planning:
   top results and their views (Composio YouTube search tools; use COMPOSIO_SEARCH_TOOLS to find the slug).
 - Web search for what is trending or seasonal this week (holidays, anniversaries, big news that has a safe trivia angle).
 Write the findings in `stillbelieve/reports/week-N.md` as a "Demand" table: topic · evidence · strength (high/med/low).
+- If the YouTube Data API answers 403 quotaExceeded (happened 15 Dec), fall back to web search + our own YouTube results and say so in the report.
+- topic_rank.py caveat (15 Dec): YouTube contributes views only, and a failed Buffer upload counts as 0 views — check `xpost.youtube`
+  for `error:` before reading a low YouTube score as a weak topic.
 
 ## 3. Topic scorecard (before writing a script) — 50 points, need ≥ 35
 | Item | Max | Full marks when |
@@ -41,3 +44,4 @@ Until there are ≥ 3 reels per topic, lean on section 2 + the scorecard.
 - Breakout: if any reel is clearly outperforming (≥ 5× the account's median views within 48 h), say so in the daily report so the
   next production can follow up fast.
 - Every weekly report states: which topics were killed, which were doubled down, and why (with numbers).
+- 15 Dec: doubled down on movie secrets (r4 986 YouTube = 5.6× median → 3-part series); deprioritised Which Came First / old-history timelines (IG 61–121, below median) for week 2.

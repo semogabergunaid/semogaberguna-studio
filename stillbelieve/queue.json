@@ -115,7 +115,7 @@
   "permalink": "https://www.instagram.com/reel/Dg08AstBWYC/",
   "xpost": {
    "tiktok": "6b1c8bcdbc9ba00e3237a42c",
-   "youtube": "6b1c8bcee4127730e12e3c36"
+   "youtube": "error:YouTube daily limit (Buffer post failed)"
   }
  },
  {
@@ -190,7 +190,7 @@
   "permalink": "https://www.instagram.com/reel/Dg3gyjYTXfR/",
   "xpost": {
    "tiktok": "6b1ddd484e5641fbcc8d9abc",
-   "youtube": "6b1ddd485764005428463b88"
+   "youtube": "error:YouTube daily limit (Buffer post failed)"
   }
  },
  {
@@ -215,7 +215,7 @@
   "permalink": "https://www.instagram.com/reel/Dg4DIEGQoS9/",
   "xpost": {
    "tiktok": "6b1e238fcc218f1d978402f7",
-   "youtube": "6b1e2390576400542857709c"
+   "youtube": "error:YouTube daily limit (Buffer post failed)"
   }
  },
  {
@@ -290,7 +290,7 @@
   "permalink": "https://www.instagram.com/reel/Dg67FlWRm0d/",
   "xpost": {
    "tiktok": "6b1fd79448491a1b49a63253",
-   "youtube": "6b1fd7a191fa284d2f1922ff"
+   "youtube": "error:YouTube daily limit (Buffer post failed)"
   }
  },
  {
@@ -421,5 +421,425 @@
   "status": "approved",
   "approved_at": "2026-12-11T13:32:00+07:00",
   "note": "re-produced to week-2 standards; owner pre-approved (\"aku terima jadi\")"
+ },
+ {
+  "id": "w2-01-rf-xmas",
+  "title": "Real or Fake: Christmas edition",
+  "format": "Real/Fake",
+  "topic": "seasonal",
+  "angle": "christmas myths",
+  "slot": "2026-12-17T07:00:00+07:00",
+  "duration_s": 29.3,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-01-rf-xmas.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-01-rf-xmas.jpg",
+  "caption": "Christmas real or fake: does Santa really have his own postal code? And did Coca-Cola invent his red suit?\n\nType YES if the Coca-Cola one got you.\n\nSTILL BELIEVE?",
+  "yt_title": "Did Coca-Cola really invent Santa's red suit?",
+  "topic_score": 45,
+  "score": 84,
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-02-ladder-winter",
+  "title": "Winter science: only 1% get level 3",
+  "format": "1% vs 99%",
+  "topic": "science",
+  "angle": "seasonal science",
+  "slot": "2026-12-17T12:00:00+07:00",
+  "duration_s": 33.1,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-02-ladder-winter.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-02-ladder-winter.jpg",
+  "caption": "Winter science quiz: when is Earth closest to the Sun? Level three is the one nobody gets.\n\nType 1, 2 or 3: the level that got you.\n\nSTILL BELIEVE?",
+  "yt_title": "When is Earth actually closest to the Sun?",
+  "topic_score": 45,
+  "score": 88,
+  "ab_test": "AB2-A ladder hook: number claim (\"Only 1%\")",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-03-lie-movies-p1",
+  "title": "Movie secrets: spot the lie, part 1",
+  "format": "Spot the Lie",
+  "topic": "pop culture",
+  "angle": "movie secrets",
+  "slot": "2026-12-17T19:00:00+07:00",
+  "duration_s": 22.3,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-03-lie-movies-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-03-lie-movies-p1.jpg",
+  "caption": "Christmas movie secrets, part 1: Home Alone, Die Hard and The Wizard of Oz. Two are true, one is a lie.\n\nComment 1, 2 or 3 before the reveal. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Is the Home Alone gangster movie real?",
+  "topic_score": 46,
+  "score": 86,
+  "ab_test": "fast lie (all cards at once, reveal < 8 s)",
+  "series": "movie secrets 1/3",
+  "credits": [
+   "US BANK Tower (20238529858).jpg — Prayitno / Thank you for (12 millions +) view from Los Angeles, USA — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:US_BANK_Tower_(20238529858).jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-04-lie-movies-p2",
+  "title": "Movie secrets: spot the lie, part 2",
+  "format": "Spot the Lie",
+  "topic": "pop culture",
+  "angle": "movie secrets",
+  "slot": "2026-12-18T07:00:00+07:00",
+  "duration_s": 20.8,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-04-lie-movies-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-04-lie-movies-p2.jpg",
+  "caption": "Movie secrets, part 2: Psycho, The Wizard of Oz and It's a Wonderful Life. One of these is a lie.\n\nComment 1, 2 or 3. Part 3 tonight.\n\nSTILL BELIEVE?",
+  "yt_title": "Was Psycho's shower scene blood really ketchup?",
+  "topic_score": 43,
+  "score": 84,
+  "ab_test": "fast lie (all cards at once, reveal < 8 s)",
+  "series": "movie secrets 2/3",
+  "credits": [
+   "Sprinkles, chocolate syrup and whipped cream on icecream.JPG — Albin Olsson — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Sprinkles,_chocolate_syrup_and_whipped_cream_on_icecream.JPG",
+   "High speed shower filtered.jpg — JovanCormac — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:High_speed_shower_filtered.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-05-rf-animals-timer",
+  "title": "Real or Fake: animal edition",
+  "format": "Real/Fake",
+  "topic": "animals",
+  "angle": "animal facts",
+  "slot": "2026-12-18T12:00:00+07:00",
+  "duration_s": 24.3,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-05-rf-animals-timer.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-05-rf-animals-timer.jpg",
+  "caption": "Animal real or fake: do reindeer eyes really change colour in winter? Can owls move their eyes?\n\nType YES if the owl got you.\n\nSTILL BELIEVE?",
+  "yt_title": "Do reindeer eyes really turn blue in winter?",
+  "topic_score": 45,
+  "score": 83,
+  "ab_test": "AB1-A Real/Fake WITH 3 s timer",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-06-lie-movies-p3",
+  "title": "Movie secrets: spot the lie, part 3",
+  "format": "Spot the Lie",
+  "topic": "pop culture",
+  "angle": "movie secrets",
+  "slot": "2026-12-18T19:00:00+07:00",
+  "duration_s": 20.2,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-06-lie-movies-p3.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-06-lie-movies-p3.jpg",
+  "caption": "Movie secrets, final part: Star Wars, Back to the Future and Jurassic Park. One is a lie.\n\nBonus: which came first, Jaws or Star Wars? Comment your answer.\n\nSTILL BELIEVE?",
+  "yt_title": "Is the Jurassic Park T. rex roar really a lion?",
+  "topic_score": 46,
+  "score": 85,
+  "ab_test": "fast lie (all cards at once, reveal < 8 s)",
+  "series": "movie secrets 3/3",
+  "credits": [
+   "Playing Elephants (228412427).jpeg — Faldrian — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Playing_Elephants_(228412427).jpeg",
+   "Ohio History Center 99.jpg — Sam Howzit — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Ohio_History_Center_99.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-07-mandela-quotes",
+  "title": "Movie quotes you get wrong",
+  "format": "Mandela Effect",
+  "topic": "pop culture",
+  "angle": "misquotes",
+  "slot": "2026-12-19T07:00:00+07:00",
+  "duration_s": 21.8,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-07-mandela-quotes.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-07-mandela-quotes.jpg",
+  "caption": "Movie quotes everyone gets wrong: Field of Dreams and The Silence of the Lambs. Be honest.\n\nType A or B: which one got you?\n\nSTILL BELIEVE?",
+  "yt_title": "Does Hannibal Lecter ever say \"Hello, Clarice\"?",
+  "topic_score": 42,
+  "score": 81,
+  "credits": [
+   "Diamond Park baseball field, Edmonton.jpg — TheCatalyst31 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Diamond_Park_baseball_field,_Edmonton.jpg",
+   "Death's Head Hawkmoth. Acherontia atropos - Flickr - gailhampshire.jpg — gailhampshire from Cradley, Malvern, U.K — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Death%27s_Head_Hawkmoth._Acherontia_atropos_-_Flickr_-_gailhampshire.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-08-ladder-tech",
+  "title": "Tech origins: can you pass level 3?",
+  "format": "1% vs 99%",
+  "topic": "nostalgia",
+  "angle": "tech origins",
+  "slot": "2026-12-19T12:00:00+07:00",
+  "duration_s": 33.5,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-08-ladder-tech.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-08-ladder-tech.jpg",
+  "caption": "Tech origins quiz: Google's first name, where Bluetooth got its name, and what the first text message said.\n\nType 1, 2 or 3: the level that got you.\n\nSTILL BELIEVE?",
+  "yt_title": "What did the first text message ever say?",
+  "topic_score": 43,
+  "score": 85,
+  "ab_test": "AB2-B ladder hook: challenge question (\"Can you?\")",
+  "credits": [
+   "Nokia 1630.jpg — Santeri Viinamäki — CC BY — https://commons.wikimedia.org/wiki/File:Nokia_1630.jpg",
+   "Stanford University - Main Quad 12.JPG — Pere Joan — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Stanford_University_-_Main_Quad_12.JPG"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-09-tf-xmas-p1",
+  "title": "Christmas myths: true or false, part 1",
+  "format": "True/False",
+  "topic": "seasonal",
+  "angle": "christmas myths",
+  "slot": "2026-12-19T19:00:00+07:00",
+  "duration_s": 29.7,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-09-tf-xmas-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-09-tf-xmas-p1.jpg",
+  "caption": "Christmas myths, part 1: is Xmas a modern way to remove Christ? Was Christmas really banned in England?\n\nType TRUE or FALSE before the reveal. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Was Xmas invented to take Christ out of Christmas?",
+  "topic_score": 45,
+  "score": 87,
+  "series": "christmas myths 1/2",
+  "credits": [
+   "ChiRho Dariusz Klejnowski-Różycki Mozaika Ponurzyca 2016.jpg — Dariusz Klejnowski-Różycki — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:ChiRho_Dariusz_Klejnowski-R%C3%B3%C5%BCycki_Mozaika_Ponurzyca_2016.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-10-tf-xmas-p2",
+  "title": "Christmas myths: true or false, part 2",
+  "format": "True/False",
+  "topic": "seasonal",
+  "angle": "christmas myths",
+  "slot": "2026-12-20T07:00:00+07:00",
+  "duration_s": 22.7,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-10-tf-xmas-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-10-tf-xmas-p2.jpg",
+  "caption": "Christmas myths, part 2: when do the twelve days of Christmas really happen? Are poinsettias deadly?\n\nType 0, 1 or 2: how many did you still believe?\n\nSTILL BELIEVE?",
+  "yt_title": "Do the 12 days of Christmas end on Christmas Day?",
+  "topic_score": 42,
+  "score": 80,
+  "series": "christmas myths 2/2",
+  "credits": [
+   "Norway spruce (Picea abies), near Gehlberg, Thuringian Forest, Germany, March 21st 2018 04.jpg — KaiKemmann — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Norway_spruce_(Picea_abies),_near_Gehlberg,_Thuringian_Forest,_Germany,_March_21st_2018_04.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-11-rf-animals-notimer",
+  "title": "Real or Fake: animal edition 2",
+  "format": "Real/Fake",
+  "topic": "animals",
+  "angle": "animal facts",
+  "slot": "2026-12-20T12:00:00+07:00",
+  "duration_s": 20.5,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-11-rf-animals-notimer.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-11-rf-animals-notimer.jpg",
+  "caption": "Animal real or fake: can elephants jump? What colour is a polar bear's skin?\n\nType YES if the polar bear got you.\n\nSTILL BELIEVE?",
+  "yt_title": "Can elephants jump? And what colour is polar bear skin?",
+  "topic_score": 44,
+  "score": 80,
+  "ab_test": "AB1-B Real/Fake WITHOUT timer (instant reveal)",
+  "credits": [
+   "Loxodonta africana South Luangwa National Park (1).jpg — Geoff Gallice — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Loxodonta_africana_South_Luangwa_National_Park_(1).jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-12-qf-food-p1",
+  "title": "Food lies, part 1",
+  "format": "Quick-fire",
+  "topic": "food",
+  "angle": "food origins",
+  "slot": "2026-12-20T19:00:00+07:00",
+  "duration_s": 25.6,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-12-qf-food-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-12-qf-food-p1.jpg",
+  "caption": "Food lies, part 1: what colour were carrots originally? Where do fortune cookies really come from?\n\nComment your answer before the reveal. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "What colour were carrots originally?",
+  "topic_score": 43,
+  "score": 82,
+  "series": "food lies 1/2",
+  "credits": [
+   "My first homemade fortune cookie! by @nguyenist (12930905805).jpg — Antonio Zugaldia from Washington, D.C., United States — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:My_first_homemade_fortune_cookie!_by_@nguyenist_(12930905805).jpg",
+   "I was hoping these carrots would be purple on the inside, too. (43529472475).jpg — Rob Swystun from Winnipeg, Canada — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:I_was_hoping_these_carrots_would_be_purple_on_the_inside,_too._(43529472475).jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-13-qf-food-p2",
+  "title": "Food lies, part 2",
+  "format": "Quick-fire",
+  "topic": "food",
+  "angle": "food origins",
+  "slot": "2026-12-21T07:00:00+07:00",
+  "duration_s": 20.9,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-13-qf-food-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-13-qf-food-p2.jpg",
+  "caption": "Food lies, part 2: what were tomato pills sold as in the 1830s? And which is the real berry, banana or strawberry?\n\nType 1 or 2: which one got you?\n\nSTILL BELIEVE?",
+  "yt_title": "Is a banana a berry?",
+  "topic_score": 45,
+  "score": 80,
+  "series": "food lies 2/2",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-14-ladder-body",
+  "title": "Your body: only 1% pass level 3",
+  "format": "1% vs 99%",
+  "topic": "human body",
+  "angle": "try-this body facts",
+  "slot": "2026-12-21T12:00:00+07:00",
+  "duration_s": 31.9,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-14-ladder-body.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-14-ladder-body.jpg",
+  "caption": "Human body quiz: pinch your nose and hum. Then try level two and three. Only 1% pass all three.\n\nDid you hum? Type YES or NO.\n\nSTILL BELIEVE?",
+  "yt_title": "Can you hum with your nose pinched?",
+  "topic_score": 44,
+  "score": 83,
+  "ab_test": "AB2-A ladder hook: number claim (\"Only 1%\")",
+  "credits": [
+   "Old Gypsy Acoustic Guitar (29996137647).jpg — Dejan Krsmanovic — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Old_Gypsy_Acoustic_Guitar_(29996137647).jpg",
+   "Liver Lobule (NIH BioArt 565).png — NIH NIAID — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Liver_Lobule_(NIH_BioArt_565).png",
+   "Newborn infant, Newborn baby girl, Moscow, Russia.jpg — Vyacheslav Argenberg — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Newborn_infant,_Newborn_baby_girl,_Moscow,_Russia.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-15-mf-words-p1",
+  "title": "Word origins: myth or fact, part 1",
+  "format": "Myth/Fact",
+  "topic": "language",
+  "angle": "word origins",
+  "slot": "2026-12-21T19:00:00+07:00",
+  "duration_s": 28.1,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-15-mf-words-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-15-mf-words-p1.jpg",
+  "caption": "Word origins, part 1: where does goodbye come from? What does OK really stand for? Does the dot on an i have a name?\n\nType MYTH or FACT. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Does the dot over an i have a name?",
+  "topic_score": 40,
+  "score": 80,
+  "ab_test": "no-timer myth/fact (wild card)",
+  "series": "word origins 1/2",
+  "credits": [
+   "Metal movable type.jpg — Willi Heidelbach — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-16-mf-words-p2",
+  "title": "Word origins: myth or fact, part 2",
+  "format": "Myth/Fact",
+  "topic": "language",
+  "angle": "word origins",
+  "slot": "2026-12-22T07:00:00+07:00",
+  "duration_s": 25.6,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-16-mf-words-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-16-mf-words-p2.jpg",
+  "caption": "Word origins, part 2: does SOS stand for Save Our Souls? Where does robot come from? What did nice used to mean?\n\nType your score out of 3.\n\nSTILL BELIEVE?",
+  "yt_title": "Does SOS really stand for Save Our Souls?",
+  "topic_score": 42,
+  "score": 80,
+  "series": "word origins 2/2",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-17-ladder-xmas",
+  "title": "Christmas trivia: can you pass level 3?",
+  "format": "1% vs 99%",
+  "topic": "seasonal",
+  "angle": "christmas history",
+  "slot": "2026-12-22T12:00:00+07:00",
+  "duration_s": 33.9,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-17-ladder-xmas.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-17-ladder-xmas.jpg",
+  "caption": "Christmas trivia: London's giant tree, the first fake Christmas trees, and the song astronauts played in orbit in 1965.\n\nType 1, 2 or 3: the level that got you.\n\nSTILL BELIEVE?",
+  "yt_title": "Which song did astronauts play in space in 1965?",
+  "topic_score": 43,
+  "score": 85,
+  "ab_test": "AB2-B ladder hook: challenge question (\"Can you?\")",
+  "credits": [
+   "Replica feather Christmas tree.jpg — a2gemma, flickr — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Replica_feather_Christmas_tree.jpg",
+   "Norway spruce (Picea abies), near Gehlberg, Thuringian Forest, Germany, March 21st 2018 04.jpg — KaiKemmann — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Norway_spruce_(Picea_abies),_near_Gehlberg,_Thuringian_Forest,_Germany,_March_21st_2018_04.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-18-rf-xmasworld-p1",
+  "title": "Christmas around the world, part 1",
+  "format": "Real/Fake",
+  "topic": "seasonal",
+  "angle": "christmas around the world",
+  "slot": "2026-12-22T19:00:00+07:00",
+  "duration_s": 27.2,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-18-rf-xmasworld-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-18-rf-xmasworld-p1.jpg",
+  "caption": "Christmas around the world, part 1: do millions of families in Japan really eat KFC for Christmas? Is Christmas Day a holiday there?\n\nComment REAL or FAKE. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Do millions in Japan really eat KFC for Christmas?",
+  "topic_score": 44,
+  "score": 87,
+  "series": "christmas world 1/2",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-19-rf-xmasworld-p2",
+  "title": "Christmas around the world, part 2",
+  "format": "Real/Fake",
+  "topic": "seasonal",
+  "angle": "christmas around the world",
+  "slot": "2026-12-23T07:00:00+07:00",
+  "duration_s": 28.0,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-19-rf-xmasworld-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-19-rf-xmasworld-p2.jpg",
+  "caption": "Christmas real or fake, part 2: was tinsel really made of silver? Do male reindeer keep their antlers all winter?\n\nType 1 or 2: which one got you?\n\nSTILL BELIEVE?",
+  "yt_title": "Do male reindeer keep their antlers at Christmas?",
+  "topic_score": 43,
+  "score": 81,
+  "series": "christmas world 2/2",
+  "credits": [
+   "String of tinsel on Christmas tree.jpg — Jennifer C. — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:String_of_tinsel_on_Christmas_tree.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-20-ladder-geo",
+  "title": "Geography: only 1% pass level 3",
+  "format": "1% vs 99%",
+  "topic": "geography",
+  "angle": "mental map",
+  "slot": "2026-12-23T12:00:00+07:00",
+  "duration_s": 34.0,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-20-ladder-geo.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-20-ladder-geo.jpg",
+  "caption": "Geography quiz: which country has the most pyramids? The most lakes? And is London or Calgary further north?\n\nType 1, 2 or 3: the level that got you.\n\nSTILL BELIEVE?",
+  "yt_title": "Which country has the most pyramids on Earth?",
+  "topic_score": 45,
+  "score": 88,
+  "ab_test": "AB2-A ladder hook: number claim (\"Only 1%\")",
+  "credits": [
+   "Lake Wilcox aerial view 2024.jpg — Canmenwalker — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Lake_Wilcox_aerial_view_2024.jpg",
+   "Pyramids at Meroe - Sudan.jpg — Dbxsoul — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Pyramids_at_Meroe_-_Sudan.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w2-21-lie-xmas",
+  "title": "Christmas: spot the lie",
+  "format": "Spot the Lie",
+  "topic": "seasonal",
+  "angle": "christmas history",
+  "slot": "2026-12-23T19:00:00+07:00",
+  "duration_s": 23.5,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w2/w2-21-lie-xmas.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w2/w2-21-lie-xmas.jpg",
+  "caption": "Christmas spot the lie: Silent Night, Boston's Christmas ban and Rudolph. Two are true, one is a lie.\n\nBonus: which came first, Christmas trees or Christmas cards? Comment your answer.\n\nSTILL BELIEVE?",
+  "yt_title": "Was Rudolph one of Santa's original reindeer?",
+  "topic_score": 47,
+  "score": 84,
+  "ab_test": "fast lie (all cards at once, reveal < 8 s)",
+  "credits": [
+   "Old Gypsy Acoustic Guitar (29996137647).jpg — Dejan Krsmanovic — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Old_Gypsy_Acoustic_Guitar_(29996137647).jpg",
+   "Stille-Nacht-Kapelle Oberndorf bei Salzburg.JPG — High Contrast — CC BY 3.0 de — https://commons.wikimedia.org/wiki/File:Stille-Nacht-Kapelle_Oberndorf_bei_Salzburg.JPG"
+  ],
+  "status": "awaiting_approval"
  }
 ]

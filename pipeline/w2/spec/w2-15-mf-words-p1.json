@@ -1,0 +1,107 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-15-mf-words-p1",
+ "n_segs": 8,
+ "theme": "silver",
+ "meta": {
+  "series": "MYTH OR FACT?",
+  "hookA": "WORD<br>ORIGINS",
+  "hookB": "MYTH OR FACT? · PART 1/2",
+  "hookImg": "w2_letterpress.jpg",
+  "subBeats": true
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_letterpress.jpg",
+   "en": "Words you say every day. Myth or fact? Part one.",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_vindication.jpg",
+   "img": "w2_vindication.jpg",
+   "claim": "“Goodbye” comes from “God be with ye”.",
+   "en": "Goodbye comes from, God be with ye.",
+   "opts": [
+    "MYTH",
+    "FACT"
+   ],
+   "ans": 1,
+   "verdict": "FACT",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 0.6,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fact. It got squashed over the centuries.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_letterpress.jpg",
+   "img": "w2_letterpress.jpg",
+   "claim": "“OK” began as a joke: “oll korrect”.",
+   "en": "OK began as a joke spelling: oll korrect.",
+   "opts": [
+    "MYTH",
+    "FACT"
+   ],
+   "ans": 1,
+   "verdict": "FACT",
+   "vgood": true,
+   "seg": 3
+  },
+  {
+   "gap": 0.6,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fact. A Boston newspaper joke from 1839. But the next one fools everyone.",
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_letterpress.jpg",
+   "img": "w2_letterpress.jpg",
+   "claim": "The dot over an “i” has no name.",
+   "en": "The dot over an i has no name.",
+   "opts": [
+    "MYTH",
+    "FACT"
+   ],
+   "ans": 0,
+   "verdict": "MYTH",
+   "vgood": false,
+   "seg": 5
+  },
+  {
+   "gap": 0.6,
+   "kind": "pause"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Myth. It's called a tittle.",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning. Follow so you don't miss it.",
+  "media": "w2_letterpress.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

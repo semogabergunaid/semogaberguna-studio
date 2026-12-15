@@ -23,3 +23,9 @@ Only items with status `approved` may be published. Items are approved by the ow
 ## Weekly
 - Write `stillbelieve/reports/week-N.md`: top 3 / bottom 3 reels, format ranking, best hook, best posting slot.
 - Next week's 14 reels: give more slots to the top formats, drop or rework the bottom one, keep at least 4 different formats.
+
+## YouTube upload check (added 15 Dec 2026)
+Buffer accepts a YouTube post and only fails at send time (`error: The daily posting limit for this channel has been reached`; ~2 per
+rolling 24 h). After each cross-post run, list the YouTube channel's posts in Buffer (status `error`) and run
+`python3 stillbelieve/bin/xpost.py mark <id> youtube "error:YouTube daily limit (Buffer post failed)"` for each failure, so metrics and
+topic_rank.py don't read a failed upload as 0 views.

@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw2/vo",
+ "prefix": "w2-05-rf-animals-timer",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "ANIMAL EDITION",
+  "hookImg": "w2_reindeer_face.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "media": "w2_reindeer_face.jpg",
+   "en": "Real or fake? Animal edition.",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_reindeer_face.jpg",
+   "img": "w2_reindeer_face.jpg",
+   "claim": "Reindeer eyes turn blue in winter.",
+   "en": "Reindeer eyes turn blue in winter.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. Gold in summer, blue in winter. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_owl.jpg",
+   "img": "w2_owl.jpg",
+   "claim": "Owls can move their eyes.",
+   "en": "Owls can move their eyes.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. Their eyes are fixed tubes. That's why they turn their heads.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Did the owl get you? Type yes or no.",
+  "media": "w2_reindeer_face.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

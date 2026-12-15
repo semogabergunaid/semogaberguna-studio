@@ -51,7 +51,7 @@
 <div id="dim"></div>
 <script type="module">
 import { fit, S, B, END, sfx, seg, eo, back, lerp, $, kinds, by, win, timer, timerSfx, endSfx, boot } from './sb.js';
-const M = S.meta;
+const M = S.meta; const ALL = M.mode === 'all';   // 'all' = all three cards slam in right after the hook, read during the timer
 $('#case').textContent = M.case; $('#hook .l1').innerHTML = M.hook;
 const st = kinds('s'), hook = by('hook'), gap = by('timer'), rev = by('reveal'), fix = by('fix'), tru = by('true'), ask = by('ask');
 const Y = [196, 404, 612], ROT = [-1.6, 1.2, -.8];
@@ -81,12 +81,16 @@ function frame(t) {
   $('#head').style.opacity = 1;
   const inFix = fix && t >= fix.t0 && t < fix.t0 + fix.dur;
   cards.forEach((c, i) => {
-    const s = st[i]; const p = seg(t, s.t0, s.t0 + .4);
+    const s = st[i]; const p = seg(t, s.t0, s.t0 + (ALL ? .22 : .3));
     const out = fix ? seg(t, fix.t0 - .1, fix.t0 + .2) * (1 - seg(t, fix.t0 + fix.dur - .2, fix.t0 + fix.dur + .1)) : 0;
-    const active = t >= s.t0 && t < s.t0 + s.dur;
+    // timer motion: spotlight cycles 1-2-3 while the clock runs (ALL mode keeps the cards readable)
+    const inT = t >= gap.t0 && t < gap.t0 + gap.dur;
+    const spot = inT ? Math.floor((t - gap.t0) / .5) % st.length === i : false;
+    const active = (!ALL && t >= s.t0 && t < s.t0 + s.dur) || (ALL && spot);
     const dimmed = (t >= rev.t0 + .25 && i !== M.lie && !(tru && t >= tru.t0)) ? .45 : 1;
     c.style.opacity = p * (1 - out) * dimmed;
-    c.style.transform = `translateX(${(1 - eo(p)) * (i % 2 ? 900 : -900)}px) rotate(${ROT[i] + (1 - eo(p)) * 8}deg) scale(${active ? 1.03 : 1})`;
+    c.style.transform = `translateX(${(1 - eo(p)) * (i % 2 ? 900 : -900)}px) rotate(${ROT[i] + (1 - eo(p)) * 8}deg) scale(${active ? (ALL ? 1.06 : 1.03) : 1})`;
+    c.style.boxShadow = ALL && spot ? '0 0 0 6px var(--accent), 0 18px 36px rgba(0,0,0,.6)' : '';
     c.style.zIndex = active ? 5 : 1;
     const sp = i === M.lie ? seg(t, rev.t0 + .22, rev.t0 + .42) : (tru ? seg(t, tru.t0 + .18 + i * .15, tru.t0 + .38 + i * .15) : 0);
     stamps[i].style.opacity = sp * .92;
@@ -98,8 +102,8 @@ function frame(t) {
   if (fix) $('#fix .sm').style.opacity = seg(t, fix.t0 + .6, fix.t0 + 1.0);
   // timer: berkas diredupkan
   const tg = t >= gap.t0 && t < gap.t0 + gap.dur;
-  $('#dim').style.opacity = tg ? seg(t, gap.t0, gap.t0 + .25) * (1 - seg(t, gap.t0 + gap.dur - .2, gap.t0 + gap.dur)) * .93 : 0;
-  timer(t, tg ? gap : null, 830, 'WHICH ONE IS THE LIE?');
+  $('#dim').style.opacity = tg && !ALL ? seg(t, gap.t0, gap.t0 + .25) * (1 - seg(t, gap.t0 + gap.dur - .2, gap.t0 + gap.dur)) * .93 : 0;
+  timer(t, tg ? gap : null, ALL ? 1180 : 830, M.timerLabel || 'WHICH ONE IS THE LIE?');
   document.getElementById('sb-timer').style.zIndex = 45;
 }
 boot(frame);
