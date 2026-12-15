@@ -24,4 +24,5 @@ The owner only approves each week's reels in chat. Keep runs short: use the scri
 - `stillbelieve/bin/apply.py` — applies a RESULT to the repo (`post` → queue.json, `insights` → metrics.csv + format_ranking.json + summary).
 - `stillbelieve/AUTOPOST.md` — details and scoring. `pipeline/` — renderer, templates, covers (see pipeline/README.md).
 - `stillbelieve/bin/xpost.py` — TikTok + YouTube Shorts via the Buffer connector (TikTok slot+1h, YouTube slot+2h); results in each item's `xpost` field. Optional `yt_title` per item (≤ 60 chars, question form).
+- `stillbelieve/bin/yt.py` — direct YouTube upload via Composio for what Buffer can't post (the 07:00 reel + failed Buffer posts, 1 per crosspost run); `xpost.youtube` = `yt:<video_id>`. All 3 daily reels now reach YouTube (since 15 Dec).
 - Trial reels need more followers (refused at 0; assume 1000); ig.py switches automatically.
