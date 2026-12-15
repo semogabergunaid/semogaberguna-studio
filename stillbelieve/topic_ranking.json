@@ -1,104 +1,137 @@
 {
- "updated": "2026-12-14",
- "reels_scored": 8,
+ "updated": "2026-12-15",
+ "reels_scored": 11,
  "topics": [
   {
-   "topic": "pop culture",
-   "score": 40.5,
-   "raw": 21.5,
+   "topic": "animals",
+   "score": 40.6,
+   "raw": 21.7,
    "reels": 1
   },
   {
-   "topic": "animals",
-   "score": 40.4,
-   "raw": 21.1,
+   "topic": "nostalgia",
+   "score": 35.7,
+   "raw": 7.0,
    "reels": 1
   },
   {
    "topic": "weird facts",
-   "score": 32.4,
-   "raw": 14.8,
+   "score": 33.0,
+   "raw": 16.0,
    "reels": 2
   },
   {
    "topic": "history",
-   "score": 32.3,
-   "raw": 23.4,
+   "score": 32.2,
+   "raw": 23.3,
    "reels": 4
+  },
+  {
+   "topic": "pop culture",
+   "score": 30.8,
+   "raw": 18.1,
+   "reels": 3
   }
  ],
  "angles": [
   {
    "angle": "movie secrets",
-   "score": 40.5,
-   "raw": 21.5,
+   "score": 40.7,
+   "raw": 22.1,
    "reels": 1
   },
   {
    "angle": "animal facts",
-   "score": 40.4,
-   "raw": 21.1,
+   "score": 40.6,
+   "raw": 21.7,
    "reels": 1
   },
   {
    "angle": "school myths",
-   "score": 38.4,
-   "raw": 15.2,
+   "score": 38.0,
+   "raw": 14.0,
    "reels": 1
   },
   {
    "angle": "timeline surprises",
-   "score": 35.7,
-   "raw": 26.2,
+   "score": 35.9,
+   "raw": 26.4,
    "reels": 3
   },
   {
+   "angle": "2000s tech",
+   "score": 35.7,
+   "raw": 7.0,
+   "reels": 1
+  },
+  {
    "angle": "real or fake",
-   "score": 32.4,
-   "raw": 14.8,
+   "score": 33.0,
+   "raw": 16.0,
+   "reels": 2
+  },
+  {
+   "angle": "mandela effect",
+   "score": 33.0,
+   "raw": 16.0,
    "reels": 2
   }
  ],
  "reels": [
   {
    "id": "r9-wcf-quickfire",
-   "score": 61.3,
+   "score": 63.0,
    "topic": "history"
   },
   {
    "id": "r4-lie-cinema",
-   "score": 21.5,
+   "score": 22.1,
    "topic": "pop culture"
   },
   {
    "id": "r1-ladder-animals",
-   "score": 21.1,
+   "score": 21.7,
    "topic": "animals"
   },
   {
+   "id": "r3b-mandela-p2",
+   "score": 21.2,
+   "topic": "pop culture"
+  },
+  {
    "id": "r10a-real-fake-p1",
-   "score": 16.8,
+   "score": 19.0,
    "topic": "weird facts"
   },
   {
    "id": "r8-myth-school",
-   "score": 15.2,
+   "score": 14.0,
    "topic": "history"
   },
   {
    "id": "r10b-real-fake-p2",
-   "score": 12.9,
+   "score": 13.0,
    "topic": "weird facts"
   },
   {
+   "id": "r3a-mandela-p1",
+   "score": 10.8,
+   "topic": "pop culture"
+  },
+  {
    "id": "r5-wcf-oxford",
-   "score": 8.6,
+   "score": 9.3,
    "topic": "history"
   },
   {
    "id": "r2-wcf-mammoth",
-   "score": 8.6,
+   "score": 7.0,
    "topic": "history"
+  },
+  {
+   "id": "r11-lie-nostalgia",
+   "score": 7.0,
+   "topic": "nostalgia"
   }
  ]
 }
