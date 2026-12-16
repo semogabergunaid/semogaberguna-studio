@@ -488,9 +488,14 @@
   "topic_score": 45,
   "score": 84,
   "credits": [],
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-15T11:27+07:00",
-  "note": "owner approved in chat (\"oke gas aja\")"
+  "note": "owner approved in chat (\"oke gas aja\")",
+  "media_id": "18100673816143430",
+  "posted_at": "2026-12-17T06:44:48+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhBz-_Oi6Q6/"
  },
  {
   "id": "w2-02-ladder-winter",
