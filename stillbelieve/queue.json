@@ -292,8 +292,9 @@
   "permalink": "https://www.instagram.com/reel/Dg67FlWRm0d/",
   "xpost": {
    "tiktok": "6b1fd79448491a1b49a63253",
-   "youtube": "error:YouTube daily limit (Buffer post failed)"
-  }
+   "youtube": "yt:dejoCs6n1hg"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "r13a-tf-geo-p1",
@@ -466,7 +467,11 @@
   "posted_at": "2026-12-16T18:44:50+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhAhlPyhB8Q/"
+  "permalink": "https://www.instagram.com/reel/DhAhlPyhB8Q/",
+  "xpost": {
+   "tiktok": "6b227a8abed70e7abdd3e888",
+   "youtube": "error:buffer daily limit 1/day"
+  }
  },
  {
   "id": "w2-01-rf-xmas",
