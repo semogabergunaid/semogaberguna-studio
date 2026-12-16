@@ -216,8 +216,9 @@
   "permalink": "https://www.instagram.com/reel/Dg4DIEGQoS9/",
   "xpost": {
    "tiktok": "6b1e238fcc218f1d978402f7",
-   "youtube": "error:YouTube daily limit (Buffer post failed)"
-  }
+   "youtube": "yt:rtPnttzT9-Q"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "r3a-mandela-p1",
@@ -440,7 +441,11 @@
   "posted_at": "2026-12-16T11:44:48+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/Dg_xhD8xNPw/"
+  "permalink": "https://www.instagram.com/reel/Dg_xhD8xNPw/",
+  "xpost": {
+   "tiktok": "6b221815ff6a6920646d1db8",
+   "youtube": "6b2218193bd148c2c9ab78b5"
+  }
  },
  {
   "id": "r14b-exam-p2",
