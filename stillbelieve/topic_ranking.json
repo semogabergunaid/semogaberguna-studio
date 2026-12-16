@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "reels_scored": 11,
+ "updated": "2026-12-16",
+ "reels_scored": 14,
  "topics": [
   {
    "topic": "animals",
@@ -10,34 +10,40 @@
   },
   {
    "topic": "nostalgia",
-   "score": 35.7,
-   "raw": 7.0,
+   "score": 35.6,
+   "raw": 6.9,
    "reels": 1
   },
   {
    "topic": "weird facts",
-   "score": 33.0,
-   "raw": 16.0,
+   "score": 33.1,
+   "raw": 16.3,
    "reels": 2
   },
   {
    "topic": "history",
-   "score": 32.2,
-   "raw": 23.3,
+   "score": 32.3,
+   "raw": 23.5,
    "reels": 4
   },
   {
    "topic": "pop culture",
-   "score": 30.8,
-   "raw": 18.1,
+   "score": 31.0,
+   "raw": 18.3,
+   "reels": 3
+  },
+  {
+   "topic": "geography",
+   "score": 25.7,
+   "raw": 9.5,
    "reels": 3
   }
  ],
  "angles": [
   {
    "angle": "movie secrets",
-   "score": 40.7,
-   "raw": 22.1,
+   "score": 40.8,
+   "raw": 22.5,
    "reels": 1
   },
   {
@@ -48,44 +54,50 @@
   },
   {
    "angle": "school myths",
-   "score": 38.0,
-   "raw": 14.0,
+   "score": 37.9,
+   "raw": 13.7,
    "reels": 1
   },
   {
    "angle": "timeline surprises",
-   "score": 35.9,
-   "raw": 26.4,
+   "score": 36.0,
+   "raw": 26.7,
    "reels": 3
   },
   {
    "angle": "2000s tech",
-   "score": 35.7,
-   "raw": 7.0,
+   "score": 35.6,
+   "raw": 6.9,
    "reels": 1
   },
   {
    "angle": "real or fake",
-   "score": 33.0,
-   "raw": 16.0,
+   "score": 33.1,
+   "raw": 16.3,
    "reels": 2
   },
   {
    "angle": "mandela effect",
-   "score": 33.0,
-   "raw": 16.0,
+   "score": 33.1,
+   "raw": 16.1,
    "reels": 2
+  },
+  {
+   "angle": "map myths",
+   "score": 25.7,
+   "raw": 9.5,
+   "reels": 3
   }
  ],
  "reels": [
   {
    "id": "r9-wcf-quickfire",
-   "score": 63.0,
+   "score": 63.2,
    "topic": "history"
   },
   {
    "id": "r4-lie-cinema",
-   "score": 22.1,
+   "score": 22.5,
    "topic": "pop culture"
   },
   {
@@ -95,43 +107,58 @@
   },
   {
    "id": "r3b-mandela-p2",
-   "score": 21.2,
+   "score": 21.4,
    "topic": "pop culture"
   },
   {
    "id": "r10a-real-fake-p1",
-   "score": 19.0,
+   "score": 18.7,
+   "topic": "weird facts"
+  },
+  {
+   "id": "r6-ladder-geo",
+   "score": 16.2,
+   "topic": "geography"
+  },
+  {
+   "id": "r10b-real-fake-p2",
+   "score": 13.8,
    "topic": "weird facts"
   },
   {
    "id": "r8-myth-school",
-   "score": 14.0,
+   "score": 13.7,
    "topic": "history"
   },
   {
-   "id": "r10b-real-fake-p2",
-   "score": 13.0,
-   "topic": "weird facts"
-  },
-  {
    "id": "r3a-mandela-p1",
-   "score": 10.8,
+   "score": 10.9,
    "topic": "pop culture"
   },
   {
    "id": "r5-wcf-oxford",
-   "score": 9.3,
+   "score": 9.2,
    "topic": "history"
   },
   {
+   "id": "r13b-tf-geo-p2",
+   "score": 9.2,
+   "topic": "geography"
+  },
+  {
    "id": "r2-wcf-mammoth",
-   "score": 7.0,
+   "score": 7.7,
    "topic": "history"
   },
   {
    "id": "r11-lie-nostalgia",
-   "score": 7.0,
+   "score": 6.9,
    "topic": "nostalgia"
+  },
+  {
+   "id": "r13a-tf-geo-p1",
+   "score": 3.1,
+   "topic": "geography"
   }
  ]
 }

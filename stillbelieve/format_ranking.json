@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "ranking": [
   {
    "format": "1% vs 99%",
-   "avg_score": 0.1796,
-   "reels": 1
+   "avg_score": 0.1791,
+   "reels": 2
   },
   {
    "format": "Real/Fake",
@@ -13,7 +13,7 @@
   },
   {
    "format": "Mandela Effect",
-   "avg_score": 0.1226,
+   "avg_score": 0.1221,
    "reels": 2
   },
   {
@@ -24,6 +24,11 @@
   {
    "format": "Spot the Lie",
    "avg_score": 0.0979,
+   "reels": 2
+  },
+  {
+   "format": "True/False",
+   "avg_score": 0.0927,
    "reels": 2
   },
   {
