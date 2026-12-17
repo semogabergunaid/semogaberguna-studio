@@ -590,7 +590,11 @@
   "posted_at": "2026-12-18T06:44:52+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhEYy4SBHBe/"
+  "permalink": "https://www.instagram.com/reel/DhEYy4SBHBe/",
+  "xpost": {
+   "tiktok": "6b2475141944729d8895d72d",
+   "youtube": "error:direct1:quota video uploads per day"
+  }
  },
  {
   "id": "w2-05-rf-animals-timer",
