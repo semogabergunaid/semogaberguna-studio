@@ -517,9 +517,14 @@
   "score": 88,
   "ab_test": "AB2-A ladder hook: number claim (\"Only 1%\")",
   "credits": [],
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-15T11:27+07:00",
-  "note": "owner approved in chat (\"oke gas aja\")"
+  "note": "owner approved in chat (\"oke gas aja\")",
+  "media_id": "17924982129464421",
+  "posted_at": "2026-12-17T11:44:53+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhCWUwEzNYj/"
  },
  {
   "id": "w2-03-lie-movies-p1",
