@@ -612,9 +612,14 @@
   "score": 83,
   "ab_test": "AB1-A Real/Fake WITH 3 s timer",
   "credits": [],
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-15T11:27+07:00",
-  "note": "owner approved in chat (\"oke gas aja\")"
+  "note": "owner approved in chat (\"oke gas aja\")",
+  "media_id": "18150794140603702",
+  "posted_at": "2026-12-18T11:44:53+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhE7HpwBjMO/"
  },
  {
   "id": "w2-06-lie-movies-p3",
