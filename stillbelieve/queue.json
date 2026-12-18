@@ -395,8 +395,9 @@
   "permalink": "https://www.instagram.com/reel/Dg986QfTgA7/",
   "xpost": {
    "tiktok": "6b2129376e0af5e59f3cd96a",
-   "youtube": "error:direct1:quota 429 daily uploads"
-  }
+   "youtube": "yt:bMg3Gq2JAZc"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "r12b-quotes-p2",
@@ -622,7 +623,7 @@
   "permalink": "https://www.instagram.com/reel/DhE7HpwBjMO/",
   "xpost": {
    "tiktok": "6b24bb249ad967ec1ef0b8cc",
-   "youtube": "6b24bb241944729d88ac7d44"
+   "youtube": "error:buffer daily limit"
   }
  },
  {
@@ -652,7 +653,11 @@
   "posted_at": "2026-12-18T18:44:50+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhFrKwAhCUn/"
+  "permalink": "https://www.instagram.com/reel/DhFrKwAhCUn/",
+  "xpost": {
+   "tiktok": "6b251d8b170ef80f0f1c8a53",
+   "youtube": "6b251d8b18f908a548ce83d4"
+  }
  },
  {
   "id": "w2-07-mandela-quotes",
