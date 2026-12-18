@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "ranking": [
   {
    "format": "1% vs 99%",
-   "avg_score": 0.1791,
+   "avg_score": 0.1678,
    "reels": 2
   },
   {
@@ -13,8 +13,8 @@
   },
   {
    "format": "Real/Fake",
-   "avg_score": 0.1303,
-   "reels": 2
+   "avg_score": 0.1389,
+   "reels": 3
   },
   {
    "format": "Spot the Lie",
@@ -32,8 +32,13 @@
    "reels": 2
   },
   {
+   "format": "Exam",
+   "avg_score": 0.0853,
+   "reels": 2
+  },
+  {
    "format": "Fact/Myth",
-   "avg_score": 0.0672,
+   "avg_score": 0.0774,
    "reels": 1
   }
  ]
