@@ -779,7 +779,11 @@
   "posted_at": "2026-12-20T06:45:21+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhJibfqqjM_/"
+  "permalink": "https://www.instagram.com/reel/DhJibfqqjM_/",
+  "xpost": {
+   "tiktok": "6b2717d4cdca2b4c2a483225",
+   "youtube": "error:direct1:quota daily upload limit"
+  }
  },
  {
   "id": "w2-11-rf-animals-notimer",
