@@ -472,8 +472,9 @@
   "permalink": "https://www.instagram.com/reel/DhAhlPyhB8Q/",
   "xpost": {
    "tiktok": "6b227a8abed70e7abdd3e888",
-   "youtube": "error:direct1:quota-daily-limit"
-  }
+   "youtube": "yt:YyuDXupe7UE"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "w2-01-rf-xmas",
@@ -747,7 +748,11 @@
   "posted_at": "2026-12-19T18:44:46+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhIP9lfggWL/"
+  "permalink": "https://www.instagram.com/reel/DhIP9lfggWL/",
+  "xpost": {
+   "tiktok": "6b266f0e4d1fecd24aa909ce",
+   "youtube": "error:buffer daily limit 1/day"
+  }
  },
  {
   "id": "w2-10-tf-xmas-p2",
