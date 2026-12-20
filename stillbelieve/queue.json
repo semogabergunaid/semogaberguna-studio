@@ -595,8 +595,9 @@
   "permalink": "https://www.instagram.com/reel/DhEYy4SBHBe/",
   "xpost": {
    "tiktok": "6b2475141944729d8895d72d",
-   "youtube": "error:direct1:quota video uploads per day"
-  }
+   "youtube": "yt:HNJ17e6lMT8"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "w2-05-rf-animals-timer",
@@ -842,7 +843,11 @@
   "posted_at": "2026-12-20T18:44:49+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhK0wnKpEF7/"
+  "permalink": "https://www.instagram.com/reel/DhK0wnKpEF7/",
+  "xpost": {
+   "tiktok": "6b27c09bcdca2b4c2a7f4d7f",
+   "youtube": "error:buffer daily limit 1/day"
+  }
  },
  {
   "id": "w2-13-qf-food-p2",
