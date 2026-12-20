@@ -1,176 +1,167 @@
 {
- "updated": "2026-12-19",
- "reels_scored": 23,
+ "updated": "2026-12-20",
+ "reels_scored": 26,
  "topics": [
-  {
-   "topic": "animals",
-   "score": 41.5,
-   "raw": 24.4,
-   "reels": 1
-  },
   {
    "topic": "seasonal",
    "score": 39.2,
-   "raw": 17.7,
+   "raw": 17.6,
    "reels": 1
   },
   {
+   "topic": "animals",
+   "score": 35.5,
+   "raw": 20.9,
+   "reels": 2
+  },
+  {
    "topic": "nostalgia",
-   "score": 35.6,
-   "raw": 6.8,
+   "score": 35.3,
+   "raw": 6.0,
    "reels": 1
   },
   {
    "topic": "science",
-   "score": 34.2,
-   "raw": 2.7,
+   "score": 34.1,
+   "raw": 2.4,
    "reels": 1
   },
   {
    "topic": "mixed",
-   "score": 33.6,
-   "raw": 17.1,
+   "score": 33.4,
+   "raw": 16.9,
    "reels": 2
   },
   {
    "topic": "weird facts",
-   "score": 32.5,
-   "raw": 14.9,
+   "score": 32.4,
+   "raw": 14.8,
    "reels": 2
   },
   {
    "topic": "history",
-   "score": 26.0,
-   "raw": 16.4,
+   "score": 25.9,
+   "raw": 16.2,
    "reels": 5
   },
   {
    "topic": "geography",
-   "score": 25.5,
-   "raw": 9.2,
+   "score": 25.4,
+   "raw": 8.9,
    "reels": 3
   },
   {
    "topic": "pop culture",
-   "score": 23.6,
-   "raw": 16.1,
-   "reels": 7
+   "score": 20.4,
+   "raw": 13.9,
+   "reels": 9
   }
  ],
  "angles": [
   {
-   "angle": "animal facts",
-   "score": 41.5,
-   "raw": 24.4,
+   "angle": "christmas myths",
+   "score": 39.2,
+   "raw": 17.6,
    "reels": 1
   },
   {
-   "angle": "christmas myths",
-   "score": 39.2,
-   "raw": 17.7,
+   "angle": "misquotes",
+   "score": 37.3,
+   "raw": 12.0,
    "reels": 1
+  },
+  {
+   "angle": "animal facts",
+   "score": 35.5,
+   "raw": 20.9,
+   "reels": 2
   },
   {
    "angle": "2000s tech",
-   "score": 35.6,
-   "raw": 6.8,
+   "score": 35.3,
+   "raw": 6.0,
    "reels": 1
   },
   {
    "angle": "seasonal science",
-   "score": 34.2,
-   "raw": 2.7,
+   "score": 34.1,
+   "raw": 2.4,
    "reels": 1
   },
   {
-   "angle": "weekly recap",
-   "score": 33.6,
-   "raw": 17.1,
+   "angle": "mandela effect",
+   "score": 33.5,
+   "raw": 17.0,
    "reels": 2
   },
   {
-   "angle": "mandela effect",
-   "score": 33.2,
-   "raw": 16.4,
+   "angle": "weekly recap",
+   "score": 33.4,
+   "raw": 16.9,
    "reels": 2
   },
   {
    "angle": "misquoted lines",
-   "score": 33.0,
-   "raw": 15.9,
+   "score": 32.8,
+   "raw": 15.6,
    "reels": 2
   },
   {
    "angle": "real or fake",
-   "score": 32.5,
-   "raw": 14.9,
+   "score": 32.4,
+   "raw": 14.8,
    "reels": 2
   },
   {
    "angle": "school myths",
-   "score": 31.9,
-   "raw": 13.7,
+   "score": 31.8,
+   "raw": 13.6,
    "reels": 2
   },
   {
    "angle": "timeline surprises",
-   "score": 30.9,
-   "raw": 18.2,
-   "reels": 3
-  },
-  {
-   "angle": "movie secrets",
-   "score": 29.6,
-   "raw": 16.0,
+   "score": 30.8,
+   "raw": 18.0,
    "reels": 3
   },
   {
    "angle": "map myths",
-   "score": 25.5,
-   "raw": 9.2,
+   "score": 25.4,
+   "raw": 8.9,
    "reels": 3
+  },
+  {
+   "angle": "movie secrets",
+   "score": 24.6,
+   "raw": 11.9,
+   "reels": 4
   }
  ],
  "reels": [
   {
    "id": "r9-wcf-quickfire",
-   "score": 39.3,
+   "score": 39.2,
    "topic": "history"
   },
   {
    "id": "r4-lie-cinema",
-   "score": 24.6,
+   "score": 25.7,
    "topic": "pop culture"
   },
   {
    "id": "r1-ladder-animals",
-   "score": 24.4,
+   "score": 24.2,
    "topic": "animals"
   },
   {
-   "id": "r14a-exam-p1",
-   "score": 22.4,
-   "topic": "mixed"
-  },
-  {
    "id": "r3b-mandela-p2",
+   "score": 23.6,
+   "topic": "pop culture"
+  },
+  {
+   "id": "r14a-exam-p1",
    "score": 22.1,
-   "topic": "pop culture"
-  },
-  {
-   "id": "w2-03-lie-movies-p1",
-   "score": 19.4,
-   "topic": "pop culture"
-  },
-  {
-   "id": "r12a-quotes-p1",
-   "score": 17.7,
-   "topic": "pop culture"
-  },
-  {
-   "id": "w2-01-rf-xmas",
-   "score": 17.7,
-   "topic": "seasonal"
+   "topic": "mixed"
   },
   {
    "id": "r10a-real-fake-p1",
@@ -178,14 +169,24 @@
    "topic": "weird facts"
   },
   {
-   "id": "r6-ladder-geo",
-   "score": 16.8,
-   "topic": "geography"
+   "id": "r12a-quotes-p1",
+   "score": 17.6,
+   "topic": "pop culture"
   },
   {
-   "id": "r12b-quotes-p2",
-   "score": 14.1,
-   "topic": "pop culture"
+   "id": "w2-01-rf-xmas",
+   "score": 17.6,
+   "topic": "seasonal"
+  },
+  {
+   "id": "w2-05-rf-animals-timer",
+   "score": 17.6,
+   "topic": "animals"
+  },
+  {
+   "id": "r6-ladder-geo",
+   "score": 16.4,
+   "topic": "geography"
   },
   {
    "id": "r7-lie-history",
@@ -193,58 +194,78 @@
    "topic": "history"
   },
   {
+   "id": "r12b-quotes-p2",
+   "score": 13.6,
+   "topic": "pop culture"
+  },
+  {
    "id": "r8-myth-school",
-   "score": 13.4,
+   "score": 13.3,
    "topic": "history"
   },
   {
    "id": "r10b-real-fake-p2",
-   "score": 12.3,
+   "score": 12.0,
    "topic": "weird facts"
   },
   {
+   "id": "w2-07-mandela-quotes",
+   "score": 12.0,
+   "topic": "pop culture"
+  },
+  {
    "id": "r14b-exam-p2",
-   "score": 11.8,
+   "score": 11.6,
    "topic": "mixed"
   },
   {
+   "id": "w2-03-lie-movies-p1",
+   "score": 11.6,
+   "topic": "pop culture"
+  },
+  {
    "id": "r3a-mandela-p1",
-   "score": 10.7,
+   "score": 10.4,
    "topic": "pop culture"
   },
   {
    "id": "r13b-tf-geo-p2",
-   "score": 8.6,
+   "score": 8.4,
    "topic": "geography"
   },
   {
    "id": "r5-wcf-oxford",
-   "score": 8.5,
+   "score": 8.3,
    "topic": "history"
   },
   {
-   "id": "r2-wcf-mammoth",
+   "id": "w2-06-lie-movies-p3",
    "score": 6.8,
+   "topic": "pop culture"
+  },
+  {
+   "id": "r2-wcf-mammoth",
+   "score": 6.4,
    "topic": "history"
   },
   {
    "id": "r11-lie-nostalgia",
-   "score": 6.8,
+   "score": 6.0,
    "topic": "nostalgia"
   },
   {
    "id": "w2-04-lie-movies-p2",
-   "score": 4.1,
+   "score": 3.6,
    "topic": "pop culture"
   },
   {
    "id": "w2-02-ladder-winter",
-   "score": 2.7,
+   "score": 2.4,
    "topic": "science"
   },
   {
    "id": "r13a-tf-geo-p1",
-   "score": 2.3,
+   "score": 2.0,
    "topic": "geography"
   }
  ]
