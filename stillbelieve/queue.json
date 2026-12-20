@@ -865,9 +865,14 @@
   "score": 80,
   "series": "food lies 2/2",
   "credits": [],
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-15T11:27+07:00",
-  "note": "owner approved in chat (\"oke gas aja\")"
+  "note": "owner approved in chat (\"oke gas aja\")",
+  "media_id": "17920521990556522",
+  "posted_at": "2026-12-21T06:44:43+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhMHJxasWSr/"
  },
  {
   "id": "w2-14-ladder-body",
