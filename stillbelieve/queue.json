@@ -658,8 +658,9 @@
   "permalink": "https://www.instagram.com/reel/DhFrKwAhCUn/",
   "xpost": {
    "tiktok": "6b251d8b170ef80f0f1c8a53",
-   "youtube": "error:buffer daily limit"
-  }
+   "youtube": "yt:XuP6wAnv53o"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "w2-07-mandela-quotes",
@@ -937,7 +938,11 @@
   "posted_at": "2026-12-21T18:44:54+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhNZkCwBZ6s/"
+  "permalink": "https://www.instagram.com/reel/DhNZkCwBZ6s/",
+  "xpost": {
+   "tiktok": "6b2912055697d6cc921355da",
+   "youtube": "error:buffer daily youtube limit"
+  }
  },
  {
   "id": "w2-16-mf-words-p2",
