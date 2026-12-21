@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "ranking": [
   {
    "format": "Real/Fake",
@@ -8,13 +8,18 @@
   },
   {
    "format": "Mandela Effect",
-   "avg_score": 0.1406,
+   "avg_score": 0.1404,
    "reels": 5
   },
   {
    "format": "1% vs 99%",
-   "avg_score": 0.1397,
-   "reels": 3
+   "avg_score": 0.128,
+   "reels": 4
+  },
+  {
+   "format": "True/False",
+   "avg_score": 0.1134,
+   "reels": 4
   },
   {
    "format": "Spot the Lie",
@@ -25,11 +30,6 @@
    "format": "Which Came First",
    "avg_score": 0.1003,
    "reels": 3
-  },
-  {
-   "format": "True/False",
-   "avg_score": 0.0927,
-   "reels": 2
   },
   {
    "format": "Exam",
