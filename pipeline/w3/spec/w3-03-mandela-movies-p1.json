@@ -1,0 +1,75 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-03-mandela-movies-p1",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "a": "YOU QUOTED|THESE WRONG",
+   "b": "> PART 1/2. BE HONEST.",
+   "en": "You've been quoting these wrong your whole life. Part one.",
+   "media": "filmreel.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "JAWS (1975)...",
+   "opts": [
+    "\"WE'RE GONNA NEED...\"",
+    "\"YOU'RE GONNA NEED...\""
+   ],
+   "ans": 1,
+   "note": "!! IT WAS \"YOU'RE\"",
+   "en": "Jaws. We're gonna need a bigger boat... or, you're gonna need a bigger boat?",
+   "media": "shark.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "You're. Not we. But the next one fools almost everyone.",
+   "media": "pacific.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "FORREST GUMP: \"LIFE...\"",
+   "opts": [
+    "\"...IS LIKE A BOX\"",
+    "\"...WAS LIKE A BOX\""
+   ],
+   "ans": 1,
+   "note": "!! \"WAS\", NOT \"IS\"",
+   "en": "Forrest Gump. Life is like a box of chocolates... or, life was?",
+   "media": "w3_chocolates.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Was. Life was like a box of chocolates.",
+   "media": "w2_cinema_1940s.jpg",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow: Star Trek and Oz. Follow for it.",
+  "media": "filmreel.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "mandela"
+}

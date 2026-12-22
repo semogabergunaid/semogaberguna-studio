@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-05-rf-animals",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "ANIMAL EDITION",
+  "hookImg": "w3_camel.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Real or fake? Animal edition.",
+   "media": "w3_camel.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "octopus.jpg",
+   "img": "octopus.jpg",
+   "claim": "Octopuses have three hearts.",
+   "en": "Octopuses have three hearts.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. Three hearts, and blue blood. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_camel.jpg",
+   "img": "w3_camel.jpg",
+   "claim": "Camels store water in their humps.",
+   "en": "Camels store water in their humps.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. The hump is fat, not water.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Bonus: does a goldfish really have a three-second memory? Comment yes or no.",
+  "media": "w3_camel.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

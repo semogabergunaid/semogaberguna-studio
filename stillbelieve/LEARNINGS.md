@@ -62,3 +62,35 @@ TikTok: 5 views on 14 posts. Full report: stillbelieve/reports/week-1.md.
 6. **TikTok is not distributing at all** (5 views / 14 posts / 5 days) and the comment-prompt rule failed (0 IG comments; reach ~100
    is too small for comments to appear). → Owner action: check TikTok video privacy + account status and post one reel manually from
    the phone. Comment prompts stay binary but are no longer a success metric until reach > 500 per reel.
+
+## 2026-12-22 — week 2 post-mortem (22 reels, 15–22 Dec) → week 3 rules
+Data: IG 5–182 views per reel (median 120 for reels > 24 h), avg watch median 7.1 s (week-1 re-cuts 8.9 s), 0 saves/shares/comments,
+2 followers. YouTube: 6 of 16 week-2 uploads live (3–111 views); channel 3,293 views total. TikTok: 0 followers, 0 views.
+Full report: stillbelieve/reports/week-2.md. Rules 1 and 3 of 15 Dec are retired by this section.
+
+1. **Viewers stay until the first answer — then leave. Earlier answers just mean earlier exits.** Same template + angle, natural
+   A/B: r12a misquotes (4 s timers, answer ~12 s) 12.8 s avg / 43% WT / 152 views vs w2-07 misquotes (2–3 s timers, answer 7.3 s)
+   6.7 s / 31% / 126. Classic lie r7 (reveal ~13 s) 13.3 s / 182 views vs fast lie (reveal 6.5–7.8 s) 4.5–7.2 s. Week-2 median avg
+   watch fell 8.9 → 7.1 s after the "< 8 s" rule. → Rule: first answer at **7–12 s** after a build with motion every ≤ 2 s
+   (3–4 s timers, statement-by-statement reading); `timeline.py` gate is now ≤ 12 s. Success: week-3 median IG avg watch ≥ 9.5 s.
+2. **Only a tease keeps people past answer 1.** Real/Fake and True/False reels with a 3–7 s answer + "the next one fools almost
+   everyone" held +3.2 to +4.4 s past reveal 1 (w2-01 11.4 s, w2-05 10.7 s, w2-09 10.3 s); ladders and no-timer reels lost the viewer
+   0–1.9 s after it. → Rule: every format's answer 1 = answer + reason + tease, and round 2 is announced as harder.
+   Success: ≥ 60% of week-3 reels with avg watch ≥ first answer + 3 s.
+3. **Accusation hooks about famous beliefs are our only ≥ 11 s reels.** "You've been quoting these wrong your whole life" (12.8 s),
+   "Most people pick wrong" (13.3 s), Coca-Cola's Santa (11.4 s) vs neutral labels "Only one percent…", "Words you say every day…",
+   "Part two…" (4.5–7.8 s). Correlational (formats differ) → **AB3** tests it on Real/Fake (neutral w3-01/05/12 vs accusation
+   w3-08/15/16/17/20). Success: accusation arm ≥ 1.5 s more avg watch than the neutral arm.
+4. **Timer beats no timer; fast lie and no-timer formats are retired.** AB1: w2-05 timer 10.7 s / 44% WT vs w2-11 no timer 7.2 s /
+   35%; no-timer food/words 5.8–7.4 s; fast lie 4.5–7.2 s (cards read all at once = too much text). → Rule: every reel has a 3–4 s
+   timer with motion; Spot the Lie uses classic v2 (one statement + its photo at a time, spotlight during the timer, reveal ≤ 12 s).
+   Success: week-3 lie reels avg watch ≥ 10 s.
+5. **YouTube is capped at ~1 upload/day right now, not 2–3.** 10 of 16 week-2 uploads failed (Buffer "daily limit 1/day", direct API
+   "quota: video uploads per day"); the Data API quota also blocks stats. → Rule: the 12:00 reel is the YouTube priority (strongest
+   topic of the day); owner verifies the channel by phone (youtube.com/verify) to lift the cap; read YouTube views from the public
+   channel-shorts scan (TikHub) when the API is out of quota. Success: ≥ 7 Shorts live in week 3 (≥ 12 if verified).
+6. **Zero shares on 35 reels: nobody has been asked to share.** Every CTA so far asked for a comment. → **AB4**: "Send this to
+   someone who…" end line + caption on w3-02/11/14/17/21 vs binary comment prompts on the rest. Success: ≥ 1 share on ≥ 3 of the 5
+   share reels, and more shares than the comment arm.
+Carried over: 07:00 is the best IG slot again (avg 132 vs 98–99) → keep strong topics at 07:00; Part 2s keep 54–119% of Part 1.
+Paused 2 weeks: word origins (w2-15 35 views, 5.8 s), no-timer quick-fire, fast lie. Ladder cut to 1 slot (33–114 views, 4.5–7.8 s).

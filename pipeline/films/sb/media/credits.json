@@ -1216,5 +1216,306 @@
   "h": 2268,
   "licname": "CC0",
   "dur": null
+ },
+ "w3_fullmoon": {
+  "title": "File:Full moon in Sagittarius.jpg",
+  "lic": "PD/CC0",
+  "artist": "Joselodos",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_moon_in_Sagittarius.jpg",
+  "licname": "CC0"
+ },
+ "w3_homealone_house": {
+  "title": "File:Home Alone House 2026.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Kidfly182",
+  "page": "https://commons.wikimedia.org/wiki/File:Home_Alone_House_2026.jpg",
+  "licname": "CC BY 4.0"
+ },
+ "w3_makeup": {
+  "title": "File:Brush-makeup-make-up-brushes (24244266921).jpg",
+  "lic": "PD/CC0",
+  "artist": "www.Pixel.la Free Stock Photos",
+  "page": "https://commons.wikimedia.org/wiki/File:Brush-makeup-make-up-brushes_(24244266921).jpg",
+  "licname": "CC0"
+ },
+ "w3_marquee": {
+  "title": "File:Port Orchard movie theater marquee. (50530887668).jpg",
+  "lic": "PD/CC0",
+  "artist": "Arthur Allen",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_Orchard_movie_theater_marquee._(50530887668).jpg",
+  "licname": "CC0"
+ },
+ "w3_chocolates": {
+  "title": "File:Assorted Chocolate Collection.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Jade1231",
+  "page": "https://commons.wikimedia.org/wiki/File:Assorted_Chocolate_Collection.jpg",
+  "licname": "CC BY 4.0"
+ },
+ "w3_tornado": {
+  "title": "File:1884 Garnett, Kansas tornado (Cropped).png",
+  "lic": "PD/CC0",
+  "artist": "A. A. Adams",
+  "page": "https://commons.wikimedia.org/wiki/File:1884_Garnett,_Kansas_tornado_(Cropped).png",
+  "licname": "PD"
+ },
+ "w3_starfield": {
+  "title": "File:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg",
+  "lic": "PD/CC0",
+  "artist": "NASA, ESA",
+  "page": "https://commons.wikimedia.org/wiki/File:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg",
+  "licname": "PD"
+ },
+ "w3_camel": {
+  "title": "File:A proud camel in the desert of Sinai Peninsula.jpg",
+  "lic": "PD/CC0",
+  "artist": "Spielvogel",
+  "page": "https://commons.wikimedia.org/wiki/File:A_proud_camel_in_the_desert_of_Sinai_Peninsula.jpg",
+  "licname": "CC0"
+ },
+ "w3_eiffel_build": {
+  "title": "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+  "lic": "PD/CC0",
+  "artist": "Louis-Emile Durandelle",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg",
+  "licname": "PD"
+ },
+ "w3_thermopolium": {
+  "title": "File:Food Drink counter, Pompeii (9081278898).jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Larry from Charlottetown, PEI, Canada",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_Drink_counter,_Pompeii_(9081278898).jpg",
+  "licname": "CC BY 2.0"
+ },
+ "w3_blackboard": {
+  "title": "File:Formulas on an old blackboard (Unsplash).jpg",
+  "lic": "PD/CC0",
+  "artist": "Roman Mager",
+  "page": "https://commons.wikimedia.org/wiki/File:Formulas_on_an_old_blackboard_(Unsplash).jpg",
+  "licname": "CC0"
+ },
+ "w3_olympia": {
+  "title": "File:Olympia Stadium 01.jpg",
+  "lic": "CC BY 3.0",
+  "artist": "Ronny Siegel",
+  "page": "https://commons.wikimedia.org/wiki/File:Olympia_Stadium_01.jpg",
+  "licname": "CC BY 3.0"
+ },
+ "w3_liberty": {
+  "title": "File:Statue-of-Liberty-head-close-up-September-2014.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Acediscovery",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue-of-Liberty-head-close-up-September-2014.jpg",
+  "licname": "CC BY 4.0"
+ },
+ "w3_cranberry": {
+  "title": "File:Cranberrys beim Ernten.jpeg",
+  "lic": "PD/CC0",
+  "artist": "Keith Weller, USDA-ARS",
+  "page": "https://commons.wikimedia.org/wiki/File:Cranberrys_beim_Ernten.jpeg",
+  "licname": "PD"
+ },
+ "w3_turkey_roast": {
+  "title": "File:Roast turkey from fall season.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Jim, the Photographer",
+  "page": "https://commons.wikimedia.org/wiki/File:Roast_turkey_from_fall_season.jpg",
+  "licname": "CC BY 2.0"
+ },
+ "w3_antarctica": {
+  "title": "File:Drygalski Ice Tongue, Scott Coast, McMurdo Sound, Antarctica - January 6th, 2022 (51837103715) (cropped).jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Pierre Markuse",
+  "page": "https://commons.wikimedia.org/wiki/File:Drygalski_Ice_Tongue,_Scott_Coast,_McMurdo_Sound,_Antarctica_-_January_6th,_2022_(51837103715)_(cropped).jpg",
+  "licname": "CC BY 2.0"
+ },
+ "w3_mercator": {
+  "title": "File:Mercator-projection.jpg",
+  "lic": "PD/CC0",
+  "artist": "Mdf",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercator-projection.jpg",
+  "licname": "PD"
+ },
+ "w3_grapes": {
+  "title": "File:Green Grape 3.jpg",
+  "lic": "PD/CC0",
+  "artist": "Martin Kozák",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Grape_3.jpg",
+  "licname": "PD"
+ },
+ "w3_timessquare": {
+  "title": "File:One Times Square New Year's Ball.jpg",
+  "lic": "PD/CC0",
+  "artist": "Scu ba",
+  "page": "https://commons.wikimedia.org/wiki/File:One_Times_Square_New_Year%27s_Ball.jpg",
+  "licname": "CC0"
+ },
+ "w3_fireworks": {
+  "title": "File:Bratislava New Year Fireworks.jpg",
+  "lic": "PD/CC0",
+  "artist": "Ondrejk",
+  "page": "https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg",
+  "licname": "PD"
+ },
+ "w3_bubblewrap": {
+  "title": "File:Bubble-wrap closeup.JPG",
+  "lic": "PD/CC0",
+  "artist": "Juliancolton",
+  "page": "https://commons.wikimedia.org/wiki/File:Bubble-wrap_closeup.JPG",
+  "licname": "PD"
+ },
+ "w3_burdock": {
+  "title": "File:Burdock burrs 2024.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "NinjaRobotPirate",
+  "page": "https://commons.wikimedia.org/wiki/File:Burdock_burrs_2024.jpg",
+  "licname": "CC BY 4.0"
+ },
+ "w3_magnetron": {
+  "title": "File:Cavity magnetron, World War II era - National Electronics Museum - DSC00290.JPG",
+  "lic": "PD/CC0",
+  "artist": "Daderot",
+  "page": "https://commons.wikimedia.org/wiki/File:Cavity_magnetron,_World_War_II_era,_multi-cavity_magnetron_-_National_Electronics_Museum_-_DSC00290.JPG",
+  "licname": "CC0"
+ },
+ "w3_razor": {
+  "title": "File:Shaving-Set.jpg",
+  "lic": "PD/CC0",
+  "artist": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Shaving-Set.jpg",
+  "licname": "PD"
+ },
+ "w3_versailles": {
+  "title": "File:Main Façade, Palace of Versailles, Cour Royale.jpg",
+  "lic": "PD/CC0",
+  "artist": "Julian Lupyan",
+  "page": "https://commons.wikimedia.org/wiki/File:Main_Fa%C3%A7ade,_Palace_of_Versailles,_Cour_Royale.jpg",
+  "licname": "PD"
+ },
+ "w3_pteranodon": {
+  "title": "File:Old Pteranodon mount.jpg",
+  "lic": "PD/CC0",
+  "artist": "Unknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Pteranodon_mount.jpg",
+  "licname": "PD"
+ },
+ "w3_santamaria": {
+  "title": "File:Barcelona - Replica of Santa Maria Caravel.jpg",
+  "lic": "PD/CC0",
+  "artist": "Unknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Replica_of_Santa_Maria_Caravel.jpg",
+  "licname": "PD"
+ },
+ "w3_lightning": {
+  "title": "File:Lightning in Dallas 2015.jpg",
+  "lic": "PD/CC0",
+  "artist": "NOAA Photo Library",
+  "page": "https://commons.wikimedia.org/wiki/File:Lightning_in_Dallas_2015.jpg",
+  "licname": "PD"
+ },
+ "w3_greenland": {
+  "title": "File:The Secrets in Greenland's Ice Sheet (23067100035).jpg",
+  "lic": "PD/CC0",
+  "artist": "NASA Earth Observatory",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Secrets_in_Greenland%27s_Ice_Sheet_(23067100035).jpg",
+  "licname": "PD"
+ },
+ "w3_temple_bell": {
+  "title": "File:Bonshō (Japanese temple bell) - Met Museum of Art, New York, NY.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "bobistraveling",
+  "page": "https://commons.wikimedia.org/wiki/File:Bonsh%C5%8D_(Japanese_temple_bell)_-_Met_Museum_of_Art,_New_York,_NY.jpg",
+  "licname": "CC BY 2.0"
+ },
+ "w3_stomach": {
+  "title": "File:Anatomy of the front and stomach tab II Cortana anatomicae.jpg",
+  "lic": "PD/CC0",
+  "artist": "Pietro da Cortona",
+  "page": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_front_and_stomach_tab_II_Cortana_anatomicae.jpg",
+  "licname": "PD"
+ },
+ "w3_frankenstein": {
+  "title": "File:Frontispiece to Frankenstein 1831.jpg",
+  "lic": "PD/CC0",
+  "artist": "Theodor von Holst",
+  "page": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_Frankenstein_1831.jpg",
+  "licname": "PD"
+ },
+ "w3_finches": {
+  "title": "File:Darwin's finches by Gould.jpg",
+  "lic": "PD/CC0",
+  "artist": "John Gould",
+  "page": "https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg",
+  "licname": "PD"
+ },
+ "w3_stegosaurus": {
+  "title": "File:Stegosaurus Skeleton (36329568742).jpg",
+  "lic": "PD/CC0",
+  "artist": "Gary Todd",
+  "page": "https://commons.wikimedia.org/wiki/File:Stegosaurus_Skeleton_(36329568742).jpg",
+  "licname": "CC0"
+ },
+ "w3_kiritimati": {
+  "title": "File:Kiritimati island 77.jpg",
+  "lic": "PD/CC0",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiritimati_island_77.jpg",
+  "licname": "PD"
+ },
+ "w3_trex_skel": {
+  "title": "File:Tyrannosaurus Rex skeleton, Smithsonian NMNH.jpg",
+  "lic": "PD/CC0",
+  "artist": "USDAgov",
+  "page": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_skeleton_is_on_display_in_the_Dinosaurs_hall_at_the_Smithsonian%27s_National_Museum_of_Natural_History_in_Washington,_D.C..jpg",
+  "licname": "PD"
+ },
+ "w3_canberra": {
+  "title": "File:AUS Canberra, Central, Lake Burley Griffin 011.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "-wuppertaler",
+  "page": "https://commons.wikimedia.org/wiki/File:AUS_Canberra,_Central,_Lake_Burley_Griffin_011.jpg",
+  "licname": "CC BY 4.0"
+ },
+ "w3_forest": {
+  "title": "File:Dense Forest Tree Canopy.jpg",
+  "lic": "PD/CC0",
+  "artist": "Paul The Writer",
+  "page": "https://commons.wikimedia.org/wiki/File:Dense_Forest_Tree_Canopy.jpg",
+  "licname": "CC0"
+ },
+ "w3_silhouette": {
+  "title": "File:Capturing a Comet (potw2129a).jpg",
+  "lic": "CC BY 4.0",
+  "artist": "ESO/P. Horálek",
+  "page": "https://commons.wikimedia.org/wiki/File:Capturing_a_Comet_(potw2129a).jpg",
+  "licname": "CC BY 4.0"
+ },
+ "w3_sunwhite": {
+  "title": "File:International Space Station Solar Transit (35551908173).jpg (converted to greyscale)",
+  "lic": "CC BY 2.0",
+  "artist": "Michael Seeley",
+  "page": "https://commons.wikimedia.org/wiki/File:International_Space_Station_Solar_Transit_(35551908173).jpg",
+  "licname": "CC BY 2.0"
+ },
+ "w3_beanie": {
+  "title": "File:Beanie - Knit Cap (51013511676).jpg",
+  "lic": "CC BY 2.0",
+  "artist": "ajay_suresh",
+  "page": "https://commons.wikimedia.org/wiki/File:Beanie_-_Knit_Cap_(51013511676).jpg",
+  "licname": "CC BY 2.0"
+ },
+ "w3_champagne": {
+  "title": "File:Champagne flute MET DP299971.jpg",
+  "lic": "PD/CC0",
+  "artist": "Jersey Glass Company (The Met)",
+  "page": "https://commons.wikimedia.org/wiki/File:Champagne_flute_MET_DP299971.jpg",
+  "licname": "CC0"
+ },
+ "w3_hands": {
+  "title": "File:Just a boring hand - Flickr - Stiller Beobachter.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Stiller Beobachter",
+  "page": "https://commons.wikimedia.org/wiki/File:Just_a_boring_hand_-_Flickr_-_Stiller_Beobachter.jpg",
+  "licname": "CC BY 2.0"
  }
 }

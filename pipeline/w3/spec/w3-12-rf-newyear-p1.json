@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-12-rf-newyear-p1",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "NEW YEAR · PART 1/2",
+  "hookImg": "w3_fireworks.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "New Year around the world. Real or fake? Part one.",
+   "media": "w3_fireworks.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_grapes.jpg",
+   "img": "w3_grapes.jpg",
+   "claim": "In Spain, people eat 12 grapes at midnight.",
+   "en": "In Spain, people eat 12 grapes at midnight.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. One grape for each chime of the clock. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_timessquare.jpg",
+   "img": "w3_timessquare.jpg",
+   "claim": "The Times Square ball drop started in the 1990s.",
+   "en": "The Times Square ball drop started in the 1990s.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. The first ball dropped in 1907.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning. It's the one nobody believes. Follow so you don't miss it.",
+  "media": "w3_fireworks.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

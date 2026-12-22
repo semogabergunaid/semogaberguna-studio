@@ -45,3 +45,8 @@ Until there are ≥ 3 reels per topic, lean on section 2 + the scorecard.
   next production can follow up fast.
 - Every weekly report states: which topics were killed, which were doubled down, and why (with numbers).
 - 15 Dec: doubled down on movie secrets (r4 986 YouTube = 5.6× median → 3-part series); deprioritised Which Came First / old-history timelines (IG 61–121, below median) for week 2.
+- 22 Dec: doubled down on misquotes (#1 angle 37.1; r12a 12.8 s / 152 IG / 142 YT → two 2-part series in week 3) and famous-myth
+  Real/Fake (w2-01 161, w2-05 146 → 9 reels). Paused 2 weeks: word origins (w2-15/16 bottom quartile, 0 YouTube). Topic scorecard
+  "Belief violation" must be ≥ 8 for any 12:00/19:00 slot: the only ≥ 11 s reels attacked a belief almost everyone holds.
+- Market scan route (22 Dec): when the YouTube Data API is out of quota, use TikHub `TIK_HUB_YOUTUBE_WEB_V2_GET_SHORTS_SEARCH_V2`
+  (instant account, ~$0.002/query; `upload_date='this_month'`, `sort_by='view_count'`); several queries return empty — retry later.

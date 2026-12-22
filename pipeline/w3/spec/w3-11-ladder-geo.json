@@ -1,0 +1,101 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-11-ladder-geo",
+ "n_segs": 8,
+ "theme": "silver",
+ "meta": {
+  "levels": [
+   "90%",
+   "50%",
+   "1%"
+  ]
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "big": "1%",
+   "l1": "PASS LEVEL 3",
+   "l2": "YOUR MAP IS LYING",
+   "en": "Your map is lying. Can you pass level three?",
+   "media": "w3_mercator.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "AUSTRALIA",
+   "k2": "What is its capital?",
+   "en": "Level one. What's the capital of Australia?",
+   "media": "w3_canberra.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "CANBERRA",
+   "small": "NOT SYDNEY. NOT MELBOURNE.",
+   "size": 230,
+   "en": "Canberra. Not Sydney.",
+   "media": "w3_canberra.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "GREENLAND VS AFRICA",
+   "k2": "How much bigger is Africa?",
+   "en": "Level two. How much bigger is Africa than Greenland?",
+   "media": "w3_greenland.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "14×",
+   "small": "FLAT MAPS STRETCH THE POLES",
+   "size": 330,
+   "en": "Fourteen times. Flat maps stretch the poles.",
+   "media": "africa.jpg",
+   "seg": 4
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "k1": "BIGGEST DESERT",
+   "k2": "On the whole planet?",
+   "en": "Level three. What is the biggest desert on Earth?",
+   "media": "w3_antarctica.jpg",
+   "seg": 5
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "big": "ANTARCTICA",
+   "small": "DESERT = LITTLE RAIN, NOT HEAT",
+   "size": 190,
+   "en": "Antarctica. A desert is about how little rain falls, not heat.",
+   "media": "w3_antarctica.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Send this to someone who said Sydney.",
+  "media": "w3_mercator.jpg",
+  "seg": 7
+ },
+ "speed": 1.0,
+ "tpl": "ladder"
+}

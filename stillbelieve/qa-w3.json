@@ -1,0 +1,212 @@
+{
+ "w3-01-rf-xmaseve": {
+  "duration_s": 32.8,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 1.0,
+  "cuts_per_10s": 3.7,
+  "mean_luma": 53,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-02-lie-xmasmovies": {
+  "duration_s": 23.6,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.63,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.2,
+  "mean_luma": 75,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-03-mandela-movies-p1": {
+  "duration_s": 29.3,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.38,
+  "sound_ratio": 0.99,
+  "cuts_per_10s": 3.1,
+  "mean_luma": 43,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-05-rf-animals": {
+  "duration_s": 25.7,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.84,
+  "sound_ratio": 0.94,
+  "cuts_per_10s": 4.7,
+  "mean_luma": 51,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-06-lie-history-p1": {
+  "duration_s": 27.1,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.85,
+  "sound_ratio": 0.96,
+  "cuts_per_10s": 3.7,
+  "mean_luma": 66,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-07-lie-history-p2": {
+  "duration_s": 25.8,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 3.9,
+  "mean_luma": 71,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-08-rf-xmasfood": {
+  "duration_s": 29.9,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.6,
+  "sound_ratio": 0.94,
+  "cuts_per_10s": 4.0,
+  "mean_luma": 54,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-09-tf-science-p1": {
+  "duration_s": 31.5,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.6,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 3.5,
+  "mean_luma": 48,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-10-tf-science-p2": {
+  "duration_s": 29.6,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.75,
+  "sound_ratio": 0.92,
+  "cuts_per_10s": 4.1,
+  "mean_luma": 50,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-11-ladder-geo": {
+  "duration_s": 33.0,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.85,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.8,
+  "mean_luma": 63,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-12-rf-newyear-p1": {
+  "duration_s": 31.1,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 1.0,
+  "cuts_per_10s": 3.9,
+  "mean_luma": 44,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-13-rf-newyear-p2": {
+  "duration_s": 32.0,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.47,
+  "sound_ratio": 0.96,
+  "cuts_per_10s": 3.8,
+  "mean_luma": 43,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-14-lie-inventions": {
+  "duration_s": 24.1,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.68,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.2,
+  "mean_luma": 74,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-15-rf-body-p1": {
+  "duration_s": 31.3,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.88,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 3.5,
+  "mean_luma": 53,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-16-rf-body-p2": {
+  "duration_s": 28.6,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.86,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.2,
+  "mean_luma": 62,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-17-rf-space": {
+  "duration_s": 29.3,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.47,
+  "sound_ratio": 0.97,
+  "cuts_per_10s": 4.1,
+  "mean_luma": 58,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-18-mandela-history-p1": {
+  "duration_s": 33.6,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 1.0,
+  "cuts_per_10s": 3.6,
+  "mean_luma": 44,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-19-mandela-history-p2": {
+  "duration_s": 32.3,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 0.98,
+  "cuts_per_10s": 4.0,
+  "mean_luma": 48,
+  "lufs": -14.4,
+  "flags": []
+ },
+ "w3-20-rf-dinos": {
+  "duration_s": 32.5,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 0.98,
+  "cuts_per_10s": 3.7,
+  "mean_luma": 51,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-21-lie-nye": {
+  "duration_s": 25.1,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0,
+  "sound_ratio": 0.98,
+  "cuts_per_10s": 4.0,
+  "mean_luma": 68,
+  "lufs": -14.3,
+  "flags": []
+ },
+ "w3-04-mandela-movies-p2": {
+  "duration_s": 34.0,
+  "first_voice_s": 0.0,
+  "longest_gap_s": 0.73,
+  "sound_ratio": 0.98,
+  "cuts_per_10s": 3.2,
+  "mean_luma": 50,
+  "lufs": -14.4,
+  "flags": []
+ }
+}

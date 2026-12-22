@@ -1,0 +1,83 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-06-lie-history-p1",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "case": "HISTORY MYTHS · 1/2",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 2,
+  "was": "“FAILED MATHS”",
+  "big": "NEVER",
+  "sm": "Calculus mastered before age 15.",
+  "mode": "classic",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "History class lied. One is fake. Part one.",
+   "media": "w3_eiffel_build.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "The Eiffel Tower was only meant to stand for 20 years.",
+   "img": "w3_eiffel_build.jpg",
+   "en": "One. The Eiffel Tower was meant to last twenty years.",
+   "media": "w3_eiffel_build.jpg",
+   "seg": 1
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Ancient Romans had fast-food counters.",
+   "img": "w3_thermopolium.jpg",
+   "en": "Two. Romans had fast-food counters.",
+   "media": "w3_thermopolium.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Einstein failed maths at school.",
+   "img": "w3_blackboard.jpg",
+   "en": "Three. Einstein failed maths.",
+   "media": "w3_blackboard.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number three.",
+   "seg": 4
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "He said he never failed in mathematics. He had mastered calculus before fifteen.",
+   "media": "w3_blackboard.jpg",
+   "seg": 5
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The twenty-year tower and Roman fast food? Both true.",
+   "media": "w3_thermopolium.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning: the explorer myth. Follow so you don't miss it.",
+  "media": "w3_eiffel_build.jpg",
+  "seg": 7
+ },
+ "speed": 1.08,
+ "tpl": "lie"
+}

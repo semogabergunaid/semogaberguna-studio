@@ -9,18 +9,18 @@ A reel that fails a gate or scores under 75/100 is reworked, not shipped.
   (18–36 s hard limits, target 20–35 s; voice starts < 0.4 s; no dead air > 1.2 s; ≥ 3 visual beats per 10 s; mean luma ≥ 40; -15.5…-12.5 LUFS). Loudness: use pipeline/w1b/norm.py (gain + limiter, iterates to -14 ±0.4)..
 - Contact sheet: no text outside the safe zone (top 260, bottom 1440, left 72, right 920), no overlap with subtitles, no "SB?" logo.
 - First frame is not black, not a title card: it already shows the question or a striking image.
-- First answer revealed before 8 s and length 20–35 s: `python3 pipeline/wN/timeline.py` (added 2026-12-15; 8/11 week-1 reels lost viewers before a 9–17 s first answer).
+- First answer revealed at 7–12 s and length 20–35 s: `python3 pipeline/wN/timeline.py` (changed 2026-12-22: the < 8 s rule cut avg watch from 8.9 to 7.1 s — viewers stay until the first answer, so build to it with motion every ≤ 2 s).
 
 ## 2. Scorecard (100 points) — judge from the script + contact sheet + a 1 s/frame strip
 Score each 0–max honestly; write one line of evidence per item.
 
 | # | Item | Max | Full marks when |
 |---|------|-----|-----------------|
-| 1 | Hook (0–1 s) | 20 | Spoken line + on-screen text create a curiosity gap or bold claim in ≤ 7 words; striking image; no intro, no greeting |
+| 1 | Hook (0–1 s) | 20 | Spoken line + on-screen text accuse/challenge the viewer about a famous belief or make a bold claim in ≤ 7 words; striking image; no intro, no greeting, no bare label ("Part two", "Animal edition" alone = max 14) |
 | 2 | Clarity | 10 | One idea per beat; on-screen text ≤ 8 words per beat; a viewer with sound off still gets it |
-| 3 | Retention structure | 15 | Open loop stated early, first answer < 8 s, reveal 1 ends with a tease for the next round, difficulty escalates (level bar), visual beat every ≤ 3 s, no filler line |
+| 3 | Retention structure | 15 | Open loop stated early, first answer at 7–12 s after a moving build, answer 1 = answer + reason + tease for a harder round 2, visual beat every ≤ 2–3 s, no filler line |
 | 4 | Surprise / payoff | 15 | The answer genuinely flips an expectation (would make someone say "no way"); not common knowledge |
-| 5 | Participation | 10 | 2–3 s timer with motion (or a deliberate no-timer rapid reveal) and one binary one-tap prompt ("Type A or B", "1, 2 or 3") on screen/caption |
+| 5 | Participation | 10 | 3–4 s timer with motion (no-timer retired 22 Dec) and one binary one-tap prompt ("Type A or B", "1, 2 or 3") or a share prompt ("Send this to someone who…") on screen/caption |
 | 6 | Follow trigger | 10 | Clear reason to follow: series part, tomorrow's answer, or "Part 2" tease (series only) |
 | 7 | Loop ending | 5 | Last line flows back into the first frame so a rewatch feels natural |
 | 8 | Visual quality | 10 | ≥ 50% real photos/footage that match each line; bright enough on a phone; on-brand black/gold/silver |
@@ -55,3 +55,11 @@ List which scorecard items best predicted the winners and which didn't; adjust t
 - wcf.html versus section: alternating plate spotlight every 0.6 s + photo push-in (was 2.0 beats/10 s). WCF paused in week 2, so not yet measured.
 - sb.css end card translucent over the opening image (spec `end.media`, set automatically to the hook image by pipeline/w2/build.py) = visual loop.
 - pipeline/render.py stand-in so reel.py imports in a fresh container; pipeline/w2/timeline.py gate.
+
+## 8. Week 3 template changes (22 Dec 2026, pipeline/w3)
+- Calibration from week 2: retention item was right about the tease (Real/Fake +4 s past reveal 1) but wrong about "first answer
+  < 8 s" (r12a vs w2-07 natural pair); hook item under-weighted the accusation hook (all three ≥ 11 s reels used one). Items 1, 3, 5 rewritten.
+- `rapid.html`: photo card 848×620 (was 500), background media brightness .55 (was .42); claim/options/timer shifted down.
+- `lie.html`: classic mode keeps the cards readable during the timer (no dim), spotlight cycles 1-2-3, timer under the cards.
+  This is the fix for the "slow lie" weakness: short statements (≤ 7 spoken words), VO 1.08×, 2 s timer, reveal 11–12 s.
+- wcf versus section was fixed on 15 Dec (alternating spotlight + push-in); WCF stays paused (old-history timelines underperformed).

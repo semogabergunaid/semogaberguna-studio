@@ -1,0 +1,83 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-02-lie-xmasmovies",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "case": "CHRISTMAS MOVIES",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 2,
+  "was": "“A FLOP”",
+  "big": "$220M+",
+  "sm": "On a $33 million budget.",
+  "mode": "classic",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "One of these movie facts is a lie.",
+   "media": "w2_cinema_1940s.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Home Alone's house is a real family home near Chicago.",
+   "img": "w3_homealone_house.jpg",
+   "en": "One. The Home Alone house is a real home.",
+   "media": "w3_homealone_house.jpg",
+   "seg": 1
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Jim Carrey needed a CIA torture trainer to survive the Grinch make-up.",
+   "img": "w3_makeup.jpg",
+   "en": "Two. The Grinch make-up needed a C.I.A. torture trainer.",
+   "media": "w3_makeup.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Elf was a box-office flop.",
+   "img": "w2_cinema_1940s.jpg",
+   "en": "Three. Elf was a flop.",
+   "media": "w2_cinema_1940s.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number three.",
+   "seg": 4
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "Elf made over two hundred million dollars, on a thirty-three million budget.",
+   "media": "w2_cinema_1940s.jpg",
+   "seg": 5
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The real house and the C.I.A. trainer? Both true.",
+   "media": "w3_homealone_house.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Send this to someone who picked the Grinch.",
+  "media": "w2_cinema_1940s.jpg",
+  "seg": 7
+ },
+ "speed": 1.08,
+ "tpl": "lie"
+}

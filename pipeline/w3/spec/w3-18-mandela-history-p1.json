@@ -1,0 +1,73 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-18-mandela-history-p1",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "a": "THEY NEVER|SAID THAT",
+   "b": "> PART 1/2. BE HONEST.",
+   "en": "Famous lines that were never said. Part one.",
+   "media": "w3_versailles.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "MARIE ANTOINETTE SAID...",
+   "opts": [
+    "\"LET THEM EAT CAKE\"",
+    "NO PROOF SHE SAID IT"
+   ],
+   "ans": 1,
+   "note": "!! NO EVIDENCE AT ALL",
+   "en": "Did Marie Antoinette say, let them eat cake?",
+   "media": "w3_versailles.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "No proof she ever did. The line was in print when she was a child. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "SHERLOCK HOLMES, IN THE BOOKS...",
+   "opts": [
+    "\"ELEMENTARY, MY DEAR WATSON\"",
+    "NEVER SAYS IT"
+   ],
+   "ans": 1,
+   "note": "!! NOT IN ANY DOYLE STORY",
+   "en": "In Conan Doyle's books, does Sherlock Holmes ever say, elementary, my dear Watson?",
+   "media": "sherlock.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Never. Not once in all the stories.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning: the monster's real name. Follow so you don't miss it.",
+  "media": "w3_versailles.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "mandela"
+}

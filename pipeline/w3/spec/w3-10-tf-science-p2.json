@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-10-tf-science-p2",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "TRUE<br>OR FALSE?",
+  "hookB": "SCHOOL MYTHS · PART 2/2",
+  "hookImg": "w3_beanie.jpg",
+  "timerLabel": "COMMENT TRUE OR FALSE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Part two. The winter hat myth.",
+   "media": "w3_beanie.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_beanie.jpg",
+   "img": "w3_beanie.jpg",
+   "claim": "You lose most of your body heat through your head.",
+   "en": "You lose most of your body heat through your head.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "False. Only about ten percent. Your head is not special. But the last one is the real surprise.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "pacific.jpg",
+   "img": "pacific.jpg",
+   "claim": "Sound travels about four times faster in water than in air.",
+   "en": "Sound travels about four times faster in water than in air.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "vgood": true,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "True. Around fifteen hundred metres a second underwater.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Which one got you? Type one or two. School taught you these.",
+  "media": "w3_beanie.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

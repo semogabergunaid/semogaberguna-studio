@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-08-rf-xmasfood",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "BLAME<br>THE TURKEY?",
+  "hookB": "REAL OR FAKE",
+  "hookImg": "w3_turkey_roast.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "You've been blaming the turkey for years.",
+   "media": "w3_turkey_roast.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_cranberry.jpg",
+   "img": "w3_cranberry.jpg",
+   "claim": "Fresh cranberries can bounce.",
+   "en": "Fresh cranberries can bounce.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. Tiny air pockets inside make fresh ones bounce. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_turkey_roast.jpg",
+   "img": "w3_turkey_roast.jpg",
+   "claim": "Turkey makes you sleepy because of tryptophan.",
+   "en": "Turkey makes you sleepy because of tryptophan.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. Turkey has no more of it than chicken. It's the giant meal.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Still blaming the turkey? Type yes or no. You've been blaming the turkey for years.",
+  "media": "w3_turkey_roast.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

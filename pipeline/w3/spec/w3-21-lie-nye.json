@@ -1,0 +1,83 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-21-lie-nye",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "case": "NEW YEAR'S EVE",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 2,
+  "was": "“INVENTED IT”",
+  "big": "MYTH",
+  "sm": "Sparkling wine was described in 1662.",
+  "mode": "classic",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "New Year's Eve. One of these is a lie.",
+   "media": "w3_fireworks.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Kiribati is the first country to see the New Year.",
+   "img": "w3_kiritimati.jpg",
+   "en": "One. Kiribati sees the New Year first.",
+   "media": "w3_kiritimati.jpg",
+   "seg": 1
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Fireworks were invented in China.",
+   "img": "w3_fireworks.jpg",
+   "en": "Two. China invented fireworks.",
+   "media": "w3_fireworks.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "A monk called Dom Pérignon invented champagne.",
+   "img": "w3_champagne.jpg",
+   "en": "Three. A monk invented champagne.",
+   "media": "w3_champagne.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number three.",
+   "seg": 4
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "No proof. An English scientist described making wine sparkle back in 1662.",
+   "media": "w3_champagne.jpg",
+   "seg": 5
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "Kiribati first, and fireworks from China? Both true.",
+   "media": "w3_fireworks.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Send this to the friend opening champagne tomorrow.",
+  "media": "w3_fireworks.jpg",
+  "seg": 7
+ },
+ "speed": 1.08,
+ "tpl": "lie"
+}

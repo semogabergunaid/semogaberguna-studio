@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-15-rf-body-p1",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "YOUR OWN<br>BODY",
+  "hookB": "REAL OR FAKE · PART 1/2",
+  "hookImg": "w3_silhouette.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "You don't know your own body. Real or fake? Part one.",
+   "media": "w3_silhouette.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_silhouette.jpg",
+   "img": "w3_silhouette.jpg",
+   "claim": "Your body glows in the dark.",
+   "en": "Your body glows in the dark.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. A faint glow, about a thousand times too weak to see. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_hands.jpg",
+   "img": "w3_hands.jpg",
+   "claim": "Cracking your knuckles causes arthritis.",
+   "en": "Cracking your knuckles causes arthritis.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. A doctor cracked one hand for decades. No arthritis in either hand.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning: the shaving myth. Follow so you don't miss it.",
+  "media": "w3_silhouette.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

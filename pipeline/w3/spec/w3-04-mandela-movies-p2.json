@@ -1,0 +1,75 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-04-mandela-movies-p2",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "a": "STILL|QUOTING WRONG",
+   "b": "> PART 2/2",
+   "en": "Part two. The one everyone gets wrong.",
+   "media": "filmreel.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "STAR TREK: DOES KIRK SAY...",
+   "opts": [
+    "\"BEAM ME UP, SCOTTY\"",
+    "NEVER THAT EXACT LINE"
+   ],
+   "ans": 1,
+   "note": "!! NOT IN THE ORIGINAL SERIES",
+   "en": "Star Trek. Does Captain Kirk ever say, beam me up, Scotty?",
+   "media": "w2_earth_orbit.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Never. Not those exact words, in the whole original series. But the last one is worse.",
+   "media": "moon.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "WIZARD OF OZ: \"TOTO...\"",
+   "opts": [
+    "\"I DON'T THINK WE'RE...\"",
+    "\"I'VE A FEELING WE'RE...\""
+   ],
+   "ans": 1,
+   "note": "!! \"I'VE A FEELING\"",
+   "en": "The Wizard of Oz. Toto, I don't think we're in Kansas anymore... or, Toto, I've a feeling we're not in Kansas anymore?",
+   "media": "w3_tornado.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "I've a feeling. Toto, I've a feeling we're not in Kansas anymore.",
+   "media": "w2_oz_cover.jpg",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Which one got you? Type A or B.",
+  "media": "filmreel.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "mandela"
+}

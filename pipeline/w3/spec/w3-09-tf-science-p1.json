@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-09-tf-science-p1",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "TRUE<br>OR FALSE?",
+  "hookB": "SCHOOL MYTHS · PART 1/2",
+  "hookImg": "w3_lightning.jpg",
+  "timerLabel": "COMMENT TRUE OR FALSE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "School taught you these. True or false? Part one.",
+   "media": "w3_lightning.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_lightning.jpg",
+   "img": "w3_lightning.jpg",
+   "claim": "Lightning never strikes the same place twice.",
+   "en": "Lightning never strikes the same place twice.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "False. The Empire State Building gets hit about twenty times a year. But the next one sounds even more fake.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w2_bananas.jpg",
+   "img": "w2_bananas.jpg",
+   "claim": "Bananas are slightly radioactive.",
+   "en": "Bananas are slightly radioactive.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "vgood": true,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "True. A tiny bit of natural potassium-forty. Totally harmless.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning: the winter hat myth. Follow so you don't miss it.",
+  "media": "w3_lightning.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

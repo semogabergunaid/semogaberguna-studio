@@ -1,0 +1,73 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-19-mandela-history-p2",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "a": "STILL|BELIEVE IT?",
+   "b": "> PART 2/2",
+   "en": "Part two. The monster's real name.",
+   "media": "w3_frankenstein.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "\"FRANKENSTEIN\" IS THE NAME OF...",
+   "opts": [
+    "THE MONSTER",
+    "THE SCIENTIST"
+   ],
+   "ans": 1,
+   "note": "!! VICTOR FRANKENSTEIN",
+   "en": "Frankenstein is the name of... the monster, or the scientist?",
+   "media": "w3_frankenstein.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "The scientist. Victor Frankenstein. His creature has no name. But the last one is worse.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "\"SURVIVAL OF THE FITTEST\" WAS COINED BY...",
+   "opts": [
+    "CHARLES DARWIN",
+    "HERBERT SPENCER"
+   ],
+   "ans": 1,
+   "note": "!! SPENCER, 1864",
+   "en": "Survival of the fittest. Coined by Charles Darwin... or Herbert Spencer?",
+   "media": "w3_finches.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Herbert Spencer, in 1864. Darwin borrowed it later.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Which one got you? Type A or B. Still believe it?",
+  "media": "w3_frankenstein.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "mandela"
+}

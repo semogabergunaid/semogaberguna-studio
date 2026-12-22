@@ -1,0 +1,83 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-07-lie-history-p2",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "case": "HISTORY MYTHS · 2/2",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 1,
+  "was": "“TO PROVE IT ROUND”",
+  "big": "KNOWN",
+  "sm": "The debate was how big Earth is.",
+  "mode": "classic",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Part two. One of these is a lie.",
+   "media": "w3_santamaria.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Ancient Olympic athletes competed naked.",
+   "img": "w3_olympia.jpg",
+   "en": "One. Olympians competed naked.",
+   "media": "w3_olympia.jpg",
+   "seg": 1
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Columbus sailed to prove the Earth was round.",
+   "img": "w3_santamaria.jpg",
+   "en": "Two. Columbus sailed to prove Earth was round.",
+   "media": "w3_santamaria.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "The Statue of Liberty used to be copper-brown.",
+   "img": "w3_liberty.jpg",
+   "en": "Three. Lady Liberty used to be copper brown.",
+   "media": "w3_liberty.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number two.",
+   "seg": 4
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "Educated Europeans already knew it was round. The argument was about its size.",
+   "media": "w3_santamaria.jpg",
+   "seg": 5
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "Naked Olympians and a copper Liberty? Both true.",
+   "media": "w3_liberty.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Did you pick number two? Type yes or no. History class lied to you.",
+  "media": "w3_santamaria.jpg",
+  "seg": 7
+ },
+ "speed": 1.08,
+ "tpl": "lie"
+}

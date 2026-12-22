@@ -1,0 +1,53 @@
+# Week 3 sources (never in captions)
+
+- C01 https://www.nationalgeographic.com/science/article/december-2026-supermoon · https://skyatnightmagazine.com/news/biggest-brightest-supermoon-2026
+- C02 https://time.com/4608452/christmas-america-national-holiday/
+- C03 https://www.atlasobscura.com/articles/sweden-christmas-donald-duck-television
+- C04 https://chicago.citycast.fm/explainers/home-alone-house-winnetka · https://www.nbcchicago.com/news/local/where-is-the-home-alone-house-what-to-know-about-the-iconic-movie-home-in-the-chicago-area/3306925/
+- C05 https://www.snopes.com/fact-check/jim-carrey-torture-cia-grinch-makeup/
+- C06 https://www.boxofficemojo.com/title/tt0319343/ · https://www.the-numbers.com/movie/Elf-(2003) · https://www.rollingstone.com/movies/movie-news/elf-at-10-jon-favreau-reflects-on-buddys-magical-legacy-187068/
+- C07, C08, C10 https://en.wikipedia.org/wiki/List_of_film_misquotes · https://www.mentalfloss.com/entertainment/movies/common-movie-misquotations
+- C09 https://en.wikipedia.org/wiki/Beam_me_up,_Scotty · https://www.mentalfloss.com/entertainment/star-trek/did-captain-kirk-say-beam-me-up-scotty
+- C11 https://ocean.si.edu/ (Smithsonian Ocean, octopus) — common biology reference
+- C12 https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/ · https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html
+- C13 https://www.livescience.com/goldfish-memory.html
+- Dropped (sloth) https://slothconservation.org/myths-11-things-you-think-you-know-about-sloths/
+- Dropped (Cleopatra) https://en.wikipedia.org/wiki/Ethnicity_of_Cleopatra
+- C14 https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower · https://www.history.com/articles/eiffel-tower-survival
+- C15 https://www.npr.org/2020/12/27/950645473/whats-on-the-menu-in-ancient-pompeii-duck-goat-snail-researchers-say
+- C16 https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html
+- C17 https://www.nationalgeographic.com/history/article/ancient-greece-olympics-sports · https://olympics.com/en/news/top-ten-facts-ancient-olympic-games
+- C18 https://www.history.com/news/christopher-columbus-never-set-out-to-prove-the-earth-was-round
+- C19 https://www.acs.org/pressroom/reactions/library/the-statue-of-libertys-true-colors.html
+- C20 https://www.popsci.com/environment/cranberries-bounce-float/
+- C21 https://www.npr.org/2008/11/27/97449569/a-myth-examined-can-turkey-make-you-tired · https://www.health.harvard.edu/diet-and-nutrition/the-turkey-coma-fact-or-fiction
+- C22 https://www.weather.gov/safety/lightning-myths · https://www.livescience.com/13704-empire-state-building-lightning-strike.html
+- C23 https://en.wikipedia.org/wiki/Banana_equivalent_dose
+- C24 https://theconversation.com/mondays-medical-myth-you-lose-most-heat-through-your-head-10834
+- C25 https://hyperphysics.gsu.edu/hbase/sound/souspe2.html
+- C26 https://www.nca.gov.au/siting-and-naming-canberra
+- C27 https://www.mentalfloss.com/geography/actual-size-greenland · https://www.worldatlas.com/articles/is-greenland-larger-than-africa.html
+- C28 https://www.livescience.com/largest-desert-on-earth
+- C29 https://www.npr.org/sections/thesalt/2016/12/27/506484561/in-spain-new-year-s-eve-is-all-about-the-grapes-save-the-bubbly-for-later
+- C30 https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/
+- C31 https://en.wikipedia.org/wiki/Joya_no_Kane · https://kiyomizudera.or.jp/en/visit/the_new_year_eve_bells
+- C32 https://www.lboro.ac.uk/media-centre/press-releases/2026/march/lady-day-march-25-was-start-of-year-until-1752/
+- C33 https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/
+- C34 https://lemelson.mit.edu/resources/george-de-mestral
+- C35 https://lemelson.mit.edu/resources/percy-spencer
+- C36 https://www.livescience.com/health/090722-body-glow.html
+- C37 https://www.scientificamerican.com/article/crack-research/
+- C38 https://www.gi.alaska.edu/alaska-science-forum/why-doesnt-stomach-digest-itself
+- C39 https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/hair-removal/faq-20058427
+- C40 https://www.snopes.com/fact-check/trees-vs-stars/ · https://www.nature.com/articles/525170a
+- C41 https://solar-center.stanford.edu/SID/activities/GreenSun · https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html
+- C42 https://www.history.com/news/did-marie-antoinette-really-say-let-them-eat-cake
+- C43 https://quoteinvestigator.com/2016/07/14/watson/
+- C44 https://www.mentalfloss.com/literature/books/10-monstrous-facts-about-frankenstein
+- C45 https://www.darwinproject.ac.uk/survival-of-the-fittest
+- C46 https://www.smithsonianmag.com/science-nature/on-dinosaur-time-65556840/
+- C47 https://www.amnh.org/explore/videos/dinosaurs-and-fossils/why-isn-t-pterodactyl-a-dinosaur
+- C48 https://www.worldatlas.com/geography/which-is-the-first-place-to-experience-new-year-s-eve.html
+- C49 https://www.npr.org/2024/07/04/nx-s1-5027826/fireworks-history-ancient-china-revolutionary-america
+- C50 https://www.nationalgeographic.com/history/history-magazine/article/origin-champagne-france-bubbles
+- Demand scan: TikHub YouTube Shorts search (this month, by views), 22 Dec 2026 — see stillbelieve/reports/week-2.md §7.

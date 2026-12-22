@@ -1,0 +1,83 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-14-lie-inventions",
+ "n_segs": 8,
+ "theme": "gold",
+ "meta": {
+  "case": "INVENTIONS",
+  "hook": "SPOT<br>THE LIE",
+  "lie": 1,
+  "was": "“NASA”",
+  "big": "BURRS",
+  "sm": "George de Mestral, patented 1955.",
+  "mode": "classic",
+  "timerLabel": "WHICH ONE IS THE LIE? 1, 2 OR 3"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "One of these inventions is a lie.",
+   "media": "w3_bubblewrap.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "Bubble wrap started as a failed wallpaper.",
+   "img": "w3_bubblewrap.jpg",
+   "en": "One. Bubble wrap began as wallpaper.",
+   "media": "w3_bubblewrap.jpg",
+   "seg": 1
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "NASA invented Velcro.",
+   "img": "w3_burdock.jpg",
+   "en": "Two. NASA invented Velcro.",
+   "media": "w3_burdock.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "s",
+   "hold": 0.12,
+   "s": "The microwave oven began with a melted chocolate bar.",
+   "img": "w3_magnetron.jpg",
+   "en": "Three. The microwave began with a melted chocolate bar.",
+   "media": "w3_magnetron.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 2,
+   "kind": "timer"
+  },
+  {
+   "kind": "reveal",
+   "hold": 0.15,
+   "en": "Number two.",
+   "seg": 4
+  },
+  {
+   "kind": "fix",
+   "hold": 0.35,
+   "en": "A Swiss engineer invented it after burrs stuck to his dog. NASA just used it.",
+   "media": "w3_burdock.jpg",
+   "seg": 5
+  },
+  {
+   "kind": "true",
+   "hold": 0.3,
+   "en": "The wallpaper and the melted chocolate? Both true.",
+   "media": "w3_bubblewrap.jpg",
+   "seg": 6
+  }
+ ],
+ "end": {
+  "en": "Send this to the friend who said NASA.",
+  "media": "w3_bubblewrap.jpg",
+  "seg": 7
+ },
+ "speed": 1.08,
+ "tpl": "lie"
+}

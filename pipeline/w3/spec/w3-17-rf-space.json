@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-17-rf-space",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "WRONG<br>COLOUR?",
+  "hookB": "REAL OR FAKE · SPACE",
+  "hookImg": "w3_sunwhite.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "You've been drawing the Sun the wrong colour.",
+   "media": "w3_sunwhite.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_forest.jpg",
+   "img": "w3_forest.jpg",
+   "claim": "Earth has more trees than the Milky Way has stars.",
+   "en": "Earth has more trees than the Milky Way has stars.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. About three trillion trees. Up to four hundred billion stars. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_sunwhite.jpg",
+   "img": "w3_sunwhite.jpg",
+   "claim": "The Sun is yellow.",
+   "en": "The Sun is yellow.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. It's white. Our air makes it look yellow.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Send this to someone who draws it yellow. You've been drawing the Sun the wrong colour.",
+  "media": "w3_sunwhite.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

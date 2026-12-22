@@ -77,7 +77,7 @@ function frame(t) {
   $('#hook .l1').style.transform = `scale(${lerp(1.25, 1, eo(seg(t, 0, .45)))})`;
   $('#hook .row').style.opacity = seg(t, .4, .7);
   $('#hook .row').style.transform = `translateY(${(1 - eo(seg(t, .4, .8))) * 40}px)`;
-  $('#title').style.opacity = seg(t, hook.t0 + hook.dur - .3, hook.t0 + hook.dur);
+  $('#title').style.opacity = seg(t, hook.t0 + hook.dur - .3, hook.t0 + hook.dur) * (1 - seg(t, END - .35, END));
   $('#head').style.opacity = 1;
   const inFix = fix && t >= fix.t0 && t < fix.t0 + fix.dur;
   cards.forEach((c, i) => {
@@ -85,12 +85,12 @@ function frame(t) {
     const out = fix ? seg(t, fix.t0 - .1, fix.t0 + .2) * (1 - seg(t, fix.t0 + fix.dur - .2, fix.t0 + fix.dur + .1)) : 0;
     // timer motion: spotlight cycles 1-2-3 while the clock runs (ALL mode keeps the cards readable)
     const inT = t >= gap.t0 && t < gap.t0 + gap.dur;
-    const spot = inT ? Math.floor((t - gap.t0) / .5) % st.length === i : false;
-    const active = (!ALL && t >= s.t0 && t < s.t0 + s.dur) || (ALL && spot);
+    const spot = inT ? Math.floor((t - gap.t0) / .5) % st.length === i : false;  // spotlight runs in both modes (week 3: classic no longer dims)
+    const active = (!ALL && t >= s.t0 && t < s.t0 + s.dur) || spot;
     const dimmed = (t >= rev.t0 + .25 && i !== M.lie && !(tru && t >= tru.t0)) ? .45 : 1;
-    c.style.opacity = p * (1 - out) * dimmed;
-    c.style.transform = `translateX(${(1 - eo(p)) * (i % 2 ? 900 : -900)}px) rotate(${ROT[i] + (1 - eo(p)) * 8}deg) scale(${active ? (ALL ? 1.06 : 1.03) : 1})`;
-    c.style.boxShadow = ALL && spot ? '0 0 0 6px var(--accent), 0 18px 36px rgba(0,0,0,.6)' : '';
+    c.style.opacity = p * (1 - out) * dimmed * (1 - seg(t, END - .35, END));  // cards clear before the end card (22 Dec)
+    c.style.transform = `translateX(${(1 - eo(p)) * (i % 2 ? 900 : -900)}px) rotate(${ROT[i] + (1 - eo(p)) * 8}deg) scale(${active ? (spot ? 1.06 : 1.03) : 1})`;
+    c.style.boxShadow = spot ? '0 0 0 6px var(--accent), 0 18px 36px rgba(0,0,0,.6)' : '';
     c.style.zIndex = active ? 5 : 1;
     const sp = i === M.lie ? seg(t, rev.t0 + .22, rev.t0 + .42) : (tru ? seg(t, tru.t0 + .18 + i * .15, tru.t0 + .38 + i * .15) : 0);
     stamps[i].style.opacity = sp * .92;
@@ -102,8 +102,8 @@ function frame(t) {
   if (fix) $('#fix .sm').style.opacity = seg(t, fix.t0 + .6, fix.t0 + 1.0);
   // timer: berkas diredupkan
   const tg = t >= gap.t0 && t < gap.t0 + gap.dur;
-  $('#dim').style.opacity = tg && !ALL ? seg(t, gap.t0, gap.t0 + .25) * (1 - seg(t, gap.t0 + gap.dur - .2, gap.t0 + gap.dur)) * .93 : 0;
-  timer(t, tg ? gap : null, ALL ? 1180 : 830, M.timerLabel || 'WHICH ONE IS THE LIE?');
+  $('#dim').style.opacity = false ? seg(t, gap.t0, gap.t0 + .25) * (1 - seg(t, gap.t0 + gap.dur - .2, gap.t0 + gap.dur)) * .93 : 0;
+  timer(t, tg ? gap : null, 1180, M.timerLabel || 'WHICH ONE IS THE LIE?');
   document.getElementById('sb-timer').style.zIndex = 45;
 }
 boot(frame);

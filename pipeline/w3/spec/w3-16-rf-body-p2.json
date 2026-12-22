@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw3/vo",
+ "prefix": "w3-16-rf-body-p2",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "REAL<br>OR FAKE?",
+  "hookB": "YOUR BODY · PART 2/2",
+  "hookImg": "w3_razor.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Part two. You've believed this one for years.",
+   "media": "w3_razor.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_stomach.jpg",
+   "img": "w3_stomach.jpg",
+   "claim": "Your stomach grows a new lining every few days.",
+   "en": "Your stomach grows a new lining every few days.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. Otherwise its own acid would eat it. But the last one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w3_razor.jpg",
+   "img": "w3_razor.jpg",
+   "claim": "Shaving makes hair grow back thicker.",
+   "en": "Shaving makes hair grow back thicker.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. The cut tip just feels blunt. Same hair.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Did the shaving one get you? Type yes or no. You've believed it for years.",
+  "media": "w3_razor.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}
