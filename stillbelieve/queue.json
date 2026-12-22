@@ -1053,9 +1053,14 @@
   "credits": [
    "String of tinsel on Christmas tree.jpg — Jennifer C. — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:String_of_tinsel_on_Christmas_tree.jpg"
   ],
-  "status": "approved",
+  "status": "posted",
   "approved_at": "2026-12-15T11:27+07:00",
-  "note": "owner approved in chat (\"oke gas aja\")"
+  "note": "owner approved in chat (\"oke gas aja\")",
+  "media_id": "18200961502401116",
+  "posted_at": "2026-12-23T06:46:21+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhRQ7NkhiEE/"
  },
  {
   "id": "w2-20-ladder-geo",
