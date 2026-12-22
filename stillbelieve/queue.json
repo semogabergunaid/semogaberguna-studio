@@ -753,8 +753,9 @@
   "permalink": "https://www.instagram.com/reel/DhIP9lfggWL/",
   "xpost": {
    "tiktok": "6b266f0e4d1fecd24aa909ce",
-   "youtube": "error:direct1:quota video uploads per day"
-  }
+   "youtube": "yt:Tj2lo27t9VA"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "w2-10-tf-xmas-p2",
@@ -1028,7 +1029,11 @@
   "posted_at": "2026-12-22T18:46:01+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhP-f2kvE7h/"
+  "permalink": "https://www.instagram.com/reel/DhP-f2kvE7h/",
+  "xpost": {
+   "tiktok": "6b2a639f450091ed1504b638",
+   "youtube": "error:buffer daily limit 1/day"
+  }
  },
  {
   "id": "w2-19-rf-xmasworld-p2",
