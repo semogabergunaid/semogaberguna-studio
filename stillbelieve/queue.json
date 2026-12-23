@@ -848,8 +848,9 @@
   "permalink": "https://www.instagram.com/reel/DhK0wnKpEF7/",
   "xpost": {
    "tiktok": "6b27c09bcdca2b4c2a7f4d7f",
-   "youtube": "error:direct1:quota video uploads per day"
-  }
+   "youtube": "yt:psDwdmablW4"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "w2-13-qf-food-p2",
@@ -1124,7 +1125,11 @@
   "posted_at": "2026-12-23T18:44:45+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhSjIv1pfMa/"
+  "permalink": "https://www.instagram.com/reel/DhSjIv1pfMa/",
+  "xpost": {
+   "tiktok": "6b2bb51894b4108ea4439c69",
+   "youtube": "error:buffer-daily-limit-1"
+  }
  },
  {
   "id": "w3-01-rf-xmaseve",
