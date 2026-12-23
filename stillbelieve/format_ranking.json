@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "ranking": [
   {
    "format": "Real/Fake",
@@ -12,14 +12,14 @@
    "reels": 5
   },
   {
-   "format": "1% vs 99%",
-   "avg_score": 0.128,
-   "reels": 4
-  },
-  {
    "format": "Quick-fire",
    "avg_score": 0.1176,
    "reels": 2
+  },
+  {
+   "format": "1% vs 99%",
+   "avg_score": 0.1135,
+   "reels": 5
   },
   {
    "format": "True/False",
@@ -45,6 +45,11 @@
    "format": "Fact/Myth",
    "avg_score": 0.0774,
    "reels": 1
+  },
+  {
+   "format": "Myth/Fact",
+   "avg_score": 0.0769,
+   "reels": 2
   }
  ]
 }
