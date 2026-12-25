@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "ranking": [
   {
    "format": "Real/Fake",
@@ -22,14 +22,14 @@
    "reels": 4
   },
   {
-   "format": "Spot the Lie",
-   "avg_score": 0.1107,
-   "reels": 6
+   "format": "1% vs 99%",
+   "avg_score": 0.1094,
+   "reels": 7
   },
   {
-   "format": "1% vs 99%",
-   "avg_score": 0.1104,
-   "reels": 6
+   "format": "Spot the Lie",
+   "avg_score": 0.1062,
+   "reels": 7
   },
   {
    "format": "Which Came First",
