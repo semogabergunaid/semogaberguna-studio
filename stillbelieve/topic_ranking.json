@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "reels_scored": 40,
  "topics": [
   {
@@ -58,8 +58,8 @@
   },
   {
    "topic": "geography",
-   "score": 24.9,
-   "raw": 12.4,
+   "score": 25.1,
+   "raw": 12.6,
    "reels": 4
   },
   {
@@ -70,16 +70,16 @@
   },
   {
    "topic": "pop culture",
-   "score": 21.0,
-   "raw": 14.5,
+   "score": 20.9,
+   "raw": 14.4,
    "reels": 9
   }
  ],
  "angles": [
   {
    "angle": "mental map",
-   "score": 40.5,
-   "raw": 21.4,
+   "score": 40.7,
+   "raw": 22.2,
    "reels": 1
   },
   {
@@ -114,8 +114,8 @@
   },
   {
    "angle": "mandela effect",
-   "score": 34.2,
-   "raw": 18.3,
+   "score": 34.0,
+   "raw": 18.0,
    "reels": 2
   },
   {
@@ -209,14 +209,14 @@
    "topic": "pop culture"
   },
   {
-   "id": "r3b-mandela-p2",
-   "score": 24.5,
-   "topic": "pop culture"
-  },
-  {
    "id": "r1-ladder-animals",
    "score": 24.1,
    "topic": "animals"
+  },
+  {
+   "id": "r3b-mandela-p2",
+   "score": 23.8,
+   "topic": "pop culture"
   },
   {
    "id": "r14a-exam-p1",
@@ -230,7 +230,7 @@
   },
   {
    "id": "w2-20-ladder-geo",
-   "score": 21.4,
+   "score": 22.2,
    "topic": "geography"
   },
   {
