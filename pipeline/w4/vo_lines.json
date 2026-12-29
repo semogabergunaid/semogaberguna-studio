@@ -1,0 +1,68 @@
+{
+ "w4-02-rf-newyear-world": [
+  "You think the whole world hits 2027 tonight.",
+  "Samoa once skipped a whole day.",
+  "Real. In 2011, it jumped from December twenty-ninth to the thirty-first. But the next one fools almost everyone.",
+  "Every country starts its new year on 1 January.",
+  "Fake. Ethiopia's New Year is in September. There, it's 2019.",
+  "Send this before midnight. Not everyone hits 2027 tonight."
+ ],
+ "w4-05-tf-january": [
+  "You fall for this every January.",
+  "A 2021 calendar works perfectly for 2027.",
+  "True. Both start on a Friday, and neither is a leap year. But the next one fools almost everyone.",
+  "Science proved Blue Monday is the saddest day of the year.",
+  "False. It started as a travel company's press release in 2005.",
+  "Still believe in Blue Monday? Type yes or no."
+ ],
+ "w4-08-rf-food": [
+  "Your mum lied to you about carrots.",
+  "Tomatoes were once sold as medicine pills.",
+  "Real. Tomato pills were sold as medicine in the 1830s. But the next one fools almost everyone.",
+  "Carrots help you see in the dark.",
+  "Fake. Britain spread that story in World War Two, to hide its radar.",
+  "Still eating carrots for night vision? Type yes or no. Your mum lied to you about carrots."
+ ],
+ "w4-11-rf-perihelion": [
+  "You've got winter backwards.",
+  "Earth is closest to the Sun in January.",
+  "Real. Right now. About five million kilometres closer than in July. But the next one fools almost everyone.",
+  "There's no gravity on the Space Station.",
+  "Fake. Gravity up there is about ninety percent of Earth's. Astronauts float because they're falling.",
+  "Send this to someone who blames winter on distance. You've got winter backwards."
+ ],
+ "w4-12-mandela-sayings-p1": [
+  "You've been saying these wrong. Part one.",
+  "The Bible. Money is the root of all evil... or, the love of money is?",
+  "The love of money. But the next one fools almost everyone.",
+  "Curiosity killed the cat... or, care killed the cat?",
+  "Care. Ben Jonson, 1598. Care meant worry.",
+  "Part two tomorrow morning: the pudding. Follow for it."
+ ],
+ "w4-13-mandela-sayings-p2": [
+  "Part two. The one everyone cuts short.",
+  "The proof is in the pudding... or, the proof of the pudding is in the eating?",
+  "In the eating. You only know a pudding is good by tasting it. But the last one is worse.",
+  "Churchill in 1940. I have nothing to offer but blood, sweat and tears... or, blood, toil, tears and sweat?",
+  "Blood, toil, tears and sweat. Four words, not three.",
+  "Which one got you? Type A or B. You've been saying these wrong."
+ ],
+ "w4-17-rf-animals": [
+  "Cartoons lied to you about this animal.",
+  "Koala fingerprints look almost exactly like ours.",
+  "Real. Even under a microscope, experts struggle to tell them apart. But the next one fools almost everyone.",
+  "Bulls charge because they hate the colour red.",
+  "Fake. Bulls can't even see red. It's the moving cape.",
+  "Send this to someone who still believes the red cape. Cartoons lied to you about this animal."
+ ],
+ "w4-20-ladder-geo": [
+  "Your map is lying. Can you pass level three?",
+  "Level one. Australia's capital?",
+  "Canberra. Not Sydney. Level two fools half of you.",
+  "Level two. How much bigger is Africa than Greenland?",
+  "Fourteen times. Level three? Only one percent.",
+  "Level three. The biggest desert on Earth?",
+  "Antarctica. Deserts are about rain, not heat.",
+  "Send this to someone who said Sydney."
+ ]
+}

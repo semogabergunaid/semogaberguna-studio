@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw4/vo",
+ "prefix": "w4-17-rf-animals",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "CARTOONS<br>LIED?",
+  "hookB": "REAL OR FAKE · ANIMALS",
+  "hookImg": "w4_bull2.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "Cartoons lied to you about this animal.",
+   "media": "w4_bull2.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "koala.jpg",
+   "img": "koala.jpg",
+   "claim": "Koala fingerprints look almost exactly like ours.",
+   "en": "Koala fingerprints look almost exactly like ours.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. Even under a microscope, experts struggle to tell them apart. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w4_bull2.jpg",
+   "img": "w4_bull2.jpg",
+   "claim": "Bulls charge because they hate the colour red.",
+   "en": "Bulls charge because they hate the colour red.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. Bulls can't even see red. It's the moving cape.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Send this to someone who still believes the red cape. Cartoons lied to you about this animal.",
+  "media": "w4_bull2.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

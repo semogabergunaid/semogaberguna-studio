@@ -1,0 +1,15 @@
+{
+ "w4-01-lie-inventions":    {"from": "w3-14-lie-inventions",     "slot": "2026-12-31T07:00:00+07:00"},
+ "w4-03-rf-newyear-p1":     {"from": "w3-12-rf-newyear-p1",      "slot": "2026-12-31T19:00:00+07:00"},
+ "w4-04-rf-newyear-p2":     {"from": "w3-13-rf-newyear-p2",      "slot": "2027-01-01T07:00:00+07:00"},
+ "w4-06-mandela-movies-p1": {"from": "w3-03-mandela-movies-p1",  "slot": "2027-01-01T19:00:00+07:00"},
+ "w4-07-mandela-movies-p2": {"from": "w3-04-mandela-movies-p2",  "slot": "2027-01-02T07:00:00+07:00"},
+ "w4-09-rf-body-p1":        {"from": "w3-15-rf-body-p1",         "slot": "2027-01-02T19:00:00+07:00"},
+ "w4-10-rf-body-p2":        {"from": "w3-16-rf-body-p2",         "slot": "2027-01-03T07:00:00+07:00"},
+ "w4-14-rf-space":          {"from": "w3-17-rf-space",           "slot": "2027-01-04T12:00:00+07:00", "yt_title": "Can you guess the Sun's real colour?", "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-A yt_title: challenge question"},
+ "w4-15-lie-history-p1":    {"from": "w3-06-lie-history-p1",     "slot": "2027-01-04T19:00:00+07:00"},
+ "w4-16-lie-history-p2":    {"from": "w3-07-lie-history-p2",     "slot": "2027-01-05T07:00:00+07:00"},
+ "w4-18-tf-science-p1":     {"from": "w3-09-tf-science-p1",      "slot": "2027-01-05T19:00:00+07:00"},
+ "w4-19-tf-science-p2":     {"from": "w3-10-tf-science-p2",      "slot": "2027-01-06T07:00:00+07:00"},
+ "w4-21-rf-animals":        {"from": "w3-05-rf-animals",         "slot": "2027-01-06T19:00:00+07:00"}
+}

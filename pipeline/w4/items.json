@@ -1,0 +1,178 @@
+[
+ {
+  "id": "w4-02-rf-newyear-world",
+  "tpl": "rapid",
+  "title": "New Year around the world: real or fake",
+  "format": "Real/Fake",
+  "topic": "seasonal",
+  "angle": "new year around the world",
+  "slot": "2026-12-31T12:00:00+07:00",
+  "yt_title": "Did Samoa really skip a whole day in 2011?",
+  "caption": "New Year real or fake: did Samoa really skip a whole day of the calendar? Does every country start its year on 1 January?\n\nComment REAL or FAKE, then send it to a friend before midnight.\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 9,
+   "belief": 9,
+   "emotion": 7,
+   "share": 8,
+   "comment": 7,
+   "visual": 6,
+   "total": 46
+  },
+  "mix": "test",
+  "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-B yt_title: myth question"
+ },
+ {
+  "id": "w4-05-tf-january",
+  "tpl": "rapid",
+  "title": "January myths: true or false",
+  "format": "True/False",
+  "topic": "seasonal",
+  "angle": "new year myths",
+  "slot": "2027-01-01T12:00:00+07:00",
+  "yt_title": "Can you spot the January myth everyone believes?",
+  "caption": "New Year true or false: does an old 2021 calendar really work for 2027? Is Blue Monday really the saddest day of the year?\n\nStill believe in Blue Monday? Type yes or no.\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 9,
+   "belief": 9,
+   "emotion": 7,
+   "share": 7,
+   "comment": 7,
+   "visual": 6,
+   "total": 45
+  },
+  "mix": "winner",
+  "ab_test": "AB5-A yt_title: challenge question"
+ },
+ {
+  "id": "w4-08-rf-food",
+  "tpl": "rapid",
+  "title": "Food myths: real or fake",
+  "format": "Real/Fake",
+  "topic": "food",
+  "angle": "food myths",
+  "slot": "2027-01-02T12:00:00+07:00",
+  "yt_title": "Do carrots really help you see in the dark?",
+  "caption": "Food real or fake: were tomatoes really sold as medicine? Do carrots actually help you see in the dark?\n\nStill eating carrots for night vision? Type yes or no.\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 10,
+   "belief": 10,
+   "emotion": 7,
+   "share": 8,
+   "comment": 8,
+   "visual": 6,
+   "total": 49
+  },
+  "mix": "test",
+  "ab_test": "AB3-B hook: accusation; AB5-B yt_title: myth question"
+ },
+ {
+  "id": "w4-11-rf-perihelion",
+  "tpl": "rapid",
+  "title": "Space myths: real or fake",
+  "format": "Real/Fake",
+  "topic": "space",
+  "angle": "space myths",
+  "slot": "2027-01-03T12:00:00+07:00",
+  "yt_title": "Is Earth really closest to the Sun in January?",
+  "caption": "Space real or fake: is Earth really closest to the Sun in January? Is there really no gravity on the Space Station?\n\nComment REAL or FAKE, then send it to someone who blames winter on distance.\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 10,
+   "belief": 10,
+   "emotion": 7,
+   "share": 8,
+   "comment": 7,
+   "visual": 7,
+   "total": 49
+  },
+  "mix": "test",
+  "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-B yt_title: myth question"
+ },
+ {
+  "id": "w4-12-mandela-sayings-p1",
+  "tpl": "mandela",
+  "title": "Sayings you get wrong, part 1",
+  "format": "Mandela Effect",
+  "topic": "language",
+  "angle": "misquotes",
+  "slot": "2027-01-03T19:00:00+07:00",
+  "yt_title": "Does the Bible say \"Money is the root of all evil\"?",
+  "caption": "Sayings you've been getting wrong, part 1: the root of all evil and the curious cat. Be honest, which one got you?\n\nType A or B. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 10,
+   "belief": 9,
+   "emotion": 8,
+   "share": 8,
+   "comment": 8,
+   "visual": 5,
+   "total": 48
+  },
+  "mix": "winner",
+  "series": "sayings 1/2"
+ },
+ {
+  "id": "w4-13-mandela-sayings-p2",
+  "tpl": "mandela",
+  "title": "Sayings you get wrong, part 2",
+  "format": "Mandela Effect",
+  "topic": "language",
+  "angle": "misquotes",
+  "slot": "2027-01-04T07:00:00+07:00",
+  "yt_title": "Did Churchill really say \"blood, sweat and tears\"?",
+  "caption": "Sayings you've been getting wrong, part 2: the pudding and Churchill's famous line.\n\nType A or B: which one got you?\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 9,
+   "belief": 9,
+   "emotion": 8,
+   "share": 8,
+   "comment": 8,
+   "visual": 5,
+   "total": 47
+  },
+  "mix": "winner",
+  "series": "sayings 2/2"
+ },
+ {
+  "id": "w4-17-rf-animals",
+  "tpl": "rapid",
+  "title": "Animal myths: real or fake",
+  "format": "Real/Fake",
+  "topic": "animals",
+  "angle": "animal myths",
+  "slot": "2027-01-05T12:00:00+07:00",
+  "yt_title": "Do bulls really hate the colour red?",
+  "caption": "Animal real or fake: do koalas really have fingerprints like ours? Do bulls really hate the colour red?\n\nComment REAL or FAKE, then send it to someone who still believes the red cape.\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 10,
+   "belief": 10,
+   "emotion": 7,
+   "share": 8,
+   "comment": 7,
+   "visual": 7,
+   "total": 49
+  },
+  "mix": "test",
+  "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-B yt_title: myth question"
+ },
+ {
+  "id": "w4-20-ladder-geo",
+  "tpl": "ladder",
+  "title": "Your map is lying: can you pass level 3?",
+  "format": "1% vs 99%",
+  "topic": "geography",
+  "angle": "mental map",
+  "slot": "2027-01-06T12:00:00+07:00",
+  "yt_title": "Can only 1% pass this map quiz?",
+  "caption": "Your map has been lying to you: Australia's capital, Greenland versus Africa, and the biggest desert on Earth.\n\nType 1, 2 or 3: the level that got you. Then send it to someone who said Sydney.\n\nSTILL BELIEVE?",
+  "topic_score": {
+   "universal": 10,
+   "belief": 9,
+   "emotion": 7,
+   "share": 8,
+   "comment": 7,
+   "visual": 7,
+   "total": 48
+  },
+  "mix": "test",
+  "ab_test": "AB4-B end CTA: share; AB5-A yt_title: challenge question; ladder tease test"
+ }
+]

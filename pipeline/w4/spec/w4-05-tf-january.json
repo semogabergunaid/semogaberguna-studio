@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw4/vo",
+ "prefix": "w4-05-tf-january",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "TRUE OR FALSE?",
+  "hookA": "JANUARY<br>MYTH?",
+  "hookB": "TRUE OR FALSE · NEW YEAR",
+  "hookImg": "w4_rainy.jpg",
+  "timerLabel": "COMMENT TRUE OR FALSE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "You fall for this every January.",
+   "media": "w4_rainy.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w4_calendar.jpg",
+   "img": "w4_calendar.jpg",
+   "claim": "A 2021 calendar works perfectly for 2027.",
+   "en": "A 2021 calendar works perfectly for 2027.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 0,
+   "verdict": "TRUE",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "True. Both start on a Friday, and neither is a leap year. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w4_rainy.jpg",
+   "img": "w4_rainy.jpg",
+   "claim": "Science proved Blue Monday is the saddest day of the year.",
+   "en": "Science proved Blue Monday is the saddest day of the year.",
+   "opts": [
+    "TRUE",
+    "FALSE"
+   ],
+   "ans": 1,
+   "verdict": "FALSE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "False. It started as a travel company's press release in 2005.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Still believe in Blue Monday? Type yes or no.",
+  "media": "w4_rainy.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

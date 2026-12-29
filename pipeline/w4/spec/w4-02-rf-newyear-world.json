@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw4/vo",
+ "prefix": "w4-02-rf-newyear-world",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "NOT<br>TONIGHT?",
+  "hookB": "REAL OR FAKE · NEW YEAR",
+  "hookImg": "w4_earth.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "You think the whole world hits 2027 tonight.",
+   "media": "w4_earth.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w4_samoa.jpg",
+   "img": "w4_samoa.jpg",
+   "claim": "Samoa once skipped a whole day.",
+   "en": "Samoa once skipped a whole day.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. In 2011, it jumped from December twenty-ninth to the thirty-first. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w4_lalibela.jpg",
+   "img": "w4_lalibela.jpg",
+   "claim": "Every country starts its new year on 1 January.",
+   "en": "Every country starts its new year on 1 January.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. Ethiopia's New Year is in September. There, it's 2019.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Send this before midnight. Not everyone hits 2027 tonight.",
+  "media": "w4_earth.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

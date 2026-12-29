@@ -1,0 +1,75 @@
+{
+ "vo_dir": "/home/claude/sb/sbw4/vo",
+ "prefix": "w4-13-mandela-sayings-p2",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "a": "STILL|SAYING IT WRONG",
+   "b": "> PART 2/2",
+   "en": "Part two. The one everyone cuts short.",
+   "media": "w4_pudding.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "THE ORIGINAL SAYING...",
+   "opts": [
+    "\"THE PROOF IS IN THE PUDDING\"",
+    "\"...IS IN THE EATING\""
+   ],
+   "ans": 1,
+   "note": "!! PROOF OF THE PUDDING IS IN THE EATING",
+   "en": "The proof is in the pudding... or, the proof of the pudding is in the eating?",
+   "media": "w4_pudding.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "In the eating. You only know a pudding is good by tasting it. But the last one is worse.",
+   "media": "w4_pudding.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "CHURCHILL, 1940...",
+   "opts": [
+    "\"BLOOD, SWEAT AND TEARS\"",
+    "\"BLOOD, TOIL, TEARS AND SWEAT\""
+   ],
+   "ans": 1,
+   "note": "!! FOUR WORDS, NOT THREE",
+   "en": "Churchill in 1940. I have nothing to offer but blood, sweat and tears... or, blood, toil, tears and sweat?",
+   "media": "w4_westminster.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Blood, toil, tears and sweat. Four words, not three.",
+   "media": "w4_westminster.jpg",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Which one got you? Type A or B. You've been saying these wrong.",
+  "media": "w4_pudding.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "mandela"
+}

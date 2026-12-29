@@ -1,0 +1,81 @@
+{
+ "vo_dir": "/home/claude/sb/sbw4/vo",
+ "prefix": "w4-11-rf-perihelion",
+ "n_segs": 6,
+ "theme": "silver",
+ "meta": {
+  "series": "REAL OR FAKE?",
+  "hookA": "WINTER<br>BACKWARDS?",
+  "hookB": "REAL OR FAKE · SPACE",
+  "hookImg": "w4_sun.jpg",
+  "timerLabel": "COMMENT REAL OR FAKE"
+ },
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "en": "You've got winter backwards.",
+   "media": "w4_sun.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w4_earth.jpg",
+   "img": "w4_earth.jpg",
+   "claim": "Earth is closest to the Sun in January.",
+   "en": "Earth is closest to the Sun in January.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 0,
+   "verdict": "REAL",
+   "vgood": true,
+   "seg": 1
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Real. Right now. About five million kilometres closer than in July. But the next one fools almost everyone.",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "media": "w4_iss.jpg",
+   "img": "w4_iss.jpg",
+   "claim": "There's no gravity on the Space Station.",
+   "en": "There's no gravity on the Space Station.",
+   "opts": [
+    "REAL",
+    "FAKE"
+   ],
+   "ans": 1,
+   "verdict": "FAKE",
+   "vgood": false,
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Fake. Gravity up there is about ninety percent of Earth's. Astronauts float because they're falling.",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Send this to someone who blames winter on distance. You've got winter backwards.",
+  "media": "w4_sun.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "rapid"
+}

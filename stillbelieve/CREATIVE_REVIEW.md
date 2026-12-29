@@ -63,3 +63,14 @@ List which scorecard items best predicted the winners and which didn't; adjust t
 - `lie.html`: classic mode keeps the cards readable during the timer (no dim), spotlight cycles 1-2-3, timer under the cards.
   This is the fix for the "slow lie" weakness: short statements (≤ 7 spoken words), VO 1.08×, 2 s timer, reveal 11–12 s.
 - wcf versus section was fixed on 15 Dec (alternating spotlight + push-in); WCF stays paused (old-history timelines underperformed).
+
+## 9. Week 4 changes (29 Dec 2026, pipeline/w4)
+- Calibration: week 3 never aired, so the 22 Dec scorecard is still uncalibrated. Last week's scores vs results: w2-18 87 → 159 views /
+  11.1 s (best), w2-20 88 → 117 / 8.8 s, w2-17 85 → 116 / 8.1 s, w2-21 84 → 24 / 4.5 s (a retired format scored too high), w2-19 81 → 12.
+  Item 3 (retention) still predicts best; formats with a < 6 s history are now capped at 70 (= rework).
+- Retention item: a ladder answer without a tease scores max 10/15 (w2-17/w2-20 lost viewers 0.4–1.5 s after answer 1). w4-20 is the
+  w3-11 ladder rebuilt with teases on answers 1 and 2 and shorter questions (32.8 s).
+- YouTube title is part of the review: the 12:00 reel's yt_title must state the famous belief as a yes/no question (or the AB5 challenge
+  arm); ≤ 60 characters.
+- Template weaknesses from §6: wcf versus section (fixed 15 Dec) and slow lie reels (classic v2, 22 Dec) — no new wcf or lie renders
+  this week; the reused w3 lie reels use classic v2 (reveal 11.0–11.9 s).

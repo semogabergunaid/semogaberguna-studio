@@ -1150,7 +1150,8 @@
   "score": 79,
   "ab_test": "AB3-A hook: neutral label",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; Christmas-only, retired 29 Dec"
  },
  {
   "id": "w3-02-lie-xmasmovies",
@@ -1170,7 +1171,8 @@
   "credits": [
    "Home Alone House 2026.jpg — Kidfly182 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Home_Alone_House_2026.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; Christmas-only, retired 29 Dec"
  },
  {
   "id": "w3-03-mandela-movies-p1",
@@ -1192,7 +1194,8 @@
    "Great White Shark (14730796397).jpg — Elias Levy — CC BY — https://commons.wikimedia.org/wiki/File:Great_White_Shark_(14730796397).jpg",
    "Assorted Chocolate Collection.jpg — Jade1231 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Assorted_Chocolate_Collection.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-06-mandela-movies-p1"
  },
  {
   "id": "w3-04-mandela-movies-p2",
@@ -1212,7 +1215,8 @@
   "credits": [
    "35mm Film Container or Can Ferrania.png — mannyisdead on Deviantart — CC BY — https://commons.wikimedia.org/wiki/File:35mm_Film_Container_or_Can_Ferrania.png"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-07-mandela-movies-p2"
  },
  {
   "id": "w3-05-rf-animals",
@@ -1232,7 +1236,8 @@
   "credits": [
    "Poulpe (Octopus) (Ifremer 00618-73015 - 28886).jpg — Jerome Paillet (IFREMER, Laboratoire d'Océanographie Physique et Spatiale, Centre Bretagne - ZI de la Pointe du Diable - — CC BY — https://commons.wikimedia.org/wiki/File:Poulpe_(Octopus)_(Ifremer_00618-73015_-_28886).jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-21-rf-animals"
  },
  {
   "id": "w3-06-lie-history-p1",
@@ -1252,7 +1257,8 @@
   "credits": [
    "Food Drink counter, Pompeii (9081278898).jpg — Larry from Charlottetown, PEI, Canada — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Food_Drink_counter,_Pompeii_(9081278898).jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-15-lie-history-p1"
  },
  {
   "id": "w3-07-lie-history-p2",
@@ -1273,7 +1279,8 @@
    "Statue-of-Liberty-head-close-up-September-2014.jpg — Acediscovery — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Statue-of-Liberty-head-close-up-September-2014.jpg",
    "Olympia Stadium 01.jpg — Ronny Siegel — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Olympia_Stadium_01.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-16-lie-history-p2"
  },
  {
   "id": "w3-08-rf-xmasfood",
@@ -1293,7 +1300,8 @@
   "credits": [
    "Roast turkey from fall season.jpg — Jim, the Photographer — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Roast_turkey_from_fall_season.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; Christmas-only, retired 29 Dec"
  },
  {
   "id": "w3-09-tf-science-p1",
@@ -1311,7 +1319,8 @@
   "score": 86,
   "series": "school myths 1/2",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-18-tf-science-p1"
  },
  {
   "id": "w3-10-tf-science-p2",
@@ -1331,7 +1340,8 @@
   "credits": [
    "Beanie - Knit Cap (51013511676).jpg — ajay_suresh — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Beanie_-_Knit_Cap_(51013511676).jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-19-tf-science-p2"
  },
  {
   "id": "w3-11-ladder-geo",
@@ -1352,7 +1362,8 @@
    "Drygalski Ice Tongue, Scott Coast, McMurdo Sound, Antarctica - January 6th, 2022 (51837103715) (cropped).jpg — Pierre Markuse — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Drygalski_Ice_Tongue,_Scott_Coast,_McMurdo_Sound,_Antarctica_-_January_6th,_2022_(51837103715)_(cropped).jpg",
    "AUS Canberra, Central, Lake Burley Griffin 011.jpg — -wuppertaler — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:AUS_Canberra,_Central,_Lake_Burley_Griffin_011.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-20-ladder-geo"
  },
  {
   "id": "w3-12-rf-newyear-p1",
@@ -1371,7 +1382,8 @@
   "ab_test": "AB3-A hook: neutral label",
   "series": "new year 1/2",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-03-rf-newyear-p1"
  },
  {
   "id": "w3-13-rf-newyear-p2",
@@ -1392,7 +1404,8 @@
    "Metal movable type.jpg — Willi Heidelbach — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg",
    "Bonshō (Japanese temple bell) - Met Museum of Art, New York, NY.jpg — bobistraveling — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Bonsh%C5%8D_(Japanese_temple_bell)_-_Met_Museum_of_Art,_New_York,_NY.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-04-rf-newyear-p2"
  },
  {
   "id": "w3-14-lie-inventions",
@@ -1412,7 +1425,8 @@
   "credits": [
    "Burdock burrs 2024.jpg — NinjaRobotPirate — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Burdock_burrs_2024.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-01-lie-inventions"
  },
  {
   "id": "w3-15-rf-body-p1",
@@ -1434,7 +1448,8 @@
    "Just a boring hand - Flickr - Stiller Beobachter.jpg — Stiller Beobachter — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Just_a_boring_hand_-_Flickr_-_Stiller_Beobachter.jpg",
    "Capturing a Comet (potw2129a).jpg — ESO/P. Horálek — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Capturing_a_Comet_(potw2129a).jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-09-rf-body-p1"
  },
  {
   "id": "w3-16-rf-body-p2",
@@ -1453,7 +1468,8 @@
   "ab_test": "AB3-B hook: accusation",
   "series": "body myths 2/2",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-10-rf-body-p2"
  },
  {
   "id": "w3-17-rf-space",
@@ -1473,7 +1489,8 @@
   "credits": [
    "International Space Station Solar Transit (35551908173).jpg (converted to greyscale) — Michael Seeley — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:International_Space_Station_Solar_Transit_(35551908173).jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "expired",
+  "note": "never approved; rolled into w4-14-rf-space"
  },
  {
   "id": "w3-18-mandela-history-p1",
@@ -1545,6 +1562,437 @@
   "score": 81,
   "ab_test": "AB4-B end CTA: share",
   "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-01-lie-inventions",
+  "title": "Inventions: spot the lie",
+  "format": "Spot the Lie",
+  "topic": "weird facts",
+  "angle": "invention origins",
+  "duration_s": 24.1,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-14-lie-inventions.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-14-lie-inventions.jpg",
+  "caption": "Invention secrets: bubble wrap, Velcro and the microwave. Two are true, one is a lie.\n\nComment 1, 2 or 3. Then send it to the friend who said NASA.\n\nSTILL BELIEVE?",
+  "yt_title": "Did NASA really invent Velcro?",
+  "topic_score": 46,
+  "credits": [
+   "Burdock burrs 2024.jpg — NinjaRobotPirate — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Burdock_burrs_2024.jpg"
+  ],
+  "slot": "2026-12-31T07:00:00+07:00",
+  "score": 81,
+  "ab_test": "AB4-B end CTA: share",
+  "reused_from": "w3-14-lie-inventions",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-02-rf-newyear-world",
+  "title": "New Year around the world: real or fake",
+  "format": "Real/Fake",
+  "topic": "seasonal",
+  "angle": "new year around the world",
+  "slot": "2026-12-31T12:00:00+07:00",
+  "duration_s": 33.8,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-02-rf-newyear-world.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-02-rf-newyear-world.jpg",
+  "caption": "New Year real or fake: did Samoa really skip a whole day of the calendar? Does every country start its year on 1 January?\n\nComment REAL or FAKE, then send it to a friend before midnight.\n\nSTILL BELIEVE?",
+  "yt_title": "Did Samoa really skip a whole day in 2011?",
+  "topic_score": 46,
+  "score": 85,
+  "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-B yt_title: myth question",
+  "credits": [
+   "Lalibela, san giorgio, esterno 24.jpg — Sailko — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
+   "DSC01236 Beach in Samoa.jpg — Claire Charters — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:DSC01236_Beach_in_Samoa.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-03-rf-newyear-p1",
+  "title": "New Year around the world, part 1",
+  "format": "Real/Fake",
+  "topic": "seasonal",
+  "angle": "new year traditions",
+  "duration_s": 31.1,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-12-rf-newyear-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-12-rf-newyear-p1.jpg",
+  "caption": "New Year around the world, part 1: do people in Spain really eat 12 grapes at midnight? When did the Times Square ball drop start?\n\nComment REAL or FAKE. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Do people in Spain really eat 12 grapes at midnight?",
+  "topic_score": 44,
+  "credits": [],
+  "slot": "2026-12-31T19:00:00+07:00",
+  "score": 82,
+  "ab_test": "AB3-A hook: neutral label",
+  "series": "new year 1/2",
+  "reused_from": "w3-12-rf-newyear-p1",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-04-rf-newyear-p2",
+  "title": "New Year around the world, part 2",
+  "format": "Real/Fake",
+  "topic": "seasonal",
+  "angle": "new year traditions",
+  "duration_s": 32.0,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-13-rf-newyear-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-13-rf-newyear-p2.jpg",
+  "caption": "New Year around the world, part 2: why do Japanese temple bells ring 108 times? And did England's year really start in March?\n\nBonus: which country sees the New Year first? Comment your guess.\n\nSTILL BELIEVE?",
+  "yt_title": "Did England's New Year once start in March?",
+  "topic_score": 43,
+  "credits": [
+   "Metal movable type.jpg — Willi Heidelbach — CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg",
+   "Bonshō (Japanese temple bell) - Met Museum of Art, New York, NY.jpg — bobistraveling — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Bonsh%C5%8D_(Japanese_temple_bell)_-_Met_Museum_of_Art,_New_York,_NY.jpg"
+  ],
+  "slot": "2027-01-01T07:00:00+07:00",
+  "score": 80,
+  "ab_test": "AB3-A hook: neutral label",
+  "series": "new year 2/2",
+  "reused_from": "w3-13-rf-newyear-p2",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-05-tf-january",
+  "title": "January myths: true or false",
+  "format": "True/False",
+  "topic": "seasonal",
+  "angle": "new year myths",
+  "slot": "2027-01-01T12:00:00+07:00",
+  "duration_s": 32.4,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-05-tf-january.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-05-tf-january.jpg",
+  "caption": "New Year true or false: does an old 2021 calendar really work for 2027? Is Blue Monday really the saddest day of the year?\n\nStill believe in Blue Monday? Type yes or no.\n\nSTILL BELIEVE?",
+  "yt_title": "Can you spot the January myth everyone believes?",
+  "topic_score": 45,
+  "score": 79,
+  "ab_test": "AB5-A yt_title: challenge question",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-06-mandela-movies-p1",
+  "title": "Movie lines you quote wrong, part 1",
+  "format": "Mandela Effect",
+  "topic": "pop culture",
+  "angle": "misquotes",
+  "duration_s": 29.3,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-03-mandela-movies-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-03-mandela-movies-p1.jpg",
+  "caption": "Movie lines you've been quoting wrong, part 1: Jaws and Forrest Gump. Be honest, which one got you?\n\nType A or B. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Did Jaws really say \"We're gonna need a bigger boat\"?",
+  "topic_score": 49,
+  "credits": [
+   "35mm Film Container or Can Ferrania.png — mannyisdead on Deviantart — CC BY — https://commons.wikimedia.org/wiki/File:35mm_Film_Container_or_Can_Ferrania.png",
+   "Great White Shark (14730796397).jpg — Elias Levy — CC BY — https://commons.wikimedia.org/wiki/File:Great_White_Shark_(14730796397).jpg",
+   "Assorted Chocolate Collection.jpg — Jade1231 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Assorted_Chocolate_Collection.jpg"
+  ],
+  "slot": "2027-01-01T19:00:00+07:00",
+  "score": 89,
+  "series": "misquotes 1/2",
+  "reused_from": "w3-03-mandela-movies-p1",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-07-mandela-movies-p2",
+  "title": "Movie lines you quote wrong, part 2",
+  "format": "Mandela Effect",
+  "topic": "pop culture",
+  "angle": "misquotes",
+  "duration_s": 34.0,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-04-mandela-movies-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-04-mandela-movies-p2.jpg",
+  "caption": "Movie lines you've been quoting wrong, part 2: Star Trek and The Wizard of Oz.\n\nType A or B: which one got you?\n\nSTILL BELIEVE?",
+  "yt_title": "Did Captain Kirk ever say \"Beam me up, Scotty\"?",
+  "topic_score": 48,
+  "credits": [
+   "35mm Film Container or Can Ferrania.png — mannyisdead on Deviantart — CC BY — https://commons.wikimedia.org/wiki/File:35mm_Film_Container_or_Can_Ferrania.png"
+  ],
+  "slot": "2027-01-02T07:00:00+07:00",
+  "score": 81,
+  "series": "misquotes 2/2",
+  "reused_from": "w3-04-mandela-movies-p2",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-08-rf-food",
+  "title": "Food myths: real or fake",
+  "format": "Real/Fake",
+  "topic": "food",
+  "angle": "food myths",
+  "slot": "2027-01-02T12:00:00+07:00",
+  "duration_s": 31.5,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-08-rf-food.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-08-rf-food.jpg",
+  "caption": "Food real or fake: were tomatoes really sold as medicine? Do carrots actually help you see in the dark?\n\nStill eating carrots for night vision? Type yes or no.\n\nSTILL BELIEVE?",
+  "yt_title": "Do carrots really help you see in the dark?",
+  "topic_score": 49,
+  "score": 86,
+  "ab_test": "AB3-B hook: accusation; AB5-B yt_title: myth question",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-09-rf-body-p1",
+  "title": "Your body: real or fake, part 1",
+  "format": "Real/Fake",
+  "topic": "human body",
+  "angle": "body myths",
+  "duration_s": 31.3,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-15-rf-body-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-15-rf-body-p1.jpg",
+  "caption": "You don't know your own body, part 1: do humans really glow in the dark? Does cracking your knuckles cause arthritis?\n\nComment REAL or FAKE. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Does cracking your knuckles cause arthritis?",
+  "topic_score": 47,
+  "credits": [
+   "Just a boring hand - Flickr - Stiller Beobachter.jpg — Stiller Beobachter — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Just_a_boring_hand_-_Flickr_-_Stiller_Beobachter.jpg",
+   "Capturing a Comet (potw2129a).jpg — ESO/P. Horálek — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Capturing_a_Comet_(potw2129a).jpg"
+  ],
+  "slot": "2027-01-02T19:00:00+07:00",
+  "score": 87,
+  "ab_test": "AB3-B hook: accusation",
+  "series": "body myths 1/2",
+  "reused_from": "w3-15-rf-body-p1",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-10-rf-body-p2",
+  "title": "Your body: real or fake, part 2",
+  "format": "Real/Fake",
+  "topic": "human body",
+  "angle": "body myths",
+  "duration_s": 28.6,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-16-rf-body-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-16-rf-body-p2.jpg",
+  "caption": "Your body, part 2: does your stomach really grow a new lining every few days? Does shaving make hair thicker?\n\nDid the shaving one get you? Type yes or no.\n\nSTILL BELIEVE?",
+  "yt_title": "Does shaving really make hair grow back thicker?",
+  "topic_score": 46,
+  "credits": [],
+  "slot": "2027-01-03T07:00:00+07:00",
+  "score": 79,
+  "ab_test": "AB3-B hook: accusation",
+  "series": "body myths 2/2",
+  "reused_from": "w3-16-rf-body-p2",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-11-rf-perihelion",
+  "title": "Space myths: real or fake",
+  "format": "Real/Fake",
+  "topic": "space",
+  "angle": "space myths",
+  "slot": "2027-01-03T12:00:00+07:00",
+  "duration_s": 32.3,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-11-rf-perihelion.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-11-rf-perihelion.jpg",
+  "caption": "Space real or fake: is Earth really closest to the Sun in January? Is there really no gravity on the Space Station?\n\nComment REAL or FAKE, then send it to someone who blames winter on distance.\n\nSTILL BELIEVE?",
+  "yt_title": "Is Earth really closest to the Sun in January?",
+  "topic_score": 49,
+  "score": 89,
+  "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-B yt_title: myth question",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-12-mandela-sayings-p1",
+  "title": "Sayings you get wrong, part 1",
+  "format": "Mandela Effect",
+  "topic": "language",
+  "angle": "misquotes",
+  "slot": "2027-01-03T19:00:00+07:00",
+  "duration_s": 29.0,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-12-mandela-sayings-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-12-mandela-sayings-p1.jpg",
+  "caption": "Sayings you've been getting wrong, part 1: the root of all evil and the curious cat. Be honest, which one got you?\n\nType A or B. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Does the Bible say \"Money is the root of all evil\"?",
+  "topic_score": 48,
+  "score": 86,
+  "series": "sayings 1/2",
+  "credits": [],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-13-mandela-sayings-p2",
+  "title": "Sayings you get wrong, part 2",
+  "format": "Mandela Effect",
+  "topic": "language",
+  "angle": "misquotes",
+  "slot": "2027-01-04T07:00:00+07:00",
+  "duration_s": 34.9,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-13-mandela-sayings-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-13-mandela-sayings-p2.jpg",
+  "caption": "Sayings you've been getting wrong, part 2: the pudding and Churchill's famous line.\n\nType A or B: which one got you?\n\nSTILL BELIEVE?",
+  "yt_title": "Did Churchill really say \"blood, sweat and tears\"?",
+  "topic_score": 47,
+  "score": 78,
+  "series": "sayings 2/2",
+  "credits": [
+   "Palace of Westminster London 2023 01.jpg — Julian Herzog (Website) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-14-rf-space",
+  "title": "Space: real or fake",
+  "format": "Real/Fake",
+  "topic": "space",
+  "angle": "space myths",
+  "duration_s": 29.3,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-17-rf-space.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-17-rf-space.jpg",
+  "caption": "Space real or fake: are there really more trees on Earth than stars in our galaxy? And is the Sun actually yellow?\n\nComment REAL or FAKE, then send it to someone who draws the Sun yellow.\n\nSTILL BELIEVE?",
+  "yt_title": "Can you guess the Sun's real colour?",
+  "topic_score": 49,
+  "credits": [
+   "International Space Station Solar Transit (35551908173).jpg (converted to greyscale) — Michael Seeley — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:International_Space_Station_Solar_Transit_(35551908173).jpg"
+  ],
+  "slot": "2027-01-04T12:00:00+07:00",
+  "score": 89,
+  "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-A yt_title: challenge question",
+  "reused_from": "w3-17-rf-space",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-15-lie-history-p1",
+  "title": "History myths: spot the lie, part 1",
+  "format": "Spot the Lie",
+  "topic": "history",
+  "angle": "history myths",
+  "duration_s": 27.1,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-06-lie-history-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-06-lie-history-p1.jpg",
+  "caption": "History class lied to you, part 1: the Eiffel Tower, Roman fast food and Einstein's maths. One is a lie.\n\nComment 1, 2 or 3. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Did Einstein really fail maths at school?",
+  "topic_score": 47,
+  "credits": [
+   "Food Drink counter, Pompeii (9081278898).jpg — Larry from Charlottetown, PEI, Canada — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Food_Drink_counter,_Pompeii_(9081278898).jpg"
+  ],
+  "slot": "2027-01-04T19:00:00+07:00",
+  "score": 86,
+  "series": "history myths 1/2",
+  "reused_from": "w3-06-lie-history-p1",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-16-lie-history-p2",
+  "title": "History myths: spot the lie, part 2",
+  "format": "Spot the Lie",
+  "topic": "history",
+  "angle": "history myths",
+  "duration_s": 25.8,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-07-lie-history-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-07-lie-history-p2.jpg",
+  "caption": "History myths, part 2: naked Olympians, Columbus and the Statue of Liberty. One is a lie.\n\nDid you pick number two? Type yes or no.\n\nSTILL BELIEVE?",
+  "yt_title": "Did Columbus really sail to prove the Earth was round?",
+  "topic_score": 47,
+  "credits": [
+   "Statue-of-Liberty-head-close-up-September-2014.jpg — Acediscovery — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Statue-of-Liberty-head-close-up-September-2014.jpg",
+   "Olympia Stadium 01.jpg — Ronny Siegel — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Olympia_Stadium_01.jpg"
+  ],
+  "slot": "2027-01-05T07:00:00+07:00",
+  "score": 80,
+  "series": "history myths 2/2",
+  "reused_from": "w3-07-lie-history-p2",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-17-rf-animals",
+  "title": "Animal myths: real or fake",
+  "format": "Real/Fake",
+  "topic": "animals",
+  "angle": "animal myths",
+  "slot": "2027-01-05T12:00:00+07:00",
+  "duration_s": 32.0,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-17-rf-animals.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-17-rf-animals.jpg",
+  "caption": "Animal real or fake: do koalas really have fingerprints like ours? Do bulls really hate the colour red?\n\nComment REAL or FAKE, then send it to someone who still believes the red cape.\n\nSTILL BELIEVE?",
+  "yt_title": "Do bulls really hate the colour red?",
+  "topic_score": 49,
+  "score": 88,
+  "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-B yt_title: myth question",
+  "credits": [
+   "Koala in Zoo Duisburg.jpg — Till Niermann — CC BY — https://commons.wikimedia.org/wiki/File:Koala_in_Zoo_Duisburg.jpg",
+   "Angry Bull in Pasture.jpg — Bart Hiddink — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Angry_Bull_in_Pasture.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-18-tf-science-p1",
+  "title": "Science myths: true or false, part 1",
+  "format": "True/False",
+  "topic": "science",
+  "angle": "school myths",
+  "duration_s": 31.5,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-09-tf-science-p1.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-09-tf-science-p1.jpg",
+  "caption": "Science myths school taught you, part 1: can lightning strike the same place twice? Are bananas radioactive?\n\nComment TRUE or FALSE. Part 2 tomorrow morning.\n\nSTILL BELIEVE?",
+  "yt_title": "Can lightning really strike the same place twice?",
+  "topic_score": 47,
+  "credits": [],
+  "slot": "2027-01-05T19:00:00+07:00",
+  "score": 86,
+  "series": "school myths 1/2",
+  "reused_from": "w3-09-tf-science-p1",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-19-tf-science-p2",
+  "title": "Science myths: true or false, part 2",
+  "format": "True/False",
+  "topic": "science",
+  "angle": "school myths",
+  "duration_s": 29.6,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-10-tf-science-p2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-10-tf-science-p2.jpg",
+  "caption": "Science myths, part 2: do you really lose most of your body heat through your head? And how fast is sound underwater?\n\nType 1 or 2: which one got you?\n\nSTILL BELIEVE?",
+  "yt_title": "Do you really lose most body heat through your head?",
+  "topic_score": 46,
+  "credits": [
+   "Beanie - Knit Cap (51013511676).jpg — ajay_suresh — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Beanie_-_Knit_Cap_(51013511676).jpg"
+  ],
+  "slot": "2027-01-06T07:00:00+07:00",
+  "score": 80,
+  "series": "school myths 2/2",
+  "reused_from": "w3-10-tf-science-p2",
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-20-ladder-geo",
+  "title": "Your map is lying: can you pass level 3?",
+  "format": "1% vs 99%",
+  "topic": "geography",
+  "angle": "mental map",
+  "slot": "2027-01-06T12:00:00+07:00",
+  "duration_s": 32.8,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w4/w4-20-ladder-geo.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w4/w4-20-ladder-geo.jpg",
+  "caption": "Your map has been lying to you: Australia's capital, Greenland versus Africa, and the biggest desert on Earth.\n\nType 1, 2 or 3: the level that got you. Then send it to someone who said Sydney.\n\nSTILL BELIEVE?",
+  "yt_title": "Can only 1% pass this map quiz?",
+  "topic_score": 48,
+  "score": 85,
+  "ab_test": "AB4-B end CTA: share; AB5-A yt_title: challenge question; ladder tease test",
+  "credits": [
+   "Drygalski Ice Tongue, Scott Coast, McMurdo Sound, Antarctica - January 6th, 2022 (51837103715) (cropped).jpg — Pierre Markuse — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Drygalski_Ice_Tongue,_Scott_Coast,_McMurdo_Sound,_Antarctica_-_January_6th,_2022_(51837103715)_(cropped).jpg",
+   "AUS Canberra, Central, Lake Burley Griffin 011.jpg — -wuppertaler — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:AUS_Canberra,_Central,_Lake_Burley_Griffin_011.jpg"
+  ],
+  "status": "awaiting_approval"
+ },
+ {
+  "id": "w4-21-rf-animals",
+  "title": "Real or Fake: animal edition",
+  "format": "Real/Fake",
+  "topic": "animals",
+  "angle": "animal myths",
+  "duration_s": 25.7,
+  "video_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/reels/w3/w3-05-rf-animals.mp4",
+  "cover_url": "https://raw.githubusercontent.com/semogabergunaid/semogaberguna-studio/main/covers/w3/w3-05-rf-animals.jpg",
+  "caption": "Animal real or fake: do octopuses really have three hearts? Do camels store water in their humps?\n\nBonus: does a goldfish really have a three-second memory? Comment yes or no.\n\nSTILL BELIEVE?",
+  "yt_title": "Do camels really store water in their humps?",
+  "topic_score": 47,
+  "credits": [
+   "Poulpe (Octopus) (Ifremer 00618-73015 - 28886).jpg — Jerome Paillet (IFREMER, Laboratoire d'Océanographie Physique et Spatiale, Centre Bretagne - ZI de la Pointe du Diable - — CC BY — https://commons.wikimedia.org/wiki/File:Poulpe_(Octopus)_(Ifremer_00618-73015_-_28886).jpg"
+  ],
+  "slot": "2027-01-06T19:00:00+07:00",
+  "score": 80,
+  "ab_test": "AB3-A hook: neutral label",
+  "reused_from": "w3-05-rf-animals",
   "status": "awaiting_approval"
  }
 ]

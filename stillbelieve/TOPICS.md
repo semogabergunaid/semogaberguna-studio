@@ -50,3 +50,9 @@ Until there are ≥ 3 reels per topic, lean on section 2 + the scorecard.
   "Belief violation" must be ≥ 8 for any 12:00/19:00 slot: the only ≥ 11 s reels attacked a belief almost everyone holds.
 - Market scan route (22 Dec): when the YouTube Data API is out of quota, use TikHub `TIK_HUB_YOUTUBE_WEB_V2_GET_SHORTS_SEARCH_V2`
   (instant account, ~$0.002/query; `upload_date='this_month'`, `sort_by='view_count'`); several queries return empty — retry later.
+- 29 Dec: week 3 never aired (no approval), so no topic was killed on new evidence. Doubled down: misquotes (37.5, top-3 angle → new
+  2-part "sayings" series), mental map (40.7, #1 angle → ladder rebuilt with teases), famous-myth Real/Fake (w2-18 best IG reel, 159).
+  YouTube breakout w2-09 (843 = 9× channel median) → 12:00 slot = strongest "famous belief is wrong" topic with a yes/no myth title (AB5).
+  Market scan: New Year around the world (476K/109K), space events (264K), food facts (107K), Mandela effect (103K), animal facts (42K).
+- Rollover rule (29 Dec): unaired evergreen reels count toward next week's allocation under their own topic. Re-check that seasonal ones
+  still make sense on the new date; retire them otherwise (w3-01/02/08 Christmas retired).

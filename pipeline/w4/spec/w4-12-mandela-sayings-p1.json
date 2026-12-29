@@ -1,0 +1,75 @@
+{
+ "vo_dir": "/home/claude/sb/sbw4/vo",
+ "prefix": "w4-12-mandela-sayings-p1",
+ "n_segs": 6,
+ "theme": "gold",
+ "meta": {},
+ "plan": [
+  {
+   "kind": "hook",
+   "hold": 0.1,
+   "a": "YOU SAY|THESE WRONG",
+   "b": "> PART 1/2. BE HONEST.",
+   "en": "You've been saying these wrong. Part one.",
+   "media": "w4_coins.jpg",
+   "seg": 0
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "THE BIBLE SAYS...",
+   "opts": [
+    "\"MONEY IS THE ROOT OF ALL EVIL\"",
+    "\"THE LOVE OF MONEY IS...\""
+   ],
+   "ans": 1,
+   "note": "!! \"THE LOVE OF MONEY\"",
+   "en": "The Bible. Money is the root of all evil... or, the love of money is?",
+   "media": "w4_coins.jpg",
+   "seg": 1
+  },
+  {
+   "gap": 4,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "The love of money. But the next one fools almost everyone.",
+   "media": "w4_kjv.jpg",
+   "seg": 2
+  },
+  {
+   "kind": "q",
+   "hold": 0.1,
+   "q": "THE ORIGINAL PROVERB...",
+   "opts": [
+    "\"CURIOSITY KILLED THE CAT\"",
+    "\"CARE KILLED THE CAT\""
+   ],
+   "ans": 1,
+   "note": "!! \"CARE\" MEANT WORRY",
+   "en": "Curiosity killed the cat... or, care killed the cat?",
+   "media": "w4_kitten.jpg",
+   "seg": 3
+  },
+  {
+   "gap": 3,
+   "kind": "timer"
+  },
+  {
+   "kind": "a",
+   "hold": 0.35,
+   "en": "Care. Ben Jonson, 1598. Care meant worry.",
+   "media": "w4_kitten.jpg",
+   "seg": 4
+  }
+ ],
+ "end": {
+  "en": "Part two tomorrow morning: the pudding. Follow for it.",
+  "media": "w4_coins.jpg",
+  "seg": 5
+ },
+ "speed": 1.0,
+ "tpl": "mandela"
+}

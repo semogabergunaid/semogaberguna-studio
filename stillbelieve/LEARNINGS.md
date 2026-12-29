@@ -94,3 +94,30 @@ Full report: stillbelieve/reports/week-2.md. Rules 1 and 3 of 15 Dec are retired
    share reels, and more shares than the comment arm.
 Carried over: 07:00 is the best IG slot again (avg 132 vs 98–99) → keep strong topics at 07:00; Part 2s keep 54–119% of Part 1.
 Paused 2 weeks: word origins (w2-15 35 views, 5.8 s), no-timer quick-fire, fast lie. Ladder cut to 1 slot (33–114 views, 4.5–7.8 s).
+
+## 2026-12-29 — week 3 post-mortem (week 3 never aired; w2-17 … w2-21 + the silent week) → week 4 rules
+Data: the 21 week-3 reels were never approved → 0 posts from 24 to 29 Dec. IG 40 reels, 2 followers, 0 saves/shares/comments;
+YouTube 30 Shorts, 4,919 channel views (+1,626 since 22 Dec); TikTok 40 videos, 0 followers, 1 like. Full report: stillbelieve/reports/week-3.md.
+Week-3 rules 1–6 of 22 Dec were not measured (nothing aired); they stay in force and AB3/AB4 carry over into week 4.
+
+1. **An empty slot is a lost slot on Instagram.** 99.8% of an IG reel's lifetime views arrive within 48 h (40 reels); with no posts,
+   IG total views moved 4,123 → 4,130 in five days and followers stayed at 2. YouTube is the exception (+1,626 views with no new reels).
+   → Rule: produced reels are never thrown away. Unposted evergreen reels roll into the next week (week 4 reuses 14 of week 3's). The
+   approval message also offers a standby pack (reels whose slots are still ahead) and goes out at least 2 days before the week starts.
+   Success: 21/21 week-4 slots posted on IG.
+2. **YouTube makes the breakouts, and it rewards a famous belief asked as a yes/no title.** Two Shorts hold 37% of all channel views:
+   r4 movie lie 991 and w2-09 "Was Xmas invented to take Christ out of Christmas?" 843. That is 4.6–5.4× the best IG reel ever (182),
+   and w2-09 was only average on IG (120), so the title made the difference. → Rule: the 12:00 slot gets the strongest "famous belief is
+   wrong" topic, and its yt_title states that belief as a yes/no question. **AB5** tests myth-question titles against challenge-question
+   titles. Success: ≥ 1 week-4 Short ≥ 500 views, and the myth arm's median beats the challenge arm's.
+3. **IG's first test pool is decided by avg watch.** Reels with avg watch ≥ 10 s: median 152 views, none under 50 (9 reels). Reels
+   under 6 s: median 64 views, and 3 of 8 stalled under 50 (w2-21 fast lie 4.5 s → 24 views; w2-16 4.8 s → 17). → Rule: keep the
+   retired formats retired (fast lie, no-timer, word origins), and don't ship a reel whose answer 1 lacks a tease.
+   Success: no week-4 reel under 50 IG views.
+4. **Ladders leak after answer 1 because they have no tease. AB2's verdict splits by platform.** w2-17 and w2-20 kept viewers only
+   +0.4 s and +1.5 s past answer 1, while w2-18 (Real/Fake with a tease) kept them +3.4 s. Hook test: on IG the challenge hook won
+   (8.0 s / 115 views, n = 2 vs 6.7 s / 72, n = 3). On YouTube the number-claim titles won (156–340 views vs 12–40).
+   → Rule: ladder answers 1 and 2 end with a tease ("Level two fools half of you"). The on-screen hook stays a challenge, and the
+   yt_title carries the number ("Can only 1% pass this map quiz?"). Success: w4-20 avg watch ≥ first answer + 3 s (≈ 11 s).
+Watch (not yet a rule, n = 3): Part 2s that open with a bare "part two" label collapsed: w2-19 kept 8% of Part 1, w2-16 43%,
+w2-04 54%. Compare week-4 Part 2s against their Part 1s. TikTok is still undistributed (owner action, see report §12).
