@@ -1583,7 +1583,8 @@
   "score": 81,
   "ab_test": "AB4-B end CTA: share",
   "reused_from": "w3-14-lie-inventions",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-02-rf-newyear-world",
@@ -1604,7 +1605,8 @@
    "Lalibela, san giorgio, esterno 24.jpg — Sailko — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
    "DSC01236 Beach in Samoa.jpg — Claire Charters — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:DSC01236_Beach_in_Samoa.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-03-rf-newyear-p1",
@@ -1624,7 +1626,8 @@
   "ab_test": "AB3-A hook: neutral label",
   "series": "new year 1/2",
   "reused_from": "w3-12-rf-newyear-p1",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-04-rf-newyear-p2",
@@ -1647,7 +1650,8 @@
   "ab_test": "AB3-A hook: neutral label",
   "series": "new year 2/2",
   "reused_from": "w3-13-rf-newyear-p2",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-05-tf-january",
@@ -1665,7 +1669,8 @@
   "score": 79,
   "ab_test": "AB5-A yt_title: challenge question",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-06-mandela-movies-p1",
@@ -1688,7 +1693,8 @@
   "score": 89,
   "series": "misquotes 1/2",
   "reused_from": "w3-03-mandela-movies-p1",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-07-mandela-movies-p2",
@@ -1709,7 +1715,8 @@
   "score": 81,
   "series": "misquotes 2/2",
   "reused_from": "w3-04-mandela-movies-p2",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-08-rf-food",
@@ -1727,7 +1734,8 @@
   "score": 86,
   "ab_test": "AB3-B hook: accusation; AB5-B yt_title: myth question",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-09-rf-body-p1",
@@ -1750,7 +1758,8 @@
   "ab_test": "AB3-B hook: accusation",
   "series": "body myths 1/2",
   "reused_from": "w3-15-rf-body-p1",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-10-rf-body-p2",
@@ -1770,7 +1779,8 @@
   "ab_test": "AB3-B hook: accusation",
   "series": "body myths 2/2",
   "reused_from": "w3-16-rf-body-p2",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-11-rf-perihelion",
@@ -1788,7 +1798,8 @@
   "score": 89,
   "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-B yt_title: myth question",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-12-mandela-sayings-p1",
@@ -1806,7 +1817,8 @@
   "score": 86,
   "series": "sayings 1/2",
   "credits": [],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-13-mandela-sayings-p2",
@@ -1826,7 +1838,8 @@
   "credits": [
    "Palace of Westminster London 2023 01.jpg — Julian Herzog (Website) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-14-rf-space",
@@ -1847,7 +1860,8 @@
   "score": 89,
   "ab_test": "AB3-B hook: accusation; AB4-B end CTA: share; AB5-A yt_title: challenge question",
   "reused_from": "w3-17-rf-space",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-15-lie-history-p1",
@@ -1868,7 +1882,8 @@
   "score": 86,
   "series": "history myths 1/2",
   "reused_from": "w3-06-lie-history-p1",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-16-lie-history-p2",
@@ -1890,7 +1905,8 @@
   "score": 80,
   "series": "history myths 2/2",
   "reused_from": "w3-07-lie-history-p2",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-17-rf-animals",
@@ -1911,7 +1927,8 @@
    "Koala in Zoo Duisburg.jpg — Till Niermann — CC BY — https://commons.wikimedia.org/wiki/File:Koala_in_Zoo_Duisburg.jpg",
    "Angry Bull in Pasture.jpg — Bart Hiddink — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Angry_Bull_in_Pasture.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-18-tf-science-p1",
@@ -1930,7 +1947,8 @@
   "score": 86,
   "series": "school myths 1/2",
   "reused_from": "w3-09-tf-science-p1",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-19-tf-science-p2",
@@ -1951,7 +1969,8 @@
   "score": 80,
   "series": "school myths 2/2",
   "reused_from": "w3-10-tf-science-p2",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-20-ladder-geo",
@@ -1972,7 +1991,8 @@
    "Drygalski Ice Tongue, Scott Coast, McMurdo Sound, Antarctica - January 6th, 2022 (51837103715) (cropped).jpg — Pierre Markuse — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Drygalski_Ice_Tongue,_Scott_Coast,_McMurdo_Sound,_Antarctica_-_January_6th,_2022_(51837103715)_(cropped).jpg",
    "AUS Canberra, Central, Lake Burley Griffin 011.jpg — -wuppertaler — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:AUS_Canberra,_Central,_Lake_Burley_Griffin_011.jpg"
   ],
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  },
  {
   "id": "w4-21-rf-animals",
@@ -1993,6 +2013,7 @@
   "score": 80,
   "ab_test": "AB3-A hook: neutral label",
   "reused_from": "w3-05-rf-animals",
-  "status": "awaiting_approval"
+  "status": "approved",
+  "approved_at": "2026-12-29"
  }
 ]
