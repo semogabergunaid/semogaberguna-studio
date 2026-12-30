@@ -1583,8 +1583,13 @@
   "score": 81,
   "ab_test": "AB4-B end CTA: share",
   "reused_from": "w3-14-lie-inventions",
-  "status": "approved",
-  "approved_at": "2026-12-29"
+  "status": "posted",
+  "approved_at": "2026-12-29",
+  "media_id": "17973027387207311",
+  "posted_at": "2026-12-31T06:46:10+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/Dhl3Qxms7un/"
  },
  {
   "id": "w4-02-rf-newyear-world",
