@@ -1644,8 +1644,13 @@
   "ab_test": "AB3-A hook: neutral label",
   "series": "new year 1/2",
   "reused_from": "w3-12-rf-newyear-p1",
-  "status": "approved",
-  "approved_at": "2026-12-29"
+  "status": "posted",
+  "approved_at": "2026-12-29",
+  "media_id": "18025131617966806",
+  "posted_at": "2026-12-31T18:44:33+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhnJfgVpEdF/"
  },
  {
   "id": "w4-04-rf-newyear-p2",
