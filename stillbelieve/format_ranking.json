@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "ranking": [
   {
    "format": "Real/Fake",
@@ -28,7 +28,7 @@
   },
   {
    "format": "Spot the Lie",
-   "avg_score": 0.1059,
+   "avg_score": 0.1055,
    "reels": 7
   },
   {

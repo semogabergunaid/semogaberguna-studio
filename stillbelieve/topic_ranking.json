@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "reels_scored": 40,
  "topics": [
   {
@@ -53,7 +53,7 @@
   {
    "topic": "language",
    "score": 26.2,
-   "raw": 2.3,
+   "raw": 2.4,
    "reels": 2
   },
   {
@@ -169,7 +169,7 @@
   {
    "angle": "christmas history",
    "score": 30.1,
-   "raw": 10.3,
+   "raw": 10.1,
    "reels": 2
   },
   {
@@ -181,7 +181,7 @@
   {
    "angle": "word origins",
    "score": 26.2,
-   "raw": 2.3,
+   "raw": 2.4,
    "reels": 2
   },
   {
@@ -389,14 +389,14 @@
    "topic": "geography"
   },
   {
-   "id": "w2-21-lie-xmas",
-   "score": 1.8,
-   "topic": "seasonal"
+   "id": "w2-16-mf-words-p2",
+   "score": 1.5,
+   "topic": "language"
   },
   {
-   "id": "w2-16-mf-words-p2",
-   "score": 1.3,
-   "topic": "language"
+   "id": "w2-21-lie-xmas",
+   "score": 1.5,
+   "topic": "seasonal"
   }
  ]
 }
