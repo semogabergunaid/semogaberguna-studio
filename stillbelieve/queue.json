@@ -1592,7 +1592,7 @@
   "permalink": "https://www.instagram.com/reel/Dhl3Qxms7un/",
   "xpost": {
    "tiktok": "6b3598582d966fc1e3e49ce2",
-   "youtube": "error:direct2:quota video uploads per day"
+   "youtube": "error:direct3:quota video uploads per day"
   }
  },
  {
@@ -1650,7 +1650,11 @@
   "posted_at": "2026-12-31T18:44:33+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhnJfgVpEdF/"
+  "permalink": "https://www.instagram.com/reel/DhnJfgVpEdF/",
+  "xpost": {
+   "tiktok": "6b364119066df54c82099175",
+   "youtube": "error:buffer free plan no auto youtube"
+  }
  },
  {
   "id": "w4-04-rf-newyear-p2",
