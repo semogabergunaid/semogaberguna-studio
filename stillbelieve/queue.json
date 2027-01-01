@@ -1705,8 +1705,13 @@
   "score": 79,
   "ab_test": "AB5-A yt_title: challenge question",
   "credits": [],
-  "status": "approved",
-  "approved_at": "2026-12-29"
+  "status": "posted",
+  "approved_at": "2026-12-29",
+  "media_id": "18255560704312973",
+  "posted_at": "2027-01-01T11:44:51+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/Dho-PL6BnPo/"
  },
  {
   "id": "w4-06-mandela-movies-p1",
