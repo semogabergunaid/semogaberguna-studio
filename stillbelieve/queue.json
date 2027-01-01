@@ -1738,8 +1738,13 @@
   "score": 89,
   "series": "misquotes 1/2",
   "reused_from": "w3-03-mandela-movies-p1",
-  "status": "approved",
-  "approved_at": "2026-12-29"
+  "status": "posted",
+  "approved_at": "2026-12-29",
+  "media_id": "18449462854176433",
+  "posted_at": "2027-01-01T18:44:55+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhpuT7tpsRk/"
  },
  {
   "id": "w4-07-mandela-movies-p2",
