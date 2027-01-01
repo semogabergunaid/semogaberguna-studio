@@ -1623,8 +1623,9 @@
   "permalink": "https://www.instagram.com/reel/DhmZcAGsSJi/",
   "xpost": {
    "tiktok": "6b35dea61ce30ac4b7494a90",
-   "youtube": "error:direct1:quota Video Uploads per day"
-  }
+   "youtube": "yt:sfaFgblAx2s"
+  },
+  "yt_ai_label": false
  },
  {
   "id": "w4-03-rf-newyear-p1",
@@ -1744,7 +1745,11 @@
   "posted_at": "2027-01-01T18:44:55+07:00",
   "trial": false,
   "ai_label": true,
-  "permalink": "https://www.instagram.com/reel/DhpuT7tpsRk/"
+  "permalink": "https://www.instagram.com/reel/DhpuT7tpsRk/",
+  "xpost": {
+   "tiktok": "6b37929f57624d7ef7b57728",
+   "youtube": "error:buffer free plan no auto youtube"
+  }
  },
  {
   "id": "w4-07-mandela-movies-p2",
