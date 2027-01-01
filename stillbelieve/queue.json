@@ -1770,8 +1770,13 @@
   "score": 81,
   "series": "misquotes 2/2",
   "reused_from": "w3-04-mandela-movies-p2",
-  "status": "approved",
-  "approved_at": "2026-12-29"
+  "status": "posted",
+  "approved_at": "2026-12-29",
+  "media_id": "18175938097484184",
+  "posted_at": "2027-01-02T06:45:04+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhrAueyBjyR/"
  },
  {
   "id": "w4-08-rf-food",
