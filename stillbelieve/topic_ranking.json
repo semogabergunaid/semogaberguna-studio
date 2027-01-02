@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01",
- "reels_scored": 41,
+ "updated": "2027-01-02",
+ "reels_scored": 44,
  "topics": [
   {
    "topic": "human body",
-   "score": 38.9,
-   "raw": 16.7,
+   "score": 38.8,
+   "raw": 16.5,
    "reels": 1
   },
   {
@@ -15,83 +15,83 @@
    "reels": 1
   },
   {
-   "topic": "mixed",
-   "score": 34.0,
-   "raw": 18.0,
+   "topic": "food",
+   "score": 34.3,
+   "raw": 18.5,
    "reels": 2
   },
   {
-   "topic": "food",
-   "score": 34.0,
-   "raw": 17.9,
+   "topic": "mixed",
+   "score": 34.1,
+   "raw": 18.2,
    "reels": 2
   },
   {
    "topic": "animals",
-   "score": 30.6,
-   "raw": 17.7,
+   "score": 30.7,
+   "raw": 17.8,
    "reels": 3
   },
   {
    "topic": "nostalgia",
-   "score": 28.3,
-   "raw": 6.7,
+   "score": 28.4,
+   "raw": 6.8,
    "reels": 2
   },
   {
    "topic": "weird facts",
-   "score": 28.2,
-   "raw": 13.6,
+   "score": 28.3,
+   "raw": 13.9,
    "reels": 3
   },
   {
    "topic": "history",
-   "score": 26.5,
-   "raw": 17.1,
+   "score": 26.6,
+   "raw": 17.2,
    "reels": 5
   },
   {
    "topic": "language",
    "score": 26.2,
-   "raw": 2.5,
+   "raw": 2.3,
    "reels": 2
   },
   {
    "topic": "geography",
-   "score": 25.2,
-   "raw": 12.7,
+   "score": 25.3,
+   "raw": 13.0,
    "reels": 4
   },
   {
    "topic": "pop culture",
-   "score": 20.9,
-   "raw": 14.5,
+   "score": 21.1,
+   "raw": 14.7,
    "reels": 9
   },
   {
    "topic": "seasonal",
-   "score": 20.9,
-   "raw": 12.6,
-   "reels": 7
+   "score": 17.5,
+   "raw": 11.0,
+   "reels": 10
   }
  ],
  "angles": [
   {
    "angle": "mental map",
-   "score": 40.7,
-   "raw": 22.2,
+   "score": 40.8,
+   "raw": 22.5,
    "reels": 1
   },
   {
    "angle": "try-this body facts",
-   "score": 38.9,
-   "raw": 16.7,
+   "score": 38.8,
+   "raw": 16.5,
    "reels": 1
   },
   {
    "angle": "misquotes",
-   "score": 37.5,
-   "raw": 12.5,
+   "score": 37.7,
+   "raw": 13.0,
    "reels": 1
   },
   {
@@ -101,15 +101,21 @@
    "reels": 1
   },
   {
+   "angle": "new year around the world",
+   "score": 36.3,
+   "raw": 8.8,
+   "reels": 1
+  },
+  {
    "angle": "tech origins",
    "score": 35.7,
-   "raw": 7.1,
+   "raw": 7.2,
    "reels": 1
   },
   {
    "angle": "2000s tech",
-   "score": 35.4,
-   "raw": 6.2,
+   "score": 35.5,
+   "raw": 6.5,
    "reels": 1
   },
   {
@@ -119,33 +125,33 @@
    "reels": 1
   },
   {
+   "angle": "food origins",
+   "score": 34.3,
+   "raw": 18.5,
+   "reels": 2
+  },
+  {
    "angle": "mandela effect",
-   "score": 34.0,
-   "raw": 17.9,
+   "score": 34.1,
+   "raw": 18.2,
    "reels": 2
   },
   {
    "angle": "weekly recap",
-   "score": 34.0,
-   "raw": 18.0,
-   "reels": 2
-  },
-  {
-   "angle": "food origins",
-   "score": 34.0,
-   "raw": 17.9,
+   "score": 34.1,
+   "raw": 18.2,
    "reels": 2
   },
   {
    "angle": "misquoted lines",
-   "score": 33.0,
-   "raw": 16.0,
+   "score": 33.1,
+   "raw": 16.2,
    "reels": 2
   },
   {
    "angle": "real or fake",
-   "score": 32.9,
-   "raw": 15.7,
+   "score": 33.0,
+   "raw": 16.0,
    "reels": 2
   },
   {
@@ -156,20 +162,20 @@
   },
   {
    "angle": "timeline surprises",
-   "score": 31.3,
-   "raw": 18.8,
+   "score": 31.4,
+   "raw": 19.0,
    "reels": 3
   },
   {
    "angle": "animal facts",
-   "score": 30.6,
-   "raw": 17.7,
+   "score": 30.7,
+   "raw": 17.8,
    "reels": 3
   },
   {
    "angle": "christmas around the world",
-   "score": 30.6,
-   "raw": 11.1,
+   "score": 30.7,
+   "raw": 11.4,
    "reels": 2
   },
   {
@@ -180,163 +186,169 @@
   },
   {
    "angle": "christmas myths",
-   "score": 29.2,
-   "raw": 15.3,
+   "score": 29.4,
+   "raw": 15.7,
    "reels": 3
+  },
+  {
+   "angle": "new year traditions",
+   "score": 27.8,
+   "raw": 5.7,
+   "reels": 2
   },
   {
    "angle": "word origins",
    "score": 26.2,
-   "raw": 2.5,
+   "raw": 2.3,
    "reels": 2
   },
   {
    "angle": "map myths",
-   "score": 25.8,
-   "raw": 9.6,
+   "score": 25.9,
+   "raw": 9.8,
    "reels": 3
   },
   {
    "angle": "movie secrets",
-   "score": 25.0,
-   "raw": 12.4,
+   "score": 25.2,
+   "raw": 12.7,
    "reels": 4
   }
  ],
  "reels": [
   {
    "id": "r9-wcf-quickfire",
-   "score": 40.0,
+   "score": 39.9,
    "topic": "history"
   },
   {
    "id": "r4-lie-cinema",
-   "score": 25.5,
+   "score": 25.8,
    "topic": "pop culture"
   },
   {
    "id": "r1-ladder-animals",
-   "score": 24.1,
+   "score": 24.2,
    "topic": "animals"
   },
   {
    "id": "r3b-mandela-p2",
-   "score": 23.7,
+   "score": 23.9,
    "topic": "pop culture"
   },
   {
    "id": "r14a-exam-p1",
-   "score": 23.4,
+   "score": 23.6,
    "topic": "mixed"
   },
   {
    "id": "w2-12-qf-food-p1",
-   "score": 22.4,
+   "score": 23.1,
    "topic": "food"
   },
   {
    "id": "w2-20-ladder-geo",
-   "score": 22.2,
+   "score": 22.5,
    "topic": "geography"
   },
   {
    "id": "w2-17-ladder-xmas",
-   "score": 18.8,
-   "topic": "seasonal"
-  },
-  {
-   "id": "w2-18-rf-xmasworld-p1",
-   "score": 18.5,
+   "score": 18.9,
    "topic": "seasonal"
   },
   {
    "id": "r10a-real-fake-p1",
-   "score": 18.4,
+   "score": 18.6,
    "topic": "weird facts"
   },
   {
+   "id": "w2-18-rf-xmasworld-p1",
+   "score": 18.6,
+   "topic": "seasonal"
+  },
+  {
    "id": "r12a-quotes-p1",
-   "score": 18.2,
+   "score": 18.4,
    "topic": "pop culture"
   },
   {
    "id": "w2-01-rf-xmas",
-   "score": 18.2,
+   "score": 18.4,
    "topic": "seasonal"
   },
   {
    "id": "w2-05-rf-animals-timer",
-   "score": 18.2,
+   "score": 18.4,
    "topic": "animals"
   },
   {
    "id": "r6-ladder-geo",
-   "score": 16.8,
+   "score": 17.0,
    "topic": "geography"
   },
   {
    "id": "w2-14-ladder-body",
-   "score": 16.7,
+   "score": 16.5,
    "topic": "human body"
   },
   {
    "id": "r7-lie-history",
-   "score": 15.0,
-   "topic": "history"
-  },
-  {
-   "id": "r8-myth-school",
-   "score": 14.3,
+   "score": 15.1,
    "topic": "history"
   },
   {
    "id": "w2-10-tf-xmas-p2",
-   "score": 14.0,
+   "score": 14.4,
    "topic": "seasonal"
-  },
-  {
-   "id": "r12b-quotes-p2",
-   "score": 13.8,
-   "topic": "pop culture"
   },
   {
    "id": "w2-09-tf-xmas-p1",
-   "score": 13.8,
+   "score": 14.2,
    "topic": "seasonal"
   },
   {
+   "id": "r8-myth-school",
+   "score": 14.1,
+   "topic": "history"
+  },
+  {
+   "id": "r12b-quotes-p2",
+   "score": 14.0,
+   "topic": "pop culture"
+  },
+  {
    "id": "w2-13-qf-food-p2",
-   "score": 13.5,
+   "score": 14.0,
    "topic": "food"
   },
   {
    "id": "r10b-real-fake-p2",
-   "score": 13.0,
+   "score": 13.5,
    "topic": "weird facts"
   },
   {
+   "id": "w2-07-mandela-quotes",
+   "score": 13.0,
+   "topic": "pop culture"
+  },
+  {
    "id": "r14b-exam-p2",
-   "score": 12.5,
+   "score": 12.8,
    "topic": "mixed"
   },
   {
    "id": "w2-03-lie-movies-p1",
-   "score": 12.5,
-   "topic": "pop culture"
-  },
-  {
-   "id": "w2-07-mandela-quotes",
-   "score": 12.5,
+   "score": 12.8,
    "topic": "pop culture"
   },
   {
    "id": "r3a-mandela-p1",
-   "score": 12.2,
+   "score": 12.4,
    "topic": "pop culture"
   },
   {
    "id": "w2-11-rf-animals-notimer",
-   "score": 10.7,
+   "score": 11.0,
    "topic": "animals"
   },
   {
@@ -345,43 +357,58 @@
    "topic": "weird facts"
   },
   {
-   "id": "r5-wcf-oxford",
-   "score": 8.8,
-   "topic": "history"
-  },
-  {
    "id": "r13b-tf-geo-p2",
-   "score": 8.8,
+   "score": 9.3,
    "topic": "geography"
   },
   {
+   "id": "r5-wcf-oxford",
+   "score": 9.1,
+   "topic": "history"
+  },
+  {
+   "id": "w4-02-rf-newyear-world",
+   "score": 8.8,
+   "topic": "seasonal"
+  },
+  {
    "id": "r2-wcf-mammoth",
-   "score": 7.5,
+   "score": 7.9,
    "topic": "history"
   },
   {
    "id": "w2-06-lie-movies-p3",
-   "score": 7.2,
+   "score": 7.9,
    "topic": "pop culture"
   },
   {
    "id": "w2-08-ladder-tech",
-   "score": 7.1,
+   "score": 7.2,
    "topic": "nostalgia"
   },
   {
    "id": "r11-lie-nostalgia",
-   "score": 6.2,
+   "score": 6.5,
    "topic": "nostalgia"
   },
   {
+   "id": "w4-04-rf-newyear-p2",
+   "score": 6.3,
+   "topic": "seasonal"
+  },
+  {
+   "id": "w4-03-rf-newyear-p1",
+   "score": 5.1,
+   "topic": "seasonal"
+  },
+  {
    "id": "w2-04-lie-movies-p2",
-   "score": 4.5,
+   "score": 4.4,
    "topic": "pop culture"
   },
   {
    "id": "w2-19-rf-xmasworld-p2",
-   "score": 3.8,
+   "score": 4.2,
    "topic": "seasonal"
   },
   {
@@ -391,22 +418,22 @@
   },
   {
    "id": "w2-15-mf-words-p1",
-   "score": 3.5,
+   "score": 3.3,
    "topic": "language"
   },
   {
    "id": "r13a-tf-geo-p1",
-   "score": 3.2,
+   "score": 3.0,
    "topic": "geography"
   },
   {
    "id": "w2-16-mf-words-p2",
-   "score": 1.5,
+   "score": 1.4,
    "topic": "language"
   },
   {
    "id": "w2-21-lie-xmas",
-   "score": 1.5,
+   "score": 1.4,
    "topic": "seasonal"
   }
  ]

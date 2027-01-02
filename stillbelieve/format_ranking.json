@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "ranking": [
-  {
-   "format": "Real/Fake",
-   "avg_score": 0.1427,
-   "reels": 7
-  },
   {
    "format": "Mandela Effect",
    "avg_score": 0.1404,
    "reels": 5
   },
   {
+   "format": "Real/Fake",
+   "avg_score": 0.1279,
+   "reels": 10
+  },
+  {
    "format": "Quick-fire",
-   "avg_score": 0.1176,
+   "avg_score": 0.1171,
    "reels": 2
   },
   {
