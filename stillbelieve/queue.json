@@ -1798,8 +1798,13 @@
   "score": 86,
   "ab_test": "AB3-B hook: accusation; AB5-B yt_title: myth question",
   "credits": [],
-  "status": "approved",
-  "approved_at": "2026-12-29"
+  "status": "posted",
+  "approved_at": "2026-12-29",
+  "media_id": "18205858540389551",
+  "posted_at": "2027-01-02T11:44:56+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhrjCwhBHD2/"
  },
  {
   "id": "w4-09-rf-body-p1",
