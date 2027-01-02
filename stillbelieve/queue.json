@@ -1831,8 +1831,13 @@
   "ab_test": "AB3-B hook: accusation",
   "series": "body myths 1/2",
   "reused_from": "w3-15-rf-body-p1",
-  "status": "approved",
-  "approved_at": "2026-12-29"
+  "status": "posted",
+  "approved_at": "2026-12-29",
+  "media_id": "18162721792534320",
+  "posted_at": "2027-01-02T18:44:50+07:00",
+  "trial": false,
+  "ai_label": true,
+  "permalink": "https://www.instagram.com/reel/DhsTGa3g6zR/"
  },
  {
   "id": "w4-10-rf-body-p2",
